@@ -749,7 +749,7 @@
    "priority": 2,
    "watched": [],
    "firstSeen": "2026-11-20T14:36:35+00:00",
-   "published": "2026-11-20T14:36:35+00:00",
+   "published": "2026-11-20T08:00:00+00:00",
    "city": null,
    "tier": null,
    "venue": null,
@@ -1002,7 +1002,7 @@
    "priority": 2,
    "watched": [],
    "firstSeen": "2026-11-17T22:52:12+00:00",
-   "published": "2026-11-17T23:50:30+00:00",
+   "published": "2026-11-17T23:53:44+00:00",
    "city": "New York",
    "tier": "Broadway",
    "venue": null,
@@ -1027,7 +1027,7 @@
    "sources": [
     {
      "name": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wNDZWV0hBdkZuYnd6aE9iXy0yY0dod1NVQ05DWDlqYjZjVTRvZEJUUEhta3lKMUFmQnA2TUpibTZBU1NZelY0a2lmY1l0dl9tU3ZIUGprcUdxa0RVRkMyOXN3",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kNVh2amxLQndyMzhNMFJVbk91M0hDUjNhZ01HNFoyY25fZzRnSFhVREJJT3lxVHY3bVJ4a2Y5SHZ6aVd1Vm9YWVY1XzFvMDZxdDQtckFDRVB3WUlkX1I4MEZXUFdSSmpRNWc",
      "feed": "gn-bway-debut"
     }
    ],
@@ -2362,6 +2362,21 @@
      "feed": "gn-to-star"
     },
     {
+     "name": "Pioneer Press",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFBZQmt1QXhNN3dJYy1iRWloTmhIbTdIaXZaOEVsd2tJS1lTMWt0ZFdGODRzM29ncDNGNUhCbG82OUVlMi15aGViUF9VRk5ydWdHejZONWVfWVBNTk9yYlNvWm5nbVZ4MnVtNndFaGJHZUZkRkNPSmM3a1J1dXc0eVBmcnBQRmhodDhuUFd2YTZSckNSM3NZZmFzYnR3NFdQWWtSRTNtUmZuWkdoTWhKUHNYZ250ek9B",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "Houston Style Magazine",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTU16eWswWUw2YTFjdlVQMG9mZXNlOFN1UVp5blNvWVpfMnRsZU95M01kZFQ3Si05THYyMExQMG9XV3BmXzRmeUd2NjIwam04OTFCR3AyYXNPbWRmTG1lMkx0c2ZrSmk2Z2FyUXdkV01uWHhpX3RxR1VDeVN6ekhqc0RqTHRWTGNCbkc4YU53dXRzeWxjMnRtTVdMa2R4cTVDZENZajhrdi1oWHZZZHVRN2dRY2NWMFMwUjZfQ1didw",
+     "feed": "gn-to-star"
+    },
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmJaZ2pDWmUyb3FXOTJHcy1xQkFpSXAzdlhkTXI4X19MdGtsZEgzdUlQSW92WkUtTC1HdVp1c0ZzM0NURDhBQUpZNERnclJJajRaQ0hHTU5ESWQ3NXhSdFZHdHhEQmdxclA0MzVfZ2xFMXpZenpFM2xiQ3l1c0xyR2RrY1NXajVScDhKZXZDOGZld3JrTUJMVG1n",
+     "feed": "gn-to-star"
+    },
+    {
      "name": "That Eric Alper",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV25CbHlaU0J5cS1WSzNuTE5zS09ydWIxQjJ4NUxYN0Z0QjdiTWNCWlRzaDNaTUFCM2tTSzBDNGlid3Zia3BHN1UxU1JLX3Q3RWhKQkNoSi1vZEx2Q3RqVjZCX0haRVhfZlk1Y3E5dl9ha0xLbV9zc1ZBbXotcWZQQWJZbXlfRkZqYlFaRDF0M3REbFo4OWdYdmt2VHpPSmRUYm94ODcycnFFczF0RGlzREdxWFA",
      "feed": "gn-to-star"
@@ -2382,13 +2397,13 @@
      "feed": "gn-to-star"
     },
     {
-     "name": "Variety",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDhueTlCME5RUndWQ0NIUjc1cEhfbmxyRGd3TVdLVUNaOTMwb25YVWF4SVlDSkwxLWE5b0c5Ung3UjFIby1BcHRQa3FSVmRQd1FCeV9uWU9zam9jRmpDX1JwVi1ON2I5enFTbEFyMFgySlhtWGcxZjdRTlRvQ0RGNExIYU56VG8yamsxb2FNU1ZwbzVD",
+     "name": "Thepostathens",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXU3YzBnRldDaTN2RHNGODA5N0N2dEdJb3YxWk40U0NSaEI1ZG4xeUUyZHBlWXlROFFJeVBTd0otcE5OX2F5amwwZ1owZGNxeHNZOUZBUUhZLUxMbDZUcFQxemd4dE0xbkRoVElCVGwteGJMQlFuM1FoU19TZ2dkTXd0eE54YS1oVnFUWDR6bEF0R3plcEZ4WVEySy1fdw",
      "feed": "gn-to-star"
     },
     {
-     "name": "Thepostathens",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXU3YzBnRldDaTN2RHNGODA5N0N2dEdJb3YxWk40U0NSaEI1ZG4xeUUyZHBlWXlROFFJeVBTd0otcE5OX2F5amwwZ1owZGNxeHNZOUZBUUhZLUxMbDZUcFQxemd4dE0xbkRoVElCVGwteGJMQlFuM1FoU19TZ2dkTXd0eE54YS1oVnFUWDR6bEF0R3plcEZ4WVEySy1fdw",
+     "name": "Variety",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDhueTlCME5RUndWQ0NIUjc1cEhfbmxyRGd3TVdLVUNaOTMwb25YVWF4SVlDSkwxLWE5b0c5Ung3UjFIby1BcHRQa3FSVmRQd1FCeV9uWU9zam9jRmpDX1JwVi1ON2I5enFTbEFyMFgySlhtWGcxZjdRTlRvQ0RGNExIYU56VG8yamsxb2FNU1ZwbzVD",
      "feed": "gn-to-star"
     },
     {
@@ -2405,50 +2420,14 @@
      "name": "The Hollywood Reporter",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRFRqc1BlSXZKdjJyMnlvZGZBTkZ4ZVItRHlId1lUaTNOb3AyTHhrV1V2bnJYT2E5cW5ocE93VFpRNnNLTmNnczN1YzB3Z1N5SGxFc3MwcW9Xd3lKa3hfSC1ocm5jZVNRZ3BDbW5vM2tKMkxIUnJrTFlPTTFBTHRTOFV5dmo4ZGUxNEZMNWZYMHkyVld0cXlCSE9taWcyMnBGaEx4RXBNUVZZS0prR1kyTXk3dm5RUk9FMWc",
      "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "9445fdb6f4",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-11-10T15:48:00+00:00",
-   "published": "2026-11-10T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "The Kid",
-   "title": "Broadway finds its Prince: Jordan Fisher cast as ‘The Kid’ in ‘Purple Rain’ musical",
-   "quote": "",
-   "quoteSource": "Pioneer Press",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Jordan Fisher",
-     "knownFor": "American singer and actor",
-     "score": 28,
-     "qid": "Q19955856"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Pioneer Press",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFBZQmt1QXhNN3dJYy1iRWloTmhIbTdIaXZaOEVsd2tJS1lTMWt0ZFdGODRzM29ncDNGNUhCbG82OUVlMi15aGViUF9VRk5ydWdHejZONWVfWVBNTk9yYlNvWm5nbVZ4MnVtNndFaGJHZUZkRkNPSmM3a1J1dXc0eVBmcnBQRmhodDhuUFd2YTZSckNSM3NZZmFzYnR3NFdQWWtSRTNtUmZuWkdoTWhKUHNYZ250ek9B",
-     "feed": "gn-bway-casting"
     },
     {
-     "name": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmJaZ2pDWmUyb3FXOTJHcy1xQkFpSXAzdlhkTXI4X19MdGtsZEgzdUlQSW92WkUtTC1HdVp1c0ZzM0NURDhBQUpZNERnclJJajRaQ0hHTU5ESWQ3NXhSdFZHdHhEQmdxclA0MzVfZ2xFMXpZenpFM2xiQ3l1c0xyR2RrY1NXajVScDhKZXZDOGZld3JrTUJMVG1n",
+     "name": "Love London Love Culture",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWM4VXEzcTNjc3N4ZV9yaW9vQWM2M1o3eU53TXNEbWVjdHlCa1RVX3duMlZpWkVBUElHSWQ1RmdBRGEybS0wbjZGSFZZTkR3bUNtMXJ0SWM1WnFUdExoRVFyVUJlYm1kTEpSNmpuM3RvU0VjbUNXRGNLMmJ1VFhtWWE1R192emRyVnJ4YlFwaUh4RlJ4bFVVUV8yV1oxRkFH0gGmAUFVX3lxTE5QcldlRHZZTEhKc0FPNXBUaTk5X1Y0cHA3ME9QUTE2R1dLaGNqVFJnQy1iRzFKNG43azNEU2t1bW5Na2FvQjU2d0EtVV8wUGxpSFpjdTRVdkNrdmt4bXlXUTZfWnluZVNJbkl6Ry0wRmdENHRwdDFTTXZlczk5ODdMSkd6dkJNdFdPQlU3TEdib3JIVkx3X2pCRFlTOVViVDhGb21Tbmc",
      "feed": "gn-to-star"
     }
    ],
-   "status": "review"
+   "status": "published"
   },
   {
    "id": "1679643bff",
@@ -2865,6 +2844,93 @@
    "status": "published"
   },
   {
+   "id": "b027442a1e",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-28T14:24:05+00:00",
+   "published": "2026-11-28T14:24:05+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "new production",
+   "show": null,
+   "title": "Exclusive: Tom Kitt Unpacks the Macy’s Thanksgiving Day Parade Mega-Medley and Its Easter Eggs",
+   "quote": "This year’s 100th Macy’s Thanksgiving Day Parade was bigger and better than ever — and Broadway was front and center celebrating so many of the shows that have shaped New York City’s beloved theater industry. Performers from The Book of Mormon, Chicago, Aladdin, Hamilton, The Lost Boys, Rent, The Rocky Horror Show, Sc…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-94edcaa31ff7de8b01fcf97867c46261.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Exclusive-Tom-Kitt-Unpacks-the-Macys-Thanksgiving-Day-Parade-Mega-Medley-and-Its-Easter-Eggs-20261128",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "4c6b32c4bc",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-28T14:18:00+00:00",
+   "published": "2026-11-28T14:18:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Rent,",
+   "title": "‘Rent,’ ‘Wicked’ and ‘Hamilton’ stars unite for rare Broadway spectacle at 100th Macy’s Thanksgiving Day Parade",
+   "quote": "",
+   "quoteSource": "Page Six",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Page Six",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakxqS0R6V2Mza1pLLWRmU1ZxSGJqNEt6NWxMZmhjMU04QkRxOFpqb3A1bjc3cDhveGo3NklUOFRUOXJhUWFPajZ0WGZlcDNvVXFwT3hZZTRJRzVnTWVHTHNIRU1YaEw5WUJQWHE3N3ZKNWIyc1pJMF9uVGduLVh4UDJJakUtVC16SlVLQVpJQ2NKbDVlRExFMXNhYXVkZ01vN0VYd1I2U3NmdGtBVnplUDliT1gtOGRsa2ZqY0NR",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "cd3c3f9179",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-27T16:37:14+00:00",
+   "published": "2026-11-28T11:24:39+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "& Juliet.",
+   "title": "MOTHER IS COMING! 💖🎧 Gab Pangilinan officially joins the cast of Full House Theater Company’s “& Juliet.” This will be the first-ever homegrown Asian production of the musical and will be running in September 2027. (📷: FHTC/Instagram) | via Brie Ancheta,",
+   "quote": "",
+   "quoteSource": "Facebook",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWk94SlNuUHprNW9KUnYwUHpJbVctTEpPcnZzV1k3V0xEaEgxUlRWaWYzc29UWll3NTZJUWt0YUZKbnN0QWxLS0ZYby0tUUcyYTdNOHVmaU9LaXNGNGg3MDdBajJCT2l0ZnRNMXFTR2x4NUZlYVo4LTFXWlVsLUlMUEhlNXMzclJfNUZ1Rk1Cc0p0Y05QM1ZESVlFaWFhRk9aNHhMVFYxOWVwOG9jeTVYYjh6V1pIVHczTlRJaGxERVlBNDUzRDhZanVScEFpYTRqUHZTYzN3",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "7b3b72b3e0",
    "priority": 3,
    "watched": [],
@@ -2946,35 +3012,6 @@
     {
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFRTQU80dDlhYVFYR2RCQ1dhcGl1UUtXTy12RERYNmJTaUYta3JyRDhsMjZsampWYnNyNmJjMV9aZjlzM3Jha2xYUERNOHpiN1lySHlBaGxEWFhINm1nMGoyTVVzZzB4dmNkZDZXOEJUUGFLZUVFSjR4UnFCNHhXTGlVa19oRndGY1JVclZWLXhxSTNXbFRVQVgteDhpZnhpckE",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "cd3c3f9179",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-27T16:37:14+00:00",
-   "published": "2026-11-27T10:39:15+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "& Juliet.",
-   "title": "MOTHER IS COMING! 💖🎧 Gab Pangilinan officially joins the cast of Full House Theater Company’s “& Juliet.” This will be the first-ever homegrown Asian production of the musical and will be running in September 2027. (📷: FHTC/Instagram) | via Brie Ancheta,",
-   "quote": "",
-   "quoteSource": "Facebook",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWk94SlNuUHprNW9KUnYwUHpJbVctTEpPcnZzV1k3V0xEaEgxUlRWaWYzc29UWll3NTZJUWt0YUZKbnN0QWxLS0ZYby0tUUcyYTdNOHVmaU9LaXNGNGg3MDdBajJCT2l0ZnRNMXFTR2x4NUZlYVo4LTFXWlVsLUlMUEhlNXMzclJfNUZ1Rk1Cc0p0Y05QM1ZESVlFaWFhRk9aNHhMVFYxOWVwOG9jeTVYYjh6V1pIVHczTlRJaGxERVlBNDUzRDhZanVScEFpYTRqUHZTYzN3",
      "feed": "gn-bway-casting"
     }
    ],
@@ -3552,11 +3589,6 @@
    "imageHeight": 0,
    "celebs": [],
    "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdm0wUWRQdk9TRndBSnlZbFdOZVZaamxDRkotdmhYN2ZvY2hjcFhoUHlaNnhmVTRud0JSdC1JazYyZTdNTXM1MTlVdGVrTG9xYmFmdldKYlRXN1dWNW1sTkdtbFFORXNHb3YydnozUkhLWURGbGg0eC0xLUpOaDdpeWszZmlQVm9zMnJBY1R5NUhGRlBhT0g3R2cxUUV0bUxvWFZvTUREMnQ",
-     "feed": "gn-bway-casting"
-    },
     {
      "name": "Broadway News",
      "url": "https://www.broadwaynews.com/inside-the-intricate-process-of-casting-the-band-of-buena-vista-social-club/",
@@ -6027,35 +6059,6 @@
    "status": "review"
   },
   {
-   "id": "995541c5aa",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-20T20:42:07+00:00",
-   "published": "2026-11-20T20:42:07+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Humbug!",
-   "title": "Matt Doyle, Arielle Jacobs and More to Star in HUMBUG! The Musical at Utah Valley University",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSWN6bW8zWVZrdjUxMHppT3RiMXVYOG8xYzBxdlNjQkZTbTNBN3dnejI5Z0FLMlRkRDJMTTlBWUlvTzZzMWJlS25XVDY1S3l5UGx1YXR5ZVpkaXBzWHU5b0pzYUE5bW1aVmU2akxCSkNLTnpvNjhXc2hXNFljRGlRMWNyQXF3SlI3emowcC1md0p4TTNrZmhFcW9HZGFiZFlNaTZFQ2NFVWFmR1VJUno5NnltVjVfVGVEUTlTQWFxSHZyRFE5NS1vWmIyRVdIcTROTEtB",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "7ae5280ac4",
    "priority": 3,
    "watched": [],
@@ -6080,40 +6083,6 @@
      "name": "Just The News",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZjlfMDNoR2VPa0l3LWN5R3F2SE5MS0k1UFBiYTJuSVJFTE9LRlVMbG9JRW01eWNmVDlSLVprUTd6Mk9vTlYteGd5VXFaOXUyVWs3V29VZHFKOXBfWUdEcU5aVm92QmtZbDk4Tm0wWEFDWDd1UnlFTm1jT2VuOGlwZGxjUUVIOC1SN25zdzZGRE0xOXM5R3RwaW5ZYVVKVmpIaFIyVEd4UW9ZdHhBamYtcg",
      "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "344e72f8c3",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-20T19:03:48+00:00",
-   "published": "2026-11-20T19:03:48+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": null,
-   "title": "Playbill Removes Casting Call for George Floyd Musical Album",
-   "quote": "The theater publication has banned future listings by the record label behind the project, Busted Broadway.",
-   "quoteSource": "The New York Times",
-   "image": "https://static01.nyt.com/images/2026/11/20/multimedia/20cul-playbill-georgefloyd-flhw/20cul-playbill-georgefloyd-flhw-mediumSquareAt3X.jpg",
-   "imageCredit": "Kerem Yucel/Agence France-Presse — Getty Images",
-   "imageWidth": 1800,
-   "imageHeight": 1800,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeW5GcGI3MXItRHQwajVoZ1RheU1JR0JVSHBjTDRrQzU2TXRyTS1GZWFLWkFCY1paVktzVXNDdFlrdmJCMTRIVTJJbmVOQ2VKd0RwWDBTY21QdU1Hdl9BLURXOVhvZVdnZ0JCWFdteml5NHJGUUJOdUJFaDM4LUk4T0Rwb2c0RkEwNWNDZ2tRTVhNZVhwNXdBSw",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "The New York Times",
-     "url": "https://www.nytimes.com/2026/11/20/theater/george-floyd-musical-playbill-busted-broadway.html",
-     "feed": "nyt-theater"
     }
    ],
    "status": "review"
@@ -6499,6 +6468,69 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "344e72f8c3",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-20T19:03:48+00:00",
+   "published": "2026-11-20T08:00:00+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": null,
+   "title": "Playbill Removes Casting Call for George Floyd Musical Album",
+   "quote": "The theater publication has banned future listings by the record label behind the project, Busted Broadway.",
+   "quoteSource": "The New York Times",
+   "image": "https://static01.nyt.com/images/2026/11/20/multimedia/20cul-playbill-georgefloyd-flhw/20cul-playbill-georgefloyd-flhw-mediumSquareAt3X.jpg",
+   "imageCredit": "Kerem Yucel/Agence France-Presse — Getty Images",
+   "imageWidth": 1800,
+   "imageHeight": 1800,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeW5GcGI3MXItRHQwajVoZ1RheU1JR0JVSHBjTDRrQzU2TXRyTS1GZWFLWkFCY1paVktzVXNDdFlrdmJCMTRIVTJJbmVOQ2VKd0RwWDBTY21QdU1Hdl9BLURXOVhvZVdnZ0JCWFdteml5NHJGUUJOdUJFaDM4LUk4T0Rwb2c0RkEwNWNDZ2tRTVhNZVhwNXdBSw",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/11/20/theater/george-floyd-musical-playbill-busted-broadway.html",
+     "feed": "nyt-theater"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "995541c5aa",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-20T20:42:07+00:00",
+   "published": "2026-11-20T08:00:00+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Humbug!",
+   "title": "Matt Doyle, Arielle Jacobs and More to Star in HUMBUG! The Musical at Utah Valley University",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSWN6bW8zWVZrdjUxMHppT3RiMXVYOG8xYzBxdlNjQkZTbTNBN3dnejI5Z0FLMlRkRDJMTTlBWUlvTzZzMWJlS25XVDY1S3l5UGx1YXR5ZVpkaXBzWHU5b0pzYUE5bW1aVmU2akxCSkNLTnpvNjhXc2hXNFljRGlRMWNyQXF3SlI3emowcC1md0p4TTNrZmhFcW9HZGFiZFlNaTZFQ2NFVWFmR1VJUno5NnltVjVfVGVEUTlTQWFxSHZyRFE5NS1vWmIyRVdIcTROTEtB",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "5364b2fd67",
@@ -7676,35 +7708,6 @@
    "status": "review"
   },
   {
-   "id": "f645c64505",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-19T23:45:00+00:00",
-   "published": "2026-11-19T08:00:00+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "George Floyd the Musical",
-   "title": "Playbill Apologizes for Posting Casting Notice for ‘George Floyd the Musical’",
-   "quote": "",
-   "quoteSource": "Variety",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Variety",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVV0aHUtUXBrbUFjTHVMR2JyMDBHYXgtQ1NLZUx2UkFDUkRDQTFiOENYTkVqbjB0RkJxbGw2WTlpc1V4ZDVKOXBjY3pzaEt3QzREeWNsaTNuRDJUZG5iMjZXOTJBVC1wOFR5SlRDNVBaZ1NIVGwzLW4zTVVzY2VpTHJwRl9ORzl0YTRuV1RNN1o4UV83X0dzWXI5dkVUemxPd0RHemZR",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "19efe243f5",
    "priority": 3,
    "watched": [],
@@ -7732,6 +7735,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "f645c64505",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-19T23:45:00+00:00",
+   "published": "2026-11-19T08:00:00+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "George Floyd the Musical",
+   "title": "Playbill Apologizes for Posting Casting Notice for ‘George Floyd the Musical’",
+   "quote": "",
+   "quoteSource": "Variety",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVV0aHUtUXBrbUFjTHVMR2JyMDBHYXgtQ1NLZUx2UkFDUkRDQTFiOENYTkVqbjB0RkJxbGw2WTlpc1V4ZDVKOXBjY3pzaEt3QzREeWNsaTNuRDJUZG5iMjZXOTJBVC1wOFR5SlRDNVBaZ1NIVGwzLW4zTVVzY2VpTHJwRl9ORzl0YTRuV1RNN1o4UV83X0dzWXI5dkVUemxPd0RHemZR",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "bf05fea987",
@@ -13356,35 +13388,6 @@
      "name": "The New York Times",
      "url": "https://www.nytimes.com/2026/11/08/theater/the-charioteer-review.html",
      "feed": "nyt-theater"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "61f3f3998c",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-07T16:00:23+00:00",
-   "published": "2026-11-07T16:00:23+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "s Playing on Broadway: New Year",
-   "title": "What's Playing on Broadway: New Year's Week 2026/27",
-   "quote": "The holidays are coming! If your holiday plans include seeing a Broadway show, take note of the special holiday schedules for this Christmas/New Year's week.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-812af80a2c3c0ac9078e48b49e7cae1b.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Whats-Playing-on-Broadway-New-Years-Week-202627-20261107",
-     "feed": "broadwayworld"
     }
    ],
    "status": "review"
