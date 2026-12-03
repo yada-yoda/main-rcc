@@ -87,7 +87,8 @@
         "https://www.instagram.com/heyfrank/",
         "https://letterboxd.com/heyfrank/",
         "https://www.imdb.com/name/nm16283183/",
-        "https://resumes.actorsaccess.com/frankrizzo"
+        "https://resumes.actorsaccess.com/frankrizzo",
+        "https://www.broadwayworld.com/people/frank-l-rizzo/"
       ],
       "performerIn": [
         {"@id": "https://rizzo.cc/#movie-deadly-domicile"},
@@ -675,11 +676,16 @@ section + section{border-top:1px solid var(--line)}
 .headshot-gallery{
   display:flex;gap:8px;margin-top:18px;flex-wrap:wrap;
 }
-@media (max-width:760px){.headshot-gallery{justify-content:center}}
+@media (max-width:760px){.headshot-gallery{justify-content:center;width:100%}}
+/* Tiles are 65px but shrink together on narrow phones so the whole row
+   (looks plus the PDF tile) stays on one line: the row width minus the
+   8px gaps, divided by the tile count --n that the build writes on the
+   container. Never below a 44px tap target; past that the row wraps. */
 .headshot-gallery button{
   background:transparent;border:1px solid var(--line-2);border-radius:6px;
   padding:0;overflow:hidden;cursor:pointer;
-  height:65px;width:65px;
+  width:clamp(44px, calc((100% - (var(--n, 5) - 1) * 8px) / var(--n, 5)), 65px);
+  aspect-ratio:1;height:auto;
   transition:border-color .15s ease, transform .15s ease;
 }
 .headshot-gallery button:hover{border-color:var(--accent);transform:translateY(-1px)}
@@ -688,7 +694,8 @@ section + section{border-top:1px solid var(--line)}
 /* PDF tile at the end of the row: same footprint as a thumbnail, dashed so
    it reads as "a file", not another look. Downloads the print-ready PDF. */
 .headshot-gallery a.pdf{
-  height:65px;width:65px;border-radius:6px;
+  width:clamp(44px, calc((100% - (var(--n, 5) - 1) * 8px) / var(--n, 5)), 65px);
+  aspect-ratio:1;height:auto;border-radius:6px;
   border:1px dashed var(--line-ui);background:rgba(255,255,255,.03);
   display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
   color:var(--muted);text-decoration:none;
@@ -710,6 +717,17 @@ section + section{border-top:1px solid var(--line)}
 }
 @media (pointer:coarse), (max-width:720px){
   .socials a{width:44px;height:44px}
+}
+/* Small phones: keep the six 44px circles on one row by shrinking the
+   gap between them (10px down to a 6px floor). Six need 6*44 + 5*6 =
+   294px; the row is the viewport minus 48px of padding, so that fits
+   from a 342px viewport up. Below that, wrap evenly as 3 + 3 by capping
+   the row at three circles plus two 10px gaps, never 5 + 1 or 4 + 2. */
+@media (max-width:420px){
+  .socials{column-gap:clamp(6px, calc((100% - 264px) / 5), 10px)}
+}
+@media (max-width:342px){
+  .socials{column-gap:10px;max-width:152px;margin-left:auto;margin-right:auto}
 }
 .socials a:hover{
   border-color:var(--accent);color:var(--accent);
@@ -1477,6 +1495,9 @@ footer .hits[hidden]{display:none}
           <a href="https://resumes.actorsaccess.com/frankrizzo" target="_blank" rel="noopener" aria-label="Actors Access" title="Actors Access">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6.5" width="19" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="12" y="15" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs" font-size="8" font-weight="900" fill="currentColor" font-family="Montserrat, sans-serif">AA</text></svg>
           </a>
+          <a href="https://www.broadwayworld.com/people/frank-l-rizzo/" target="_blank" rel="noopener" aria-label="BroadwayWorld" title="BroadwayWorld">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6.5" width="19" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="12" y="14.9" text-anchor="middle" textLength="13" lengthAdjust="spacingAndGlyphs" font-size="7" font-weight="900" fill="currentColor" font-family="Montserrat, sans-serif">BWW</text></svg>
+          </a>
           <a href="mailto:frank@rizzo.cc?subject=Inquiry%20via%20Rizzo.cc" aria-label="Email" title="Email">
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6.5 9 6 9-6"/></svg>
           </a>
@@ -1484,7 +1505,7 @@ footer .hits[hidden]{display:none}
         <!-- /EDIT: socials -->
 
         <!-- EDIT: headshot-gallery — auto-generated from data/headshots.yml. Add looks via the CMS (Headshots collection); thumbnails swap into the main headshot when clicked. -->
-        <div class="headshot-gallery" aria-label="Headshot gallery">
+        <div class="headshot-gallery" style="--n:5" aria-label="Headshot gallery">
           <button type="button" class="active" data-src="assets/headshots/04-navy-polo.jpg" aria-label="Navy dress shirt">
             <img src="assets/headshots/04-navy-polo.jpg" alt="Navy dress shirt" loading="lazy">
           </button>
@@ -1886,7 +1907,7 @@ footer .hits[hidden]{display:none}
 
 <!-- EDIT: footer — auto-generated from data/site.yml > footer. Version chip controlled by show_version. -->
 <footer>
-  © <span id="yr"></span> Rizzo.cc<a class="flink" href="https://rizzo.cc/blog/" title="Short posts on acting, comedy and the tools behind this site">Blog</a> <span class="ver">v0.17.0</span><span class="hits" id="hits" hidden></span>
+  © <span id="yr"></span> Rizzo.cc<a class="flink" href="https://rizzo.cc/blog/" title="Short posts on acting, comedy and the tools behind this site">Blog</a> <span class="ver">v0.18.0</span><span class="hits" id="hits" hidden></span>
 </footer>
 <!-- /EDIT: footer -->
 
