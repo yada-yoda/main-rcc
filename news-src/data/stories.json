@@ -1621,7 +1621,7 @@
      "feed": "gn-to-star"
     },
     {
-     "name": "Broadway Shows",
+     "name": "Broadway",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHRuQkVfNFJPeWZJMjlLTnphQlFKLUlHSzVSbmJveFFmWi1kWlZQV1lmZHZtbUFGOGx3SF9NeE5uSWNDaENDNk1CdFZEMG1nT2tZY0RkZmd3QldmaGp2dXZPNVF3dGU4SjBQZFE2cUNXVW9Ta0pZTFpIRmNGTVdScGN6RThHOG9KQUJEWWFFQzJMc2JqUWd6enkwa1ZWUQ",
      "feed": "gn-to-star"
     }
@@ -2488,6 +2488,35 @@
    "status": "published"
   },
   {
+   "id": "80d9c23c41",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-05T16:53:16+00:00",
+   "published": "2026-12-05T16:53:16+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "Studio 54",
+   "placedBy": "venue",
+   "type": "new production",
+   "show": "The Rocky Horror Show",
+   "title": "Susan Sarandon Visits THE ROCKY HORROR SHOW On Broadway",
+   "quote": "Susan Sarandon, who played Janet Weiss in the 1975 cult classic The Rocky Horror Picture Show, stopped by Studio 54 on December 4 to see the Broadway revival of The Rocky Horror Show. The production shared a photo from her visit on its official Instagram account.",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-58b21beccfc16a2836dd8a0a251cd51c.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Susan-Sarandon-Visits-THE-ROCKY-HORROR-SHOW-On-Broadway-20261205",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "45823ccb9e",
    "priority": 3,
    "watched": [],
@@ -2515,6 +2544,35 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "57d00d573b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-09-18T17:33:41+00:00",
+   "published": "2026-12-04T21:28:07+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Midnight",
+   "title": "Full Cast Revealed for Todrick Hall’s New Musical ‘Midnight’ Ahead of Off-Broadway Debut",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0FfOWRsNjVsdWVUZ050VkkzbWx4dUR0OVotelpfcHQ2MjJaYUNBWjhGaFJjS0NsSTBUWlhvMUFfZHRHRkR0dWxFZGpqTXVyQUdFWUdkVlBoZHQ5UkJycXNGaXhlNkR1cWpIdHBsUlpDam9EU3hvN2N3Z3pXbnRFMU5QcXVxUWpBRkl1VWI5MW9DMXJ2eTJCVGI5dHp6cHhQRUlrUjA0ZzFwdUIxdVowU2RNTklGbm5yZDFINnZn",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "8be589e621",
@@ -2747,6 +2805,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "20c38697a6",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-04T15:27:00+00:00",
+   "published": "2026-12-04T15:27:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Real Housewives Rumors Finds Its Real Off-Broadway Husbands",
+   "quote": "",
+   "quoteSource": "Playbill",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdlF2OGF4amxOM3JTY3g5bGtaTDd3eTg5SmllNUQ5bGdGSGEyTmlYaVBncExqaF9nV0l0MTR0WEVrbTc3blo5dTZTaEZDTFcxNHpLWTAyc0c0dEU4MWlROTlnRlo1RmJjRmdWOWxjRHlsUHJmdHNsdUpfZzJVcEZNNzBxS1lFLTFQMm12a3ctYUdGQQ",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "a6ea8360b1",
@@ -4059,35 +4146,6 @@
    "status": "review"
   },
   {
-   "id": "57d00d573b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-09-18T17:33:41+00:00",
-   "published": "2026-12-02T20:18:59+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Midnight",
-   "title": "Full Cast Revealed for Todrick Hall’s New Musical ‘Midnight’ Ahead of Off-Broadway Debut",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0FfOWRsNjVsdWVUZ050VkkzbWx4dUR0OVotelpfcHQ2MjJaYUNBWjhGaFJjS0NsSTBUWlhvMUFfZHRHRkR0dWxFZGpqTXVyQUdFWUdkVlBoZHQ5UkJycXNGaXhlNkR1cWpIdHBsUlpDam9EU3hvN2N3Z3pXbnRFMU5QcXVxUWpBRkl1VWI5MW9DMXJ2eTJCVGI5dHp6cHhQRUlrUjA0ZzFwdUIxdVowU2RNTklGbm5yZDFINnZn",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "7ee9c34335",
    "priority": 3,
    "watched": [],
@@ -4344,6 +4402,35 @@
      "name": "Chicago Reader",
      "url": "https://chicagoreader.com/performing-arts/theater/theater-review/home-im-darling-timeline-theatre/",
      "feed": "chicago-reader"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "f7f7070d6d",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-02T15:21:28+00:00",
+   "published": "2026-12-02T15:21:28+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Jacqueline B. Arnold Sets Return to Broadway's Chicago; Joseph Aued, Brandon Leffler Will Join Cast",
+   "quote": "",
+   "quoteSource": "Playbill",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGZHbURxV0I2UzJkUWt3OWpOc0l0SU51SFRFSk5LTS1Wdl9JRXZSbjRRMlJIdGRZZGRUaEVxTFpLeGpQdndvTl81SU1OSDV4S3lnS0NPLTV5YXRQc3BRemRGSkxEYlJCLThHOU5KZlQ5ZFdmSXpKRUl3MDU5MTRFWkpZNDNOdS1GeXEzZ083VnVUak91TXE2RmoxNDVid3FzMjZHNUtKWF9udGpIc25YUWdzdHMwTVNZTnRkNnlUSVRQQQ",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -6040,7 +6127,7 @@
    "priority": 3,
    "watched": [],
    "firstSeen": "2026-11-26T15:25:38+00:00",
-   "published": "2026-11-26T15:25:38+00:00",
+   "published": "2026-11-26T08:00:00+00:00",
    "city": "New York",
    "tier": "Broadway",
    "venue": null,
@@ -7510,6 +7597,35 @@
      "name": "Broadway News",
      "url": "https://www.broadwaynews.com/catching-up-with-broadway-advocacy-coalition-on-its-10th-anniversary/",
      "feed": "broadway-news"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "13d78f4037",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-24T11:22:38+00:00",
+   "published": "2026-11-24T11:22:38+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "new production",
+   "show": "Port of Entry",
+   "title": "ATPT Announces Final Season of “Port of Entry”",
+   "quote": "",
+   "quoteSource": "Choose Chicago",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Choose Chicago",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMi00bGJ6ZmZOZ2toR0RmYmF5YWdaY19ORzdnazJTXzJCaVAwdkpIM2cwVzRRM29GUVV4WXppNjYtaUltUHJKV083Ulp2MFlOSnM0YXROZC1xODdhZTFwd19kWVJpTkZpZmp5NWluU3NobDk1Y1k5dl9ZeTd3ZmN6YlpqcTliRXlwOTU3WUQ4a09HOXhQZkR3",
+     "feed": "gn-chicago-announces"
     }
    ],
    "status": "review"
@@ -10416,35 +10532,6 @@
    "status": "published"
   },
   {
-   "id": "91c583225d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-19T14:15:00+00:00",
-   "published": "2026-11-19T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Birthright",
-   "title": "Jonathan Spector’s Acclaimed ‘Birthright’ Sets Spring Broadway Opening",
-   "quote": "",
-   "quoteSource": "Deadline",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXhlZmcydUZXcWRaNDA2azQzek02SU5lQWdwX2hEazRCY295OTFPZEx3N1lhQWlTMEVvNzB1Q3hqWXBiMVNvLVF6aGNYTFVCM3BBbmdmTHp2b0FzYVdMVW0xMVVXODFSNnpNekhTVzhKQlFnSndlcGwxaEg4M1lZX2tHVQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "55e2ba0dd4",
    "priority": 3,
    "watched": [],
@@ -10559,6 +10646,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "91c583225d",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-19T14:15:00+00:00",
+   "published": "2026-11-19T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Birthright",
+   "title": "Jonathan Spector’s Acclaimed ‘Birthright’ Sets Spring Broadway Opening",
+   "quote": "",
+   "quoteSource": "Deadline",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXhlZmcydUZXcWRaNDA2azQzek02SU5lQWdwX2hEazRCY295OTFPZEx3N1lhQWlTMEVvNzB1Q3hqWXBiMVNvLVF6aGNYTFVCM3BBbmdmTHp2b0FzYVdMVW0xMVVXODFSNnpNekhTVzhKQlFnSndlcGwxaEg4M1lZX2tHVQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "f645c64505",
@@ -11054,35 +11170,6 @@
    "status": "review"
   },
   {
-   "id": "d67a9a4728",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-18T18:41:35+00:00",
-   "published": "2026-11-18T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "The Apple Boys",
-   "title": "Cast set for 'The Apple Boys' off Broadway",
-   "quote": "",
-   "quoteSource": "New York Theatre Guide",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3hSM3RPSG9tUWNUMmNZOERnX0hLT0pLWS15eHhCQ1VjQ1lSSzgwTmlwcFZCUHYwS0NRM1Q4LUV1THVfUzBybGp6UDM4SXljNTRaYlExdlVxaDNsWm1IRzRBVmdLYllCWERRQnhxaHhNTkpSaFJyYzF3UHVwamlQa0RZeDZEdm1FbUVSVm9FbjhJNVVGVnpERmZB",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "bf05fea987",
    "priority": 3,
    "watched": [],
@@ -11110,6 +11197,35 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "d67a9a4728",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-18T18:41:35+00:00",
+   "published": "2026-11-18T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "The Apple Boys",
+   "title": "Cast set for 'The Apple Boys' off Broadway",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3hSM3RPSG9tUWNUMmNZOERnX0hLT0pLWS15eHhCQ1VjQ1lSSzgwTmlwcFZCUHYwS0NRM1Q4LUV1THVfUzBybGp6UDM4SXljNTRaYlExdlVxaDNsWm1IRzRBVmdLYllCWERRQnhxaHhNTkpSaFJyYzF3UHVwamlQa0RZeDZEdm1FbUVSVm9FbjhJNVVGVnpERmZB",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "89bc642689",
@@ -12367,267 +12483,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "9cb03cafc6",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-03T12:00:00+00:00",
-   "published": "2026-11-14T21:00:22+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": "Chicago",
-   "title": "CHICAGO’s Original 1996 Broadway Revival Cast: Where Are They Now?",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObWc3Q3MwdUNGVDRsRUVxUWk3RGVJT3RrLVpPWHBYR25yNlhoUXlwZWZtOHNXVlhESGxPT09MQU5yUE5GVjVIbXVwOVJNSUVaRFpaTjEwQTZoZzFCQVF2VW5HT09Xb05JcC1acDBPbUFOMHFmNllneXRjVzFmT3JLeGtLY0Ixb3RnbFFhanpfZEVadS1Ma3FkM0hwWk54OHVNT24xNW5KQkxpRE1CZHY4",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "6b19109691",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-14T17:00:23+00:00",
-   "published": "2026-11-14T17:00:23+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Exclusive: How and Where Broadway Stars Are Working Out and Building Strength",
-   "quote": "Performing eight shows a week is an incredibly demanding job for even the most experienced Broadway performer. Not only is it crucial to keep your voice in tip-top shape, but staying healthy and strong is of the utmost importance.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-00feb4c8314aeb736ff3972584636278.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Exclusive-How-and-Where-Broadway-Stars-Are-Working-Out-and-Building-Strength-20261114",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "8679c28d87",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-14T13:00:29+00:00",
-   "published": "2026-11-14T13:00:29+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": null,
-   "title": "Atlantic Acting School Takes Over Our Instagram Today",
-   "quote": "Ever wonder what a day in the life of a student at Atlantic Acting School is like? Tune in to our Instagram Story today to step inside the world-renowned acting conservatory in NYC.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-4785c5b747627eecec906bfdd29c528a.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Atlantic-Acting-School-Takes-Over-Our-Instagram-Today-20261114",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "240cfdb6d6",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-14T12:56:07+00:00",
-   "published": "2026-11-14T12:56:08+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "School Girls,",
-   "title": "Broadway Last Chance: ‘School Girls,’ ‘Two Strangers,’ ‘Imaginary Invalid’",
-   "quote": "The final curtain call is approaching for Jocelyn Bioh’s comedy, Bill Irwin’s take on Molière and a meet-cute musical. Plus, a few more titles to put on your holiday must-see list.",
-   "quoteSource": "The New York Times",
-   "image": "https://static01.nyt.com/images/2026/11/13/multimedia/13cul-last-chance-broadway-schoolgirls-hclw/13cul-last-chance-broadway-schoolgirls-hclw-mediumSquareAt3X.jpg",
-   "imageCredit": "Sara Krulwich/The New York Times",
-   "imageWidth": 1800,
-   "imageHeight": 1800,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The New York Times",
-     "url": "https://www.nytimes.com/2026/11/13/theater/broadway-shows-closing-school-girls-two-strangers.html",
-     "feed": "nyt-theater"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "4194724204",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-13T16:32:31+00:00",
-   "published": "2026-11-13T16:32:31+00:00",
-   "city": "Chicago",
-   "tier": "Chicago major",
-   "venue": "Studebaker Theater",
-   "placedBy": "venue",
-   "type": null,
-   "show": null,
-   "title": "The Underground Railroad moves south in Mexodus",
-   "quote": "Nygel D. Robinson (L) and Brian Quijada in Mexodus at the Studebaker Theater \" data-large-file=\"https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/11/Mexodus_15_Thomas-Mundell-scaled-e1794586929268.jpg?fit=780%2C520&ssl=1\" /> Mexodus , through 11/21 at the Studebaker Theater The post The Underground Railroad…",
-   "quoteSource": "Chicago Reader",
-   "image": "https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/11/Mexodus_15_Thomas-Mundell-scaled-e1794586929268.jpg?fit=1024%2C683&ssl=1",
-   "imageCredit": "Chicago Reader",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Chicago Reader",
-     "url": "https://chicagoreader.com/performing-arts/theater/theater-review/mexodus-studebaker-theater-teatro-vista/",
-     "feed": "chicago-reader"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "05757715bf",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-13T15:59:09+00:00",
-   "published": "2026-11-13T15:59:09+00:00",
-   "city": "Chicago",
-   "tier": "Chicago storefront",
-   "venue": "A Red Orchid Theatre",
-   "placedBy": "venue",
-   "type": null,
-   "show": null,
-   "title": "Heroes of the Fourth Turning captures right-wing angst",
-   "quote": "Beck Nolan (L), Kirsten Fitzgerald, Nate Santana, Magdalena Dalzell, and Isa Grosforean in Heroes of the Fourth Turning at A Red Orchid Theatre \" data-large-file=\"https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/11/Heroes-of-the-Fourth-Turning-1.-Photo-by-Evan-Hanover-e1794584898110.jpg?fit=780%2C520&ssl=1\"…",
-   "quoteSource": "Chicago Reader",
-   "image": "https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/11/Heroes-of-the-Fourth-Turning-1.-Photo-by-Evan-Hanover-e1794584898110.jpg?fit=1024%2C683&ssl=1",
-   "imageCredit": "Chicago Reader",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Chicago Reader",
-     "url": "https://chicagoreader.com/performing-arts/theater/theater-review/heroes-of-the-fourth-turning-red-orchid-theatre/",
-     "feed": "chicago-reader"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "db1975a44d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-13T15:49:26+00:00",
-   "published": "2026-11-13T15:49:26+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "new production",
-   "show": null,
-   "title": "From The Subtext Archive: Larissa FastHorse in 2016",
-   "quote": "In this repost of a 10-year-old interview, the Native writer talks about her work with Cornerstone Theater, her time as a ballet dancer, and a new play she's working on, about a politically correct Thanksgiving play.",
-   "quoteSource": "American Theatre",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "American Theatre",
-     "url": "https://www.americantheatre.org/2026/11/13/from-the-subtext-archive-larissa-fasthorse-in-2016/",
-     "feed": "american-theatre"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "aed8d7264d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-13T15:23:06+00:00",
-   "published": "2026-11-13T15:23:06+00:00",
-   "city": "Chicago",
-   "tier": "Chicago storefront",
-   "venue": "Athenaeum Center",
-   "placedBy": "venue",
-   "type": null,
-   "show": null,
-   "title": "A fresh start leads to old questions in A Body of Water",
-   "quote": "Lori Rohr (L) and Jamie Ewing in A Body of Water at Elsinore Ensemble \" data-large-file=\"https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/11/Elsinore-A-Body-of-Water-3.jpeg?fit=780%2C520&ssl=1\" /> A Body of Water , through 11/22, Elsinore Ensemble at Athenaeum Center for Thought and Culture The post A fresh…",
-   "quoteSource": "Chicago Reader",
-   "image": "https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/11/Elsinore-A-Body-of-Water-3.jpeg?fit=1024%2C683&ssl=1",
-   "imageCredit": "Chicago Reader",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Chicago Reader",
-     "url": "https://chicagoreader.com/performing-arts/theater/theater-review/body-of-water-elsinore-ensemble/",
-     "feed": "chicago-reader"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "01cddfc2e0",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-13T08:00:00+00:00",
-   "published": "2026-11-13T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Hamilton",
-   "title": "Now Casting: Join the Cast of Broadway’s ‘Hamilton’ + 3 More Gigs",
-   "quote": "",
-   "quoteSource": "Backstage",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Backstage",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVd2UU5RLWRteVNzZnA2ZUFNNTRQV0pUUDFTOWRmYnJZWTZOUGk2RWg0TzJHQzlDd0pnVnRLUVIwd0VlRmxNVF96SS1aVVBZUkZLeUJEYVpheWhJRlNYcnZTS1BuZzd4VXdaaEtlZ0dpb2hVbkNoU3dMZnNfaThnNHFaN2VnZw",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
   }
  ]
 }
