@@ -992,7 +992,7 @@
    "priority": 2,
    "watched": [],
    "firstSeen": "2026-11-25T15:23:10+00:00",
-   "published": "2026-11-25T15:23:10+00:00",
+   "published": "2026-11-25T08:00:00+00:00",
    "city": null,
    "tier": null,
    "venue": null,
@@ -1582,6 +1582,42 @@
    "status": "review"
   },
   {
+   "id": "0e82f6fe1d",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-11-12T08:00:00+00:00",
+   "published": "2026-11-20T08:00:00+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Purple Rain",
+   "title": "Jordan Fisher set to star in upcoming ‘Purple Rain’ musical.",
+   "quote": "",
+   "quoteSource": "Thepostathens",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Jordan Fisher",
+     "knownFor": "American singer and actor",
+     "score": 28,
+     "qid": "Q19955856"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Thepostathens",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXU3YzBnRldDaTN2RHNGODA5N0N2dEdJb3YxWk40U0NSaEI1ZG4xeUUyZHBlWXlROFFJeVBTd0otcE5OX2F5amwwZ1owZGNxeHNZOUZBUUhZLUxMbDZUcFQxemd4dE0xbkRoVElCVGwteGJMQlFuM1FoU19TZ2dkTXd0eE54YS1oVnFUWDR6bEF0R3plcEZ4WVEySy1fdw",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "ad0cbe3717",
    "priority": 2,
    "watched": [],
@@ -1626,7 +1662,7 @@
      "feed": "gn-to-star"
     },
     {
-     "name": "Broadway",
+     "name": "Broadway Shows",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHRuQkVfNFJPeWZJMjlLTnphQlFKLUlHSzVSbmJveFFmWi1kWlZQV1lmZHZtbUFGOGx3SF9NeE5uSWNDaENDNk1CdFZEMG1nT2tZY0RkZmd3QldmaGp2dXZPNVF3dGU4SjBQZFE2cUNXVW9Ta0pZTFpIRmNGTVdScGN6RThHOG9KQUJEWWFFQzJMc2JqUWd6enkwa1ZWUQ",
      "feed": "gn-to-star"
     }
@@ -2500,45 +2536,120 @@
    "status": "published"
   },
   {
-   "id": "0e82f6fe1d",
-   "priority": 2,
+   "id": "421e2b7048",
+   "priority": 3,
    "watched": [],
-   "firstSeen": "2026-11-12T08:00:00+00:00",
-   "published": "2026-11-14T17:31:07+00:00",
-   "city": "New York",
-   "tier": "Broadway",
+   "firstSeen": "2026-12-06T15:30:05+00:00",
+   "published": "2026-12-06T15:30:05+00:00",
+   "city": null,
+   "tier": null,
    "venue": null,
    "placedBy": "none",
    "type": "casting",
-   "show": "Purple Rain",
-   "title": "Jordan Fisher set to star in upcoming ‘Purple Rain’ musical.",
+   "show": "Mamma Mia",
+   "title": "Amanda Seyfried Sings ‘Mamma Mia’ And Pitches A Third Film On SNL",
+   "quote": "Amanda Seyfried brought ABBA to Studio 8H during her Saturday Night Live hosting debut on Saturday, December 5. In her opening monologue, the actress said she hoped to make a third Mamma Mia!",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-24b155caad272520169fa9b971b7d05c.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Amanda-Seyfried-Sings-Mamma-Mia-And-Pitches-A-Third-Film-On-SNL-20261206",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "334f8adc0f",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-06T13:10:54+00:00",
+   "published": "2026-12-06T13:10:54+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Whitney Leavitt’s Broadway Vocals Divide the Internet. Inside the Debate Over Celebrity Stunt Casting",
    "quote": "",
-   "quoteSource": "Thepostathens",
+   "quoteSource": "People",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
    "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Jordan Fisher",
-     "knownFor": "American singer and actor",
-     "score": 28,
-     "qid": "Q19955856"
-    }
-   ],
+   "celebs": [],
    "sources": [
     {
-     "name": "Thepostathens",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXU3YzBnRldDaTN2RHNGODA5N0N2dEdJb3YxWk40U0NSaEI1ZG4xeUUyZHBlWXlROFFJeVBTd0otcE5OX2F5amwwZ1owZGNxeHNZOUZBUUhZLUxMbDZUcFQxemd4dE0xbkRoVElCVGwteGJMQlFuM1FoU19TZ2dkTXd0eE54YS1oVnFUWDR6bEF0R3plcEZ4WVEySy1fdw",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "Love London Love Culture",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWM4VXEzcTNjc3N4ZV9yaW9vQWM2M1o3eU53TXNEbWVjdHlCa1RVX3duMlZpWkVBUElHSWQ1RmdBRGEybS0wbjZGSFZZTkR3bUNtMXJ0SWM1WnFUdExoRVFyVUJlYm1kTEpSNmpuM3RvU0VjbUNXRGNLMmJ1VFhtWWE1R192emRyVnJ4YlFwaUh4RlJ4bFVVUV8yV1oxRkFH0gGmAUFVX3lxTE5QcldlRHZZTEhKc0FPNXBUaTk5X1Y0cHA3ME9QUTE2R1dLaGNqVFJnQy1iRzFKNG43azNEU2t1bW5Na2FvQjU2d0EtVV8wUGxpSFpjdTRVdkNrdmt4bXlXUTZfWnluZVNJbkl6Ry0wRmdENHRwdDFTTXZlczk5ODdMSkd6dkJNdFdPQlU3TEdib3JIVkx3X2pCRFlTOVViVDhGb21Tbmc",
-     "feed": "gn-to-star"
+     "name": "People",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWWszSDFTdVVwS05lbC1wVEJJMDZmNW04NjF3WVBtODhyMmstcldHdF9xTF9EQzBGV2VJLUtFd2cyS3cwdWRtbENoVk5YcVpBZWtLbWh6T0hnR3JzUzlUajZOSzRBUTdnSnk2NDBjTldFWnFpMlpTb0FjLVR4ZjQ5cjNFMi04YWtQcGRselg5VQ",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "5c56a7c3bc",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-06T12:00:24+00:00",
+   "published": "2026-12-06T12:00:24+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Play BroadwayWorld's Sunday Crossword: December 6, 2026",
+   "quote": "This week's BroadwayWorld Crossword is up, and it rewards anyone who read the news closely. There are 15 answers in a 15x14 grid, and every clue comes from the week's theatre headlines.Eight of the answers are people.",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/logo-300-preview.png",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Play-BroadwayWorlds-Sunday-Crossword-December-6-2026-20261206",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "0bc9d31136",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-06T07:52:35+00:00",
+   "published": "2026-12-06T07:52:35+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Broadway Holocaust play cast members back Israel boycotts",
+   "quote": "",
+   "quoteSource": "Israel Hayom",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Israel Hayom",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTmdsMy01ZXFGaF9hSTJhVm5QaDlUeVFDRnlXRGQ3dUpILVdDdjhiUUtCTDBueGhZbFlydHRjSjZ5MWFaS0VUb25NV3ZWTGxlRmdTTmltZENidU4wdHlTWTZJT3JveFBfcHl1RzNWLVpKVFUyNGxnU0ZTd0g3WFcxZWU0bTMtOEE",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "80d9c23c41",
@@ -2565,6 +2676,35 @@
      "name": "BroadwayWorld",
      "url": "https://www.broadwayworld.com/article/Susan-Sarandon-Visits-THE-ROCKY-HORROR-SHOW-On-Broadway-20261205",
      "feed": "broadwayworld"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "7616a02da5",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-10-23T14:16:47+00:00",
+   "published": "2026-12-05T08:25:21+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Galileo",
+   "title": "‘Galileo’ Announces Full Broadway Cast Ahead of November Opening",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3dQWFRHT0EzS0kyeGZKTE1Ic3hlZXZrYXNsUko5S2tjdXdOVXNnaHFfWV9pVlJNa2dNbUFqYjVEWnJQR2l0ajFtdjRidFdFRWR5V1RrWjhWbS1iVDJPVDF5cWR4UU5IUkxWN3RoVERDbDVIWDM0a3FCUjVkal9QUkdYN3NaX1dTMTVtZFk0WmdUWkZsdVFXTC1iTk9aM3c",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "published"
@@ -2926,7 +3066,7 @@
    "city": "New York",
    "tier": "Broadway",
    "venue": "Shubert Theatre",
-   "placedBy": "venue",
+   "placedBy": "words",
    "type": "opening",
    "show": "Galileo",
    "title": "Neil deGrasse Tyson to Host Post-Show Talk at GALILEO on Broadway",
@@ -3063,6 +3203,35 @@
    "status": "published"
   },
   {
+   "id": "002527c229",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-04T13:07:07+00:00",
+   "published": "2026-12-04T13:07:07+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Much Ado About Nothing",
+   "title": "Mason Alexander Park makes their Broadway debut in 'Much Ado About Nothing'",
+   "quote": "",
+   "quoteSource": "Spectrum News NY1",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Spectrum News NY1",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQWYzdzBtaWI4dENmeldRVXEzTkd5S3FWdnlPR2dERndOUjNNQlFWRnNISWJPUkdCMVN1Sk9WNWxRU0hXZlJEX0cyejRMUUNuamhfc0l6NVo4RjdNc195b09oV3JZc0t1QklDMzg5alM5VjU5RWl0QkFCdXF5N3ROc1pGRTduN1RvV25FZDl2Y0QyQVJmdkw4QnUzNUY3M2FSYXVJNWpseTVSNGZPazQwc0dZNENOWElWb1h3cVd0V1RYZ2pKMlhkdEdEd2lNUnVi",
+     "feed": "gn-bway-debut"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "3e365381ca",
    "priority": 3,
    "watched": [],
@@ -3163,7 +3332,7 @@
    "show": null,
    "title": "Start Your Engines: Michelle Visage Makes Broadway Debut in Schmigadoon!",
    "quote": "",
-   "quoteSource": "Broadway Shows",
+   "quoteSource": "Broadway",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -3171,7 +3340,7 @@
    "celebs": [],
    "sources": [
     {
-     "name": "Broadway Shows",
+     "name": "Broadway",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGNxNTFvaUN5Z25zalR1WU9QbHROZUFCc0g4U0ZadjJ6b3Z6V3RYNTdmM3JFZm9md25yX09uMGJFR2hXMkVHM2tpYWlzRGY3LVh1QW5nQnV1YUpSZ2pXNFAwQUE3ajVCaFVqUTh0RTUyRXNaX09pY1lVelVLbDZqNm9VVURKaG1NZmdmRjkzZEpkeGtiWG1xOVRSVHRjUWtXZUNxcjYyTnhheGVx",
      "feed": "gn-bway-debut"
     }
@@ -3351,6 +3520,40 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "a73830d51b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-02T08:00:00+00:00",
+   "published": "2026-12-03T20:38:07+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "The Rocky Horror Show",
+   "title": "Alex Newell to join 'The Rocky Horror Show' Broadway cast",
+   "quote": "They will play Riff Raff beginning December 22.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/144124-14.jpg",
+   "imageCredit": "Broadway News",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa3lEUVVBRjl4TmN1MVpDMTQ0RGhGQzFTVTdReGRPOGZ3eUNEQnpUUGd5Z3Q5WlR6VmpHa0Q4X0ROTWxZaDdXQXVDYS15VU1pdHFOZkp2MzdSa1pfWnNwcHZuMFBhYVdaT3JWVE5WRzk2LV9iVHFOMFpvX1Q2eEVrWnJiU3VWNHlBMXRySGkta3RrUGJsLTZtYlptS1BGamtrOHNEYVcwZGJfN3hfV3c",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/alex-newell-joins-broadways-the-rocky-horror-show/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "fe9819eb0b",
@@ -4018,35 +4221,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "7616a02da5",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-10-23T14:16:47+00:00",
-   "published": "2026-12-03T02:17:49+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": "Galileo",
-   "title": "‘Galileo’ Announces Full Broadway Cast Ahead of November Opening",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3dQWFRHT0EzS0kyeGZKTE1Ic3hlZXZrYXNsUko5S2tjdXdOVXNnaHFfWV9pVlJNa2dNbUFqYjVEWnJQR2l0ajFtdjRidFdFRWR5V1RrWjhWbS1iVDJPVDF5cWR4UU5IUkxWN3RoVERDbDVIWDM0a3FCUjVkal9QUkdYN3NaX1dTMTVtZFk0WmdUWkZsdVFXTC1iTk9aM3c",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "9247b5080a",
@@ -4750,40 +4924,6 @@
    "status": "review"
   },
   {
-   "id": "a73830d51b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-02T08:00:00+00:00",
-   "published": "2026-12-02T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "The Rocky Horror Show",
-   "title": "Alex Newell to join 'The Rocky Horror Show' Broadway cast",
-   "quote": "They will play Riff Raff beginning December 22.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/144124-14.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa3lEUVVBRjl4TmN1MVpDMTQ0RGhGQzFTVTdReGRPOGZ3eUNEQnpUUGd5Z3Q5WlR6VmpHa0Q4X0ROTWxZaDdXQXVDYS15VU1pdHFOZkp2MzdSa1pfWnNwcHZuMFBhYVdaT3JWVE5WRzk2LV9iVHFOMFpvX1Q2eEVrWnJiU3VWNHlBMXRySGkta3RrUGJsLTZtYlptS1BGamtrOHNEYVcwZGJfN3hfV3c",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/alex-newell-joins-broadways-the-rocky-horror-show/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "aa09418df4",
    "priority": 3,
    "watched": [],
@@ -5126,7 +5266,7 @@
     {
      "name": "Playbill",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWZFRzNQdnlWXzAtVDFVX2xrYnpMbC1sZTdNY0R1aXpKd0Q4TlhIZjY0Z19SUmJmR2NiUGw1anFHem9KSnNTc3N0RWNqcFpwYXphZVVzd3gwYlkwelNOMVJrZ1h6Rm0yN3lUUkhBZ3FLdWJfOE9CRWZ1R2U3U1dPa3p3UzFySzB0X0pVa2tpY0VwR1E3ems0UDNNdkdkQU02",
-     "feed": "gn-offbway-casting"
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -10585,6 +10725,35 @@
    "status": "published"
   },
   {
+   "id": "91c583225d",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-19T14:15:00+00:00",
+   "published": "2026-11-19T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Birthright",
+   "title": "Jonathan Spector’s Acclaimed ‘Birthright’ Sets Spring Broadway Opening",
+   "quote": "",
+   "quoteSource": "Deadline",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXhlZmcydUZXcWRaNDA2azQzek02SU5lQWdwX2hEazRCY295OTFPZEx3N1lhQWlTMEVvNzB1Q3hqWXBiMVNvLVF6aGNYTFVCM3BBbmdmTHp2b0FzYVdMVW0xMVVXODFSNnpNekhTVzhKQlFnSndlcGwxaEg4M1lZX2tHVQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "55e2ba0dd4",
    "priority": 3,
    "watched": [],
@@ -10699,35 +10868,6 @@
     }
    ],
    "status": "published"
-  },
-  {
-   "id": "91c583225d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-19T14:15:00+00:00",
-   "published": "2026-11-19T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Birthright",
-   "title": "Jonathan Spector’s Acclaimed ‘Birthright’ Sets Spring Broadway Opening",
-   "quote": "",
-   "quoteSource": "Deadline",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXhlZmcydUZXcWRaNDA2azQzek02SU5lQWdwX2hEazRCY295OTFPZEx3N1lhQWlTMEVvNzB1Q3hqWXBiMVNvLVF6aGNYTFVCM3BBbmdmTHp2b0FzYVdMVW0xMVVXODFSNnpNekhTVzhKQlFnSndlcGwxaEg4M1lZX2tHVQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
   },
   {
    "id": "f645c64505",
