@@ -880,13 +880,13 @@
    "watched": [],
    "firstSeen": "2026-11-25T20:24:05+00:00",
    "published": "2026-11-25T20:24:05+00:00",
-   "city": null,
-   "tier": null,
+   "city": "New York",
+   "tier": "Broadway",
    "venue": null,
-   "placedBy": "none",
+   "placedBy": "words",
    "type": "casting",
    "show": "Inter Alia",
-   "title": "Rosamund Pike On Starring in Spiky Stage Drama ‘Inter Alia’: “I Like to Do Things That Are Provocative”",
+   "title": "Rosamund Pike makes Broadway debut in 'Inter Alia'",
    "quote": "The actress makes her Broadway debut in the role, which sees her as a powerful criminal court judge who is \"shaken to her core.\"",
    "quoteSource": "The Hollywood Reporter",
    "image": null,
@@ -903,12 +903,17 @@
    ],
    "sources": [
     {
+     "name": "Spectrum News NY1",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2xxZTFydl9LTDEyQ2I5Tk1tLUJGdC1uaW96bzZUVnhjYjI5djB3UDlaV2U4UUFnU3VYQ2dpTW52UGlZZTFJcFRYRUdiY1NxUGwtN0dZUUFHclFyZTZHREV0VzFBS1BCWHdhYmZXcTgtTHlEWFkzelJXM3V4NTU1ZlN5RXpWdDdKX3p5eDB3TnJRNzlrX3p5ZThxdlo1QTgxbTNVejlXWmdtTnJzamdJ",
+     "feed": "gn-bway-debut"
+    },
+    {
      "name": "The Hollywood Reporter",
      "url": "https://www.hollywoodreporter.com/lifestyle/arts/rosamund-pike-inter-alia-broadway-interview-1236762507/",
      "feed": "thr-arts"
     }
    ],
-   "status": "review"
+   "status": "published"
   },
   {
    "id": "1539f4d229",
@@ -2132,6 +2137,54 @@
    "status": "published"
   },
   {
+   "id": "b3c1070141",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-11-17T02:31:13+00:00",
+   "published": "2026-11-17T02:31:13+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "The Odd Couple",
+   "title": "Steve Carrell, John C. Reilly, Laura Benanti, James Monroe Iglehart, and More to Star in THE ODD COUPLE On Broadway",
+   "quote": "",
+   "quoteSource": "Theatrely",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Steve Carrell",
+     "knownFor": "American actor and comedian",
+     "score": 71,
+     "qid": "Q216221"
+    },
+    {
+     "name": "John C Reilly",
+     "knownFor": "Step Brothers, Wreck-It Ralph",
+     "score": 63,
+     "qid": "Q223110"
+    },
+    {
+     "name": "Laura Benanti",
+     "knownFor": "American actress",
+     "score": 36,
+     "qid": "Q195129"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Theatrely",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU05weHV3MXYtTjlYRjNyUFU0YnZfenJ1dTdCYVZWVlVOLUtTSmgwd1h1Z2NiWktTVnZjZkhUUEQwTmFXU3Y1cVBWTjhYMkVfanNnZ2c3ZlVVWXQ0ektTOGx5ckRxRUR0bndCcUVvU25qeTMwbEZzclIyM0VtcENpTE83MTJpd21oODk3VFRiWHdkTTItSWhDMmgzZnVjdnRXX0IzTDZ6TUg5cmtwVXF1ZzZtUmJiZ0poa1VmMkNuc3JneGNYU3NQQmRoUFZvdmFFcll3U1FjcHM",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "521a80768d",
    "priority": 2,
    "watched": [],
@@ -2429,13 +2482,13 @@
      "feed": "gn-to-star"
     },
     {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMDdlVHlyVFo4MzFnX0xOZ2Z2TUpPYl9fSGJMSlg4RW5xdUdZb3RVa0huTVY1R1NhaWJzZUtxNG9rSGlVb2YyZ2NXMl9zZ0x5Nlc2ODhWdTZZTjFCSVFDTENybTVGOTJsLU15TDVveVNURG93LUdXbmJJWGoxRUhPRTA4NmEyTkNXTDhiQUN4WFFWci1aTU1rQmNoVXMzYWNoQUdDVG1wd3Q0WVFmRXEtVVc2NlhwYmV5TXlUU2l0NGxvTFBGNDJqblh5RjBScWQtVnI4eA",
+     "name": "The Hollywood Reporter",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcjEyc0lhZzlSdVAzMWhRSlhQZ2NzbGkxN1dNX0dUZV9MMzBFMVBabXZlcmhuOEFFYkdjWW5aQ1pfOWxGb2x3VzNvS0FmQXlweUVpTExMcmRFalI2V0w4NGpnZWhBazFLQ1ptZm8wWE9WUm1xaTZXRjM2OGZneVRIcHlxdG1MMGtHdWhKY3NuVFVQdVNqOGhLRFB2OGsxMmY0ZXVMNUp0OXV6U0RoeEhKbVVWVTl1NVNzaGg4",
      "feed": "gn-to-star"
     },
     {
-     "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcjEyc0lhZzlSdVAzMWhRSlhQZ2NzbGkxN1dNX0dUZV9MMzBFMVBabXZlcmhuOEFFYkdjWW5aQ1pfOWxGb2x3VzNvS0FmQXlweUVpTExMcmRFalI2V0w4NGpnZWhBazFLQ1ptZm8wWE9WUm1xaTZXRjM2OGZneVRIcHlxdG1MMGtHdWhKY3NuVFVQdVNqOGhLRFB2OGsxMmY0ZXVMNUp0OXV6U0RoeEhKbVVWVTl1NVNzaGg4",
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMDdlVHlyVFo4MzFnX0xOZ2Z2TUpPYl9fSGJMSlg4RW5xdUdZb3RVa0huTVY1R1NhaWJzZUtxNG9rSGlVb2YyZ2NXMl9zZ0x5Nlc2ODhWdTZZTjFCSVFDTENybTVGOTJsLU15TDVveVNURG93LUdXbmJJWGoxRUhPRTA4NmEyTkNXTDhiQUN4WFFWci1aTU1rQmNoVXMzYWNoQUdDVG1wd3Q0WVFmRXEtVVc2NlhwYmV5TXlUU2l0NGxvTFBGNDJqblh5RjBScWQtVnI4eA",
      "feed": "gn-to-star"
     },
     {
@@ -2512,6 +2565,35 @@
      "name": "BroadwayWorld",
      "url": "https://www.broadwayworld.com/article/Susan-Sarandon-Visits-THE-ROCKY-HORROR-SHOW-On-Broadway-20261205",
      "feed": "broadwayworld"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "6ed885ed3b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-24T20:52:30+00:00",
+   "published": "2026-12-04T22:20:50+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Inter Alia",
+   "title": "Full Cast Set for Broadway’s ‘Inter Alia’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xaVgxbnRVVEVNeFR6ZjZPYVZZckNGeTJDY1VYeVk0TzFadGN2ZkhRTnIxZWttUDdMakQtNThWRi1UOWhDLXhnZGs2WUlfbzNEU21Jc2p6WTB0YTFjYjBtYjlodmRZb01Dc1h3REVVdmZzem1ZVlgzQ2puNzNIdjQ",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "published"
@@ -5044,7 +5126,7 @@
     {
      "name": "Playbill",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWZFRzNQdnlWXzAtVDFVX2xrYnpMbC1sZTdNY0R1aXpKd0Q4TlhIZjY0Z19SUmJmR2NiUGw1anFHem9KSnNTc3N0RWNqcFpwYXphZVVzd3gwYlkwelNOMVJrZ1h6Rm0yN3lUUkhBZ3FLdWJfOE9CRWZ1R2U3U1dPa3p3UzFySzB0X0pVa2tpY0VwR1E3ems0UDNNdkdkQU02",
-     "feed": "gn-bway-casting"
+     "feed": "gn-offbway-casting"
     }
    ],
    "status": "review"
@@ -6875,35 +6957,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "6ed885ed3b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T20:52:30+00:00",
-   "published": "2026-11-24T20:52:30+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": "Music Box Theatre",
-   "placedBy": "words",
-   "type": "new production",
-   "show": "Inter Alia",
-   "title": "‘Inter Alia’ Starring Rosamund Pike Sells Out; ‘Hamilton’ With Christopher Jackson Tops $3M – Broadway Box Office",
-   "quote": "Inter Alia, the previewing production of Suzie Miller’s new play starring Rosamund Pike, seems about to repeat its London success here on Broadway, with the first seven-performance week selling out and grossing $993,103. The play (opening at the Music Box Theatre on December 1) was one of the stronger performers on Br…",
-   "quoteSource": "Deadline",
-   "image": "https://deadline.com/wp-content/uploads/2026/04/Rosamund-Pike-Jessica-in-Inter-Alia-at-the-National-Theatre.-c-Manuel-Harlan-056-2.jpg",
-   "imageCredit": "Deadline",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://deadline.com/2026/11/broadway-box-office-rosamund-pike-christopher-jackson-1237232642/",
-     "feed": "deadline-theater"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "8f377f698b",
@@ -12451,35 +12504,6 @@
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd0N1MHdTTVg4Wi1hZU1ORVhTZ1VNZW53RUZyUW9SYlRxSXFDVm51Nk5XMVpuQUd3TkdGeWxvRHF1VWphMTNpR24xQUZoWDA1YktjYmd6bFJxamQxckMwcDhTZGNDcGt1MUNza0I0bUdmdFE1UkRnU2VhUEM1UkNtOEhGLUZta0lzYWEtak85aVc3b09aeWNwMjRoSGM4aVVZdHlXVWx0WmVXb0V0azZmZUFIa3hQaTc4T1dwYlBpRkhmcWJrRDhZaDBRNA",
      "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "d60a42d2fc",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-14T21:14:17+00:00",
-   "published": "2026-11-14T21:14:17+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Glee",
-   "title": "‘Glee’ Stars Stage Broadway Mini-Reunion As Hulu Reboot Gears Up",
-   "quote": "Broadway’s The Rocky Horror Show was the setting for a Glee mini-reunion last night, as Lea Michele, Jenna Ushkowitz and Becca Tobin showed up to catch the show now starring their former castmate Kevin McHale. In a short video clip posted on the Rocky Horror Instagram page, the four Glee stars gather backstage and lip…",
-   "quoteSource": "Deadline",
-   "image": "https://deadline.com/wp-content/uploads/2026/11/glee_50536b-e1794688270566.jpg",
-   "imageCredit": "Deadline",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://deadline.com/2026/11/glee-lea-michele-kevin-mchale-rocky-horror-1237224000/",
-     "feed": "deadline-theater"
     }
    ],
    "status": "review"
