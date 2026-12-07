@@ -42,7 +42,7 @@
    "priority": 2,
    "watched": [],
    "firstSeen": "2026-11-20T14:04:53+00:00",
-   "published": "2026-12-04T22:15:34+00:00",
+   "published": "2026-12-04T23:56:51+00:00",
    "city": "New York",
    "tier": "Broadway",
    "venue": null,
@@ -575,7 +575,7 @@
     {
      "name": "TicketNews",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTFaM2FoQ1JZZW5nc3pWcmFPYzNMWDZpbm5wc3YtZkZaZHpmV3pUUUlxa0lka2ZOVmlMZXQ0ZldkNm1EOG53U1p3SnZnbFBpSVBxcTdjdl81eVlManp2elh2YTU5blVMRWhMeGFaV0JyY0lwRy1XNnJvaDFLY2Y3V0RUTWJQLXBrVXJkSzJIaUx0Qk1qZ1ZiRmF6OXpRQnNTR29vRmpzalZnQ2h0bXlKVGRLRmpJSmNieW1xaEt3",
-     "feed": "gn-bway-casting"
+     "feed": "gn-offbway-casting"
     }
    ],
    "status": "published"
@@ -2536,6 +2536,64 @@
    "status": "published"
   },
   {
+   "id": "0790dd9839",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-07T02:33:00+00:00",
+   "published": "2026-12-07T02:33:00+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "new production",
+   "show": "The Untitled Unauthorized Hunter S. Thompson Musical",
+   "title": "Joe Iconis’ ‘The Untitled Unauthorized Hunter S. Thompson Musical’ will hold NYC presentations",
+   "quote": "The new musical features music and lyrics by Tony Award nominee Joe Iconis and direction by Tony winner Christopher Ashley.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/GettyImages-2210395912-1.jpg",
+   "imageCredit": "Broadway News",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/joe-iconis-the-untitled-unauthorized-hunter-s-thompson-musical-will-hold-nyc-presentations/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "1729de3767",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-09-27T20:30:00+00:00",
+   "published": "2026-12-06T20:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Weekly Schedule of Current Broadway Shows",
+   "quote": "A rundown of current Broadway shows and their planned show times.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/broadway-weekly-schedule_2025-10-07-150806_ajmu.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+     "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "421e2b7048",
    "priority": 3,
    "watched": [],
@@ -2621,6 +2679,64 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "65eb5eff0d",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-04T19:02:00+00:00",
+   "published": "2026-12-06T11:48:25+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Southwest Defied Gravity With Wicked Cast",
+   "title": "SOUTHWEST DEFIED GRAVITY WITH WICKED CAST, BRINGING BROADWAY TO 35,000 FEET FOR LIVE AT 35®",
+   "quote": "",
+   "quoteSource": "Breaking Travel News",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Breaking Travel News",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlnTF84a084NF92bl84V3ZtQVBWY1NfVTJscU9iY3NzYVdGckRoeTVmTDFRUjFTZ1ljMTRpUlg3TVllZHRVMDdiMkNRNzFBc2ZEc2FXOGpFUjg2R3Vockc3X3NJdFNMcTBnU1hjU2poMTVZNE9iQlZtVHd1LWNtcGtBR3dUSEJ4emdLeWg5dXJfdzdiUy05RXFZdllzMFRqS1EyWlRMNVdTdHNhTDBlZEp1bW5HV05WMUNXUXY4VW5vUQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "939699fbf2",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-10-05T13:52:46+00:00",
+   "published": "2026-12-06T11:35:55+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "2:22 – A Ghost Story",
+   "title": "‘2:22 – A Ghost Story’ Sets Cast for Off-Broadway Premiere",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVXd1BIT3R6a2l1M2RHVVdlQ1Vab2daX2FpQ1duUDU3VEdLQ2lIYUxhYWo1Zk5COHhyNnBDRV9IYW00cDNjdld4V01jM1dwcE0zdFFablM4WmZzZVZBN3FDeno4dFh1b1RYaXAtVjFKSkttNmxFRjlucFE1TFlNM3NMRVhzNTItTmlzd2lpTHVRc00",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "0bc9d31136",
@@ -2821,35 +2937,6 @@
      "name": "BroadwayWorld",
      "url": "https://www.broadwayworld.com/article/Introducing-the-New-BroadwayWorld-My-Shows-Plus-Your-2026-Curtain-Call-20261204",
      "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "65eb5eff0d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-04T19:02:00+00:00",
-   "published": "2026-12-04T19:02:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Southwest Defied Gravity With Wicked Cast",
-   "title": "SOUTHWEST DEFIED GRAVITY WITH WICKED CAST, BRINGING BROADWAY TO 35,000 FEET FOR LIVE AT 35®",
-   "quote": "",
-   "quoteSource": "Yahoo Finance",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGJ6SUgxQ19NT0pfM0YxcC1wZlNJbFVuc3VZVmpKQVhGVkVhRURraWV1NndmZjdGRzhYMzc1b0JFcVZvY0txcnQzMUFJSmNpUW1uRW80Mkdndk5uQUl6NkxibXhTU2tzTEpiOUZTY2g1TzVUXzRuM09TZklGcGpYSFdocTJwaFFnVkd6SktUUE44VkRGcXZ2bUhuTUN1cUFOd0ZqdmhMQQ",
-     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -4431,35 +4518,6 @@
    "status": "published"
   },
   {
-   "id": "939699fbf2",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-10-05T13:52:46+00:00",
-   "published": "2026-12-02T19:52:58+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "2:22 – A Ghost Story",
-   "title": "‘2:22 – A Ghost Story’ Sets Cast for Off-Broadway Premiere",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVXd1BIT3R6a2l1M2RHVVdlQ1Vab2daX2FpQ1duUDU3VEdLQ2lIYUxhYWo1Zk5COHhyNnBDRV9IYW00cDNjdld4V01jM1dwcE0zdFFablM4WmZzZVZBN3FDeno4dFh1b1RYaXAtVjFKSkttNmxFRjlucFE1TFlNM3NMRVhzNTItTmlzd2lpTHVRc00",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "b4187dc48c",
    "priority": 3,
    "watched": [],
@@ -5817,35 +5875,6 @@
     {
      "name": "Playbill",
      "url": "https://playbill.com/article/broadway-real-estate",
-     "feed": "playbill"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "1729de3767",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-09-27T20:30:00+00:00",
-   "published": "2026-11-29T20:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Weekly Schedule of Current Broadway Shows",
-   "quote": "A rundown of current Broadway shows and their planned show times.",
-   "quoteSource": "Playbill",
-   "image": "https://assets.playbill.com/editorial/_verticalListLarge/broadway-weekly-schedule_2025-10-07-150806_ajmu.jpg",
-   "imageCredit": "Playbill",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
      "feed": "playbill"
     }
    ],
@@ -10725,35 +10754,6 @@
    "status": "published"
   },
   {
-   "id": "91c583225d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-19T14:15:00+00:00",
-   "published": "2026-11-19T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Birthright",
-   "title": "Jonathan Spector’s Acclaimed ‘Birthright’ Sets Spring Broadway Opening",
-   "quote": "",
-   "quoteSource": "Deadline",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXhlZmcydUZXcWRaNDA2azQzek02SU5lQWdwX2hEazRCY295OTFPZEx3N1lhQWlTMEVvNzB1Q3hqWXBiMVNvLVF6aGNYTFVCM3BBbmdmTHp2b0FzYVdMVW0xMVVXODFSNnpNekhTVzhKQlFnSndlcGwxaEg4M1lZX2tHVQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "55e2ba0dd4",
    "priority": 3,
    "watched": [],
@@ -10868,6 +10868,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "91c583225d",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-19T14:15:00+00:00",
+   "published": "2026-11-19T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Birthright",
+   "title": "Jonathan Spector’s Acclaimed ‘Birthright’ Sets Spring Broadway Opening",
+   "quote": "",
+   "quoteSource": "Deadline",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXhlZmcydUZXcWRaNDA2azQzek02SU5lQWdwX2hEazRCY295OTFPZEx3N1lhQWlTMEVvNzB1Q3hqWXBiMVNvLVF6aGNYTFVCM3BBbmdmTHp2b0FzYVdMVW0xMVVXODFSNnpNekhTVzhKQlFnSndlcGwxaEg4M1lZX2tHVQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "f645c64505",
@@ -11363,35 +11392,6 @@
    "status": "review"
   },
   {
-   "id": "bf05fea987",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-19T04:00:56+00:00",
-   "published": "2026-11-18T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "& Juliet",
-   "title": "‘& Juliet’ Broadway Celebrates 4 Years with Original Cast Return",
-   "quote": "",
-   "quoteSource": "People",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "People",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjA1OGp5X0gtYmxsZ2pJY3ZWazdEd0hkLUF4Q2JzSjJxRmxHQWkxeGNDSmQ3ZXVJeFREYXRMWlhNODNmRG05cERHUlNjMGlvR2tJX2gxeldXdnhLQW81LThuSDdmelJtamJZMHNwb1lGbmJ2ZlIwWDd2SGtDM2tLOThSZF9RaGp5SEpLT1ZaeEsxWGFu",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "d67a9a4728",
    "priority": 3,
    "watched": [],
@@ -11419,6 +11419,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "bf05fea987",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-19T04:00:56+00:00",
+   "published": "2026-11-18T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "& Juliet",
+   "title": "‘& Juliet’ Broadway Celebrates 4 Years with Original Cast Return",
+   "quote": "",
+   "quoteSource": "People",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "People",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjA1OGp5X0gtYmxsZ2pJY3ZWazdEd0hkLUF4Q2JzSjJxRmxHQWkxeGNDSmQ3ZXVJeFREYXRMWlhNODNmRG05cERHUlNjMGlvR2tJX2gxeldXdnhLQW81LThuSDdmelJtamJZMHNwb1lGbmJ2ZlIwWDd2SGtDM2tLOThSZF9RaGp5SEpLT1ZaeEsxWGFu",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "89bc642689",
