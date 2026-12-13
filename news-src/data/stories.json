@@ -2,6 +2,42 @@
  "version": "0.1.0",
  "stories": [
   {
+   "id": "2df00d9c45",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-11-20T14:04:53+00:00",
+   "published": "2026-12-11T22:06:56+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Damn Yankees",
+   "title": "Neil Patrick Harris to Star in Broadway Revival of ‘Damn Yankees’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Neil Patrick Harris",
+     "knownFor": "8-Bit Christmas, Glee",
+     "score": 72,
+     "qid": "Q485310"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "1fdaf1a68a",
    "priority": 2,
    "watched": [],
@@ -36,42 +72,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "2df00d9c45",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-11-20T14:04:53+00:00",
-   "published": "2026-12-11T17:28:23+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Damn Yankees",
-   "title": "Neil Patrick Harris to Star in Broadway Revival of ‘Damn Yankees’",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Neil Patrick Harris",
-     "knownFor": "8-Bit Christmas, Glee",
-     "score": 72,
-     "qid": "Q485310"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "5812e575a2",
@@ -1416,6 +1416,42 @@
    "status": "published"
   },
   {
+   "id": "0e82f6fe1d",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-11-12T08:00:00+00:00",
+   "published": "2026-11-26T23:57:28+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Purple Rain",
+   "title": "Jordan Fisher To Star As Prince’s The Kid In Broadway Musical ‘Purple Rain’",
+   "quote": "",
+   "quoteSource": "That Eric Alper",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Jordan Fisher",
+     "knownFor": "American singer and actor",
+     "score": 28,
+     "qid": "Q19955856"
+    }
+   ],
+   "sources": [
+    {
+     "name": "That Eric Alper",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV25CbHlaU0J5cS1WSzNuTE5zS09ydWIxQjJ4NUxYN0Z0QjdiTWNCWlRzaDNaTUFCM2tTSzBDNGlid3Zia3BHN1UxU1JLX3Q3RWhKQkNoSi1vZEx2Q3RqVjZCX0haRVhfZlk1Y3E5dl9ha0xLbV9zc1ZBbXotcWZQQWJZbXlfRkZqYlFaRDF0M3REbFo4OWdYdmt2VHpPSmRUYm94ODcycnFFczF0RGlzREdxWFA",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "ef732584ea",
    "priority": 2,
    "watched": [],
@@ -2015,78 +2051,117 @@
    "status": "review"
   },
   {
-   "id": "8f85d9d055",
-   "priority": 2,
+   "id": "0933cce4d4",
+   "priority": 3,
    "watched": [],
-   "firstSeen": "2026-11-20T14:36:35+00:00",
-   "published": "2026-11-20T08:00:00+00:00",
-   "city": null,
-   "tier": null,
+   "firstSeen": "2026-12-12T15:57:23+00:00",
+   "published": "2026-12-12T15:57:23+00:00",
+   "city": "New York",
+   "tier": "Broadway",
    "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "George Floyd: The Musical",
-   "title": "Viola Davis, and others, speak out after ‘George Floyd: The Musical’ casting notice sparks backlash",
+   "placedBy": "words",
+   "type": null,
+   "show": "Other Desert Cities",
+   "title": "Is Allison Janney A Leading Actress In Broadway’s ‘Other Desert Cities’? The Tonys Make A Decision",
+   "quote": "Three stars of the starry Other Desert Cities on Broadway are billed above the title in the show’s Playbill program – Julia Louis-Dreyfus, Ed Harris and Allison Janney. The other two cast members, Joe Keery and Lily Rabe, are below the title.",
+   "quoteSource": "Deadline",
+   "image": "https://deadline.com/wp-content/uploads/2026/10/Other-Desert-Cities_Allison-Janney-as-Silda-Grauman-Julia-Louis-Dreyfus-as-Polly-Wyeth_by-Emilio-Madrid_6098.jpg",
+   "imageCredit": "Deadline",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://deadline.com/2026/12/tony-awards-eligiblity-rules-other-desert-cities-downstate-1237248919/",
+     "feed": "deadline-theater"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "7a14ac3bb3",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-12T11:03:30+00:00",
+   "published": "2026-12-12T11:03:30+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Charlie and the Chocolate Factory",
+   "title": "TOWNPLACE WEST KOWLOON Hosts the Broadway Musical Cast of 'Charlie and the Chocolate Factory'",
    "quote": "",
-   "quoteSource": "TheGrio",
+   "quoteSource": "Macau Business",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
    "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Viola Davis",
-     "knownFor": "American actress and producer",
-     "score": 81,
-     "qid": "Q229181"
-    }
-   ],
+   "celebs": [],
    "sources": [
     {
-     "name": "TheGrio",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1VlVXNkVzVaZDV2V3EwaUhlbXJxYTVqSWcxbm1Jc1VGRXZZcVRxQ3Q0Tjh2SXlFaGRteFhUU1hNaWxVVGZFdGR0ZWpQN1JXbEsyQXkzQjAyQkZ0RFB0dWQ0UHZndjhORG0xMkR4Q1RYOXpEdkRCZkprUGFKYUFreEJR",
+     "name": "Macau Business",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWkxZT1dlYWRZRUFnSUowN1M5VjczMmhtVDhCeXlqLUEweGNVSGw2Qnk2UWlpSlJsbGRGQkE3VUF6Vm9GSnFEV1NhSHJaSVZicWFIVVFhMVRtX0Y0SXNEZGdNUnQyTG9QRmVkVE5TdGhNbkVROWhoRzlvaTV0NXIxMGktZlFGMV96ZmZWVUo0d0R5YW8xc29hb1JIbWRYckVtYy0wQWktM0ZoalJCRlNacWJGRGxlN3NpZ3c",
      "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
   },
   {
-   "id": "0e82f6fe1d",
-   "priority": 2,
+   "id": "7616a02da5",
+   "priority": 3,
    "watched": [],
-   "firstSeen": "2026-11-12T08:00:00+00:00",
-   "published": "2026-11-20T08:00:00+00:00",
+   "firstSeen": "2026-10-23T14:16:47+00:00",
+   "published": "2026-12-12T00:05:14+00:00",
    "city": "New York",
    "tier": "Broadway",
    "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Purple Rain",
-   "title": "Jordan Fisher set to star in upcoming ‘Purple Rain’ musical.",
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Galileo",
+   "title": "‘Galileo’ Announces Full Broadway Cast Ahead of November Opening",
    "quote": "",
-   "quoteSource": "Thepostathens",
+   "quoteSource": "TicketNews",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
    "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Jordan Fisher",
-     "knownFor": "American singer and actor",
-     "score": 28,
-     "qid": "Q19955856"
-    }
-   ],
+   "celebs": [],
    "sources": [
     {
-     "name": "Thepostathens",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXU3YzBnRldDaTN2RHNGODA5N0N2dEdJb3YxWk40U0NSaEI1ZG4xeUUyZHBlWXlROFFJeVBTd0otcE5OX2F5amwwZ1owZGNxeHNZOUZBUUhZLUxMbDZUcFQxemd4dE0xbkRoVElCVGwteGJMQlFuM1FoU19TZ2dkTXd0eE54YS1oVnFUWDR6bEF0R3plcEZ4WVEySy1fdw",
-     "feed": "gn-to-star"
-    },
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3dQWFRHT0EzS0kyeGZKTE1Ic3hlZXZrYXNsUko5S2tjdXdOVXNnaHFfWV9pVlJNa2dNbUFqYjVEWnJQR2l0ajFtdjRidFdFRWR5V1RrWjhWbS1iVDJPVDF5cWR4UU5IUkxWN3RoVERDbDVIWDM0a3FCUjVkal9QUkdYN3NaX1dTMTVtZFk0WmdUWkZsdVFXTC1iTk9aM3c",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "1ae769c23b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-10-20T03:37:10+00:00",
+   "published": "2026-12-11T23:23:47+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Spring Awakening",
+   "title": "‘Spring Awakening’ Revival Reveals Complete Off-Broadway Cast",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
     {
-     "name": "That Eric Alper",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV25CbHlaU0J5cS1WSzNuTE5zS09ydWIxQjJ4NUxYN0Z0QjdiTWNCWlRzaDNaTUFCM2tTSzBDNGlid3Zia3BHN1UxU1JLX3Q3RWhKQkNoSi1vZEx2Q3RqVjZCX0haRVhfZlk1Y3E5dl9ha0xLbV9zc1ZBbXotcWZQQWJZbXlfRkZqYlFaRDF0M3REbFo4OWdYdmt2VHpPSmRUYm94ODcycnFFczF0RGlzREdxWFA",
-     "feed": "gn-to-star"
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3R2WnRZd2hRdmF3UW9OY3dTZ1cwNlF6Ykx0UjRXOFo4cXBhOEpXQlRkR0hkY2F3QmN2a3Bsd2tzMXY1a1c5Y05IMFVYWHJybFE1MnZ5NElVN1hzTmRMalZYUmpwOWxHZ0Rwa2t2R1oyaHFqdDdMOEpnc2lES1cwOHptV2NSREFMX0tTX0k0R1dVX3E2MU0tdUZLWQ",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "published"
@@ -2115,35 +2190,6 @@
     {
      "name": "TicketNews",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSG0xcm00VVZ0ME1lSnhvSVY0RUxjanJzZFFrN2NxM29jalB4cnlSTkJrT3RGaEE3T1J2R054dlRVckhpTmp3dEZBdV8zdllTeFptcDMxOWNEZnNfemV5N0xEejYzd2VqdVNxM0tybDRqdTJCTGNpZnlNREE1TC1id0d3YVlnLVMxWUQ5OXJ6WjRuWVZkZ1dmY200RE1XYk0",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "1ae769c23b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-10-20T03:37:10+00:00",
-   "published": "2026-12-11T22:15:27+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": "Spring Awakening",
-   "title": "‘Spring Awakening’ Revival Reveals Complete Off-Broadway Cast",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3R2WnRZd2hRdmF3UW9OY3dTZ1cwNlF6Ykx0UjRXOFo4cXBhOEpXQlRkR0hkY2F3QmN2a3Bsd2tzMXY1a1c5Y05IMFVYWHJybFE1MnZ5NElVN1hzTmRMalZYUmpwOWxHZ0Rwa2t2R1oyaHFqdDdMOEpnc2lES1cwOHptV2NSREFMX0tTX0k0R1dVX3E2MU0tdUZLWQ",
      "feed": "gn-bway-casting"
     }
    ],
@@ -2208,20 +2254,20 @@
    "status": "published"
   },
   {
-   "id": "7616a02da5",
+   "id": "fa73f7efaf",
    "priority": 3,
    "watched": [],
-   "firstSeen": "2026-10-23T14:16:47+00:00",
-   "published": "2026-12-11T21:26:05+00:00",
-   "city": "New York",
-   "tier": "Broadway",
+   "firstSeen": "2026-12-11T21:29:05+00:00",
+   "published": "2026-12-11T21:29:05+00:00",
+   "city": "Chicago",
+   "tier": "Chicago major",
    "venue": null,
    "placedBy": "words",
-   "type": "new production",
-   "show": "Galileo",
-   "title": "‘Galileo’ Announces Full Broadway Cast Ahead of November Opening",
-   "quote": "",
-   "quoteSource": "TicketNews",
+   "type": null,
+   "show": null,
+   "title": "Dickens in Chicago: This Is Our Christmas Carol",
+   "quote": "Photo by Boris Martin It didn’t happen all at once. Maybe it was a conscious choice.",
+   "quoteSource": "Chicago Onstage",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -2229,12 +2275,12 @@
    "celebs": [],
    "sources": [
     {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3dQWFRHT0EzS0kyeGZKTE1Ic3hlZXZrYXNsUko5S2tjdXdOVXNnaHFfWV9pVlJNa2dNbUFqYjVEWnJQR2l0ajFtdjRidFdFRWR5V1RrWjhWbS1iVDJPVDF5cWR4UU5IUkxWN3RoVERDbDVIWDM0a3FCUjVkal9QUkdYN3NaX1dTMTVtZFk0WmdUWkZsdVFXTC1iTk9aM3c",
-     "feed": "gn-bway-casting"
+     "name": "Chicago Onstage",
+     "url": "https://chicagoonstage.com/dickens-in-chicago-this-is-our-christmas-carol/",
+     "feed": "chicago-onstage"
     }
    ],
-   "status": "published"
+   "status": "review"
   },
   {
    "id": "939699fbf2",
@@ -2264,6 +2310,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "b09e77931b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-11T15:00:11+00:00",
+   "published": "2026-12-11T21:10:59+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Operation Mincemeat",
+   "title": "Natasha Hodgson to return to Broadway’s ‘Operation Mincemeat’ as Ewen Montagu",
+   "quote": "Hodgson resumes the role while Julia Knitel takes a leave of absence.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/133683-14.jpg",
+   "imageCredit": "Broadway News",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/natasha-hodgson-to-return-to-broadways-operation-mincemeat-as-ewen-montagu/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "10a71ae75e",
@@ -2440,45 +2515,6 @@
      "name": "News",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FSkpwYWIzb1lqbTJXR2xrc0RLOXpOMWZmRlZlODZXRmVpLVljbTRJUEl2UEZFblE3V2JHV2QzNnRadzlfZlRLeFpmTjlZMGVZZTJvWnNwdk9SX0k0VUlnR3UtVFpEVVh3YWp2RkR0SXMxc25BWXc",
      "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "b09e77931b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-11T15:00:11+00:00",
-   "published": "2026-12-11T15:00:11+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": "John Golden Theatre",
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Operation Mincemeat",
-   "title": "Natasha Hodgson to return to 'Operation Mincemeat' Broadway cast",
-   "quote": "Original 'Ewen Montagu' and triple Tony-nominee Natasha Hodgson will return to Operation Mincemeat on Broadway for 8 weeks only from January 7, 2027. Hodgson will play a limited engagement, stepping in for star Julia Knitel as she takes a leave of absence.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-89a04d8ab4b83bce4ed892ad77cbd686.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWnFjRUh2LWZWZjhTWUZZTGtKWHIwbXFqWmREZFcydy1LczQzX2NjTGhDWVZFbk9WTHRwb3h2VGx1SzJVemtHVVhScHltMGhRUkNCcEl4aFZKaXRZUDRRWVZpdWpXSkN6X1M5YTJicDlwbUNaellTeHJQZXhNX01kaE5ZUFFqLVVUNXRHaGZZLUxLaVk4TmFoa3BRYUlrTmhXU2lsdThOdWpRTWxMbjFBLXAtNEtSQjA",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Natasha-Hodgson-to-Return-to-Broadways-OPERATION-MINCEMEAT-for-Limited-Engagement-20261211",
-     "feed": "broadwayworld"
-    },
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/natasha-hodgson-to-return-to-broadways-operation-mincemeat-as-ewen-montagu/",
-     "feed": "broadway-news"
     }
    ],
    "status": "published"
@@ -2890,11 +2926,6 @@
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaXpiWGs3N2ctZERNMzNEdTRsckNjQnRjVUYtTElsRXY3cVhGOTVYRjlYN2tGWFo3NjRsc0FkQUM5eV94U1c0dTlHczlzazF6TmtjZm92WmkzUjFnTURzc3dkcURySVpRcU0zNU5lbnJNZW9jQUFFa0U0LXZ2d0NxQWd0UWNSbVdXUUdHTGR5V2JvU3NacnRCVHc3bVd0Z2FpTjZ6QlBBSTRuaVJxSURBcmZKb2hMUkRYVmx1YmZ0NGM",
      "feed": "gn-to-star"
-    },
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTm4tYklvallkUTdReUVvS29NRFRVQlBsWm4wdi1ZWjUyVURwUjM4VHM4cndkNXR0MUtVN2p3X1Jia0tjX1QyRVZzRndCMV9TUUxvRjRQODdsS29rZ0tCTllvajFTSjNZX2wwQzZlT3lXZ3U4S2xHbXRhcl9VVEpiVEFFTnUtNHdpWjJWMXhvbE9xVEhSUnRDT2lEUFlOd091NGxYaGFMcVlQQ3VVWjVHY0pPa0NITm8",
-     "feed": "gn-to-star"
     }
    ],
    "status": "review"
@@ -3301,6 +3332,35 @@
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNlk3ZUthYUNOZFdUa0txQUNLUTNtZGFpMUp3aVlFNWNFRElhMExKc3pnMXFRdUhSQm4tNU8xWDZ1aGZ6ZlZ1NFNIUkZvTkpFeFQ5Skp1WFhGUW5MRk5TNUV6V1ZBWHh4VHZIVkdIc0lkMDZtM1hudG9CbEJoVWpJWUpPSmhsSUtia3FvLUZtUEVqV0I3ZHcyWFVjSmNsWmg1OXYyeFk1S3p3dw",
      "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "5c12080721",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-09T17:51:40+00:00",
+   "published": "2026-12-09T17:51:40+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Bogfriends",
+   "title": "Jonathan Burke and Ben Cherry to Star BOGFRIENDS at Denver Center Theatre Company",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLS1VdXV0MlNPU09VSGliUl9RZGpTeEdTUWstVEZyOTZiaC10MUQtTktYNUtLTGxNUWtMOEVHbnkwXzV1b1N1ei0yQTlWazZaNklmTElPREt0RDFYdTlISDdzX2NDSE9tcGRXUm5yYlhqTUNUSFNFSUNmZVpxNFdkTUN1dkI2cEpfNlRmcy1SaHZWLUozZy10dVFNNEdER2xsZXZGcENNMVp6dEw2WlZiQUlxZ0Y3WWZkRE4zcU9RTEpreFZ0elNJLWdBR3RnVk50",
+     "feed": "gn-to-star"
     }
    ],
    "status": "review"
@@ -4465,7 +4525,7 @@
     {
      "name": "Playbill",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX1JMYXoyRkZ4dVREQm5QSmktcUw3cHRhX0tIUndOR0R2ckNQWkYyZXp4dGhaeG1mLUdPNjg1VV9iSkZPYTByTDZNWXU5cldmdG91MDFINm5MWmhRRmFDb3hTRVM5Wjd2ekpoVkZ4enIwMXEybElfQVl4MnZYWFB4WkZjdWRmNVU",
-     "feed": "gn-offbway-casting"
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -5239,11 +5299,6 @@
     {
      "name": "Yahoo",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGp1YnE2YnlOVkstTmxaU2htWmFQbXM3b2M1TWFNRDU5a1F4OWxaU1NZVjkxV2ZxUzhHOWtWRS1mc0lRbFFKelNwUjFBSjU3b0dQeHIyeUN0Y3pYY0trbGNjNk4wQkZZLV9ZOXJKZThaZ0prMlhFSWYxekRsUVhNZ2h1OF9NNUlWRG05MGU3c2U3cFdyNmYzQjM4QTA4cDJQSFRUSG91aFo",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "Sporting News AU",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2lKTG13R3FRdjh6d2ViU2hxb1IyeF9nOWVwMGFGdWRPY3NpYkI4Yl9oSTRtNVVBUE1JOHVTNlYyTUMzTU94WkFIQkdhRG8teTdiZjI3Q1lfS1BYNEx4MkZBbXNhTEJ5RElVN29aVzFaUFpfMW5zX2hqMUs4VDFma1hLWVNtRllqTV9zbHhPVDdaYzFLNFJSQUFFREJmaXNOSWZ3MUl5VHVzT25BNFJDTGhyX3Yyd3VRVWNVUndfNnM",
      "feed": "gn-to-star"
     }
    ],
@@ -6265,35 +6320,6 @@
    "status": "published"
   },
   {
-   "id": "86b656461d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-04T13:18:51+00:00",
-   "published": "2026-12-04T13:18:51+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Just in Time",
-   "title": "Whitney Leavitt’s ‘Just in Time’ Clips Show Where Broadway Stunt Casting Goes Wrong",
-   "quote": "",
-   "quoteSource": "OnStage Blog",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "OnStage Blog",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNU10Zjlfb2stM2ZzYnd5SzZHYTlvWFdnb21haFZJQmh1cGlkT3JOZ1djTkhkVzdOeDNwSG1uM2xLQmxGSkhGWkd1MU9WdFpPVHRaSE0tLUhiSWVkRnNFX1dFdGNUYk9wNGppTC1HRlk4QTlEd2hwczkzYmhiVjVCWWVrZ25Jams0S3BDNURTYWRndllrWWVGdnhlNzVuRUY2WEhDSTNBRW45VzZqbDdLbTJWQnA5bHo2ZmNOZGxpeXNtWDZ6MHc",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "3e365381ca",
    "priority": 3,
    "watched": [],
@@ -6379,6 +6405,64 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "86b656461d",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-04T13:18:51+00:00",
+   "published": "2026-12-04T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Just in Time",
+   "title": "Whitney Leavitt’s ‘Just in Time’ Clips Show Where Broadway Stunt Casting Goes Wrong",
+   "quote": "",
+   "quoteSource": "OnStage Blog",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "OnStage Blog",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNU10Zjlfb2stM2ZzYnd5SzZHYTlvWFdnb21haFZJQmh1cGlkT3JOZ1djTkhkVzdOeDNwSG1uM2xLQmxGSkhGWkd1MU9WdFpPVHRaSE0tLUhiSWVkRnNFX1dFdGNUYk9wNGppTC1HRlk4QTlEd2hwczkzYmhiVjVCWWVrZ25Jams0S3BDNURTYWRndllrWWVGdnhlNzVuRUY2WEhDSTNBRW45VzZqbDdLbTJWQnA5bHo2ZmNOZGxpeXNtWDZ6MHc",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "d441ce22b4",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-04T08:00:00+00:00",
+   "published": "2026-12-04T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Rumors",
+   "title": "‘Rumors’ Off-Broadway revival, featuring 'Real Housewives' stars, completes cast",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVIySktieXZmLTVEbmFlSGRLVk4ySGl6LXdiTmtWMFAyNENMR2VQLWN0ZkViVDVkRTZ1N1hMY0NCRlFkSkU0UGNTeGRPVXBfQWcxNnI3V0plamZqYlMwaW5mLXNkUU1sS3pJYXkyTlVqWHVYM1FBeWU0TnFfYkNJRi1lbWo5UUZYR2w5NllNV3pPbmhsZGNQdVlZV2syNURXSkxCMFYzblFhSUpXMVZULTdpb01fbmN0VlNNQWFoYmQwazg3bnZR",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "1a80eb185c",
@@ -11606,243 +11690,6 @@
      "name": "Aussietheatre",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU3BtaEJ1VGU0M2pNVS1WaDBmdDZ1NjlqakdVR3VvTmlUdkVsMHctOXJFcGtlcm5xRGx5aXg1ZDJCWWh1RGhHdUFrSVkzcHBjYzJ4cktPTUVXUmVxUkFnUUZOWW10UHEwS1lLLUMwRV9PaFZsWnFEdVpyQ1V0NGNNSFoyb3pOTnMtSnA4OXcyU0hCWEhoVFBWRllmVWc3YVdkbEHSAacBQVVfeXFMUDQzYldaYW1QN3JwY0VWcHpiY0NyMGZhUTZSVWttSXVhYjdsR2NHa19LdXFueVVGX2N4RGg5bmtxTC1qOFNZZV9tcF9hd09OQkFYQWYwQmZHS3I1LTFPeVNGU1lNMk1tMXUyN0NsRk1ROEpLbGN5bHF2cUtkX2p1cHF4VXFPbHVqYVY2cGJzcW5kWW5GSDMwdzE1NjlENmc1OUZuZ3c1bFk",
      "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "42a31eceda",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-21T21:10:24+00:00",
-   "published": "2026-11-21T21:10:24+00:00",
-   "city": "Chicago",
-   "tier": "Chicago major",
-   "venue": "Northlight Theatre",
-   "placedBy": "venue",
-   "type": null,
-   "show": null,
-   "title": "Backstage is where the action is in Northlight’s All the World",
-   "quote": "",
-   "quoteSource": "Chicago Onstage",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Chicago Onstage",
-     "url": "https://chicagoonstage.com/backstage-is-where-the-action-is-in-northlights-all-the-world/",
-     "feed": "chicago-onstage"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "8bc87e760b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-21T19:36:00+00:00",
-   "published": "2026-11-21T19:36:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": null,
-   "title": "Barack and Michelle Obama back off-Broadway revival starring Real Housewives cast",
-   "quote": "",
-   "quoteSource": "Primetimer",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Primetimer",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkpnTzVVWjhhajJfWTRYRDgyME5yT3BTZGZUNW1rcGxiNFVmZDRJaDhWX1lPZ01ZRnktLUl0TU1IRl9sSWVkc1FuRjV0dlFBTFZ1Rjh0M2wzRkpuUUJsVlFwV251a0FCdjE3Q2J2VGdib0NvamVJYmxFVWp6TWd4TFJ4QUxWcUI2dkVla1BubWE5RFp2djhuTGQ2YkdVWHI4ZGJFLXZaZEt6ZC1RZXFPdGxNSzVMeHB0",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "0d9561cfa5",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-21T19:30:00+00:00",
-   "published": "2026-11-21T19:30:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": null,
-   "title": "Broadway’s Cure For The Post-Holiday Blues? Stars, Stars & More Stars, Coming This Winter",
-   "quote": "With Thanksgiving almost here, it’s not too early for Broadway to start thinking about…March? In case you’ve noticed a lot of big, starry announcements in recent weeks for shows that will open this spring – and not just spring proper like the Tony-heavy month of April, but the chillier weeks just after the December ho…",
-   "quoteSource": "Deadline",
-   "image": "https://deadline.com/wp-content/uploads/2026/11/split-image-1000_5ae56b-e1795285335962.jpg",
-   "imageCredit": "Deadline",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://deadline.com/2026/11/broadway-winter-2027-shows-julia-roberts-steve-carell-1237230909/",
-     "feed": "deadline-theater"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "7f8f8e15a0",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-21T19:00:00+00:00",
-   "published": "2026-11-21T19:00:00+00:00",
-   "city": "Chicago",
-   "tier": "Chicago major",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": null,
-   "title": "Sam Bailey to star in Chicago musical in 2027",
-   "quote": "",
-   "quoteSource": "Bucks Free Press",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Bucks Free Press",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZVFIR0cxbjk3TGw0ZnZKQU9OTGdtN1lxQ1ZuV3Y2T3I5VGlzbmxpVVNOcEtuX1J2X29BTUk0QUxHOEJCRVk0OEVEbnNXcm9XZDZOZlhZckZVZDlYdVk3c2NSZlRUcU5najRCcUxZRjVtbkh6ZkFxZ0RiVXFYenhXZl95by00eVhOZDdfTWo5S0hRX2huZWxINw",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "71591a29ef",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-21T14:05:06+00:00",
-   "published": "2026-11-21T14:05:06+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Stranger Things",
-   "title": "From ‘Stranger Things’ to Broadway, Everyone Knows Joe Keery",
-   "quote": "“Stranger Things” vaulted him to stardom. With his Broadway debut in “Other Desert Cities,” he wants to get back to “why I started doing this in the first place.”",
-   "quoteSource": "The New York Times",
-   "image": "https://static01.nyt.com/images/2026/11/22/multimedia/22cul-joe-keery-broadway-debut-01-jkcg/22cul-joe-keery-broadway-debut-01-jkcg-mediumSquareAt3X.jpg",
-   "imageCredit": "The New York Times",
-   "imageWidth": 1651,
-   "imageHeight": 1652,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The New York Times",
-     "url": "https://www.nytimes.com/2026/11/21/theater/joe-keery-other-desert-cities-broadway.html",
-     "feed": "nyt-theater"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "73d3b9d16a",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-20T15:11:29+00:00",
-   "published": "2026-11-21T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Here There Are Blueberries",
-   "title": "New docu-play 'Here There Are Blueberries' makes its way to Broadway",
-   "quote": "",
-   "quoteSource": "Spectrum News NY1",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Spectrum News NY1",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN1NFY1lnYWFxVEVNekhvYU5pa3ZiRjEtdXRKY18xWFg3dW9SNzJ3UzBtMFBsbHE1dDhEcTREUmFFeGJSRjJ3UmhiUTc3MGtmMkZIeVhQS1dCbm1KR0w2RzBpaU1wMmhMZWlqNHpYSm5JMVc3YldqRU44ZGhRa0FIV0ZIekF3b2xGN0dKYXJOM1BSSC1JellDMUFHbVJZYUZCeEhoRTUyZlJLVldyd1l1TEt5VGRiSVpOOFJPS3d2VUNLeGFDMTVz",
-     "feed": "gn-bway-debut"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "3198b550f9",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-19T17:20:06+00:00",
-   "published": "2026-11-20T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "George Floyd the Musical",
-   "title": "‘George Floyd the Musical’ Casting Notice Slammed as ‘Insanely Awful’ and ‘Disgusting’ by Leading Broadway Stars",
-   "quote": "",
-   "quoteSource": "People",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "People",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSFhOSXRfUmdoMGhCWmZVY0RhYTVSQ0F5aENNenNTZ1JyUFVPZE9sVWx3UDV3VWNDSW1OZ1hMY2hYMGxsMmlTZ2F5WUdQQmt5MUZHdXpqNHZ0ZWtreTVYWmt4OGRBaXE2UmlwdjJKdUNuQjBMRGRFakFfdlhBanczTDl2ZlN3SVpseHBnS1BTamdhY1pyT2k4RW5QblpfVlBQeWpPbG93RVptMm5KemZKRTcwWk1UY1dNNThqS2pkWERDeDdDU25qWlVMY25hYndvdGdMWHhPTHE4ZVhBRWsw",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "WKRC",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnZDZG9jOW41N0RBbUN3Yjl0Y0FBaUJWUEVsWVFWTzg5VjBVdk5Ba21HMWlab1M4T2pSV3lTTl9VTkZxalZBdWp5VUdueThZZGtTOXlMa0toME1oc0hzVVliS3dOOG5jcGJoSE9qZUN1M2JlbGFnV1ZjdDh4Yi1RcjMzTURYYnRPblVCMUlad2t2Y2xtaTNsVUQ4aG9CZFVfMkFsc2V1RFcxbVExLVdF",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "995541c5aa",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-20T20:42:07+00:00",
-   "published": "2026-11-20T08:00:00+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Humbug!",
-   "title": "Matt Doyle, Arielle Jacobs and More to Star in HUMBUG! The Musical at Utah Valley University",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSWN6bW8zWVZrdjUxMHppT3RiMXVYOG8xYzBxdlNjQkZTbTNBN3dnejI5Z0FLMlRkRDJMTTlBWUlvTzZzMWJlS25XVDY1S3l5UGx1YXR5ZVpkaXBzWHU5b0pzYUE5bW1aVmU2akxCSkNLTnpvNjhXc2hXNFljRGlRMWNyQXF3SlI3emowcC1md0p4TTNrZmhFcW9HZGFiZFlNaTZFQ2NFVWFmR1VJUno5NnltVjVfVGVEUTlTQWFxSHZyRFE5NS1vWmIyRVdIcTROTEtB",
-     "feed": "gn-to-star"
     }
    ],
    "status": "review"
