@@ -2,6 +2,480 @@
  "version": "0.1.0",
  "stories": [
   {
+   "id": "bfc46993d4",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T22:44:53+00:00",
+   "published": "2026-12-15T22:44:53+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "closing",
+   "show": null,
+   "title": "Dolly Parton Musical Sells Out First Week Of Previews To Tune Of $1.5M – Broadway Box Office",
+   "quote": "Broadway’s new Dolly Parton musical was a complete sell-out for its first week of previews, grossing a heartwarming $1.5 million out of the gate. And while Broadway welcomed one big, bright star, it announced that it was saying goodbye to history’s most famous stargazer: Galileo will close in January.",
+   "quoteSource": "Deadline",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/1.-DOLLY-L-to-R-Carrie-St.-Louis-Katie-Rose-Clarke-and-Norah-Nunes.by-Matthew-Murphy-Evan-Zimmerman-for-MurphyMade.jpg",
+   "imageCredit": "Deadline",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Dolly Parton",
+     "knownFor": "All I Can Do, I Will Always Love You",
+     "score": 122,
+     "qid": "Q180453"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://deadline.com/2026/12/broadway-box-office-dolly-parton-galileo-1237250667/",
+     "feed": "deadline-theater"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "80fa2e8b12",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T22:30:17+00:00",
+   "published": "2026-12-15T22:30:17+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Broadway Box Office: Dolly Parton Musical Gets Strong $1.5 Million Start",
+   "quote": "The musical is scheduled to open Jan. 19.",
+   "quoteSource": "The Hollywood Reporter",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Dolly Parton",
+     "knownFor": "All I Can Do, I Will Always Love You",
+     "score": 122,
+     "qid": "Q180453"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/lifestyle/arts/broadway-box-office-dolly-parton-musical-1236777695/",
+     "feed": "thr-arts"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "ad3ea1197c",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T19:28:20+00:00",
+   "published": "2026-12-15T19:28:20+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "Majestic Theatre",
+   "placedBy": "words",
+   "type": null,
+   "show": "Purple Rain",
+   "title": "Broadway’s ‘Purple Rain’ casts The Revolution alongside Jordan Fisher",
+   "quote": "The production begins preview performances at the Majestic Theatre on March 12, 2027.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/144785-9.jpg",
+   "imageCredit": "Broadway News",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Jordan Fisher",
+     "knownFor": "American singer and actor",
+     "score": 28,
+     "qid": "Q19955856"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Broadway News",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnlhV3pwWmpjTFU0RzdFbmtIaXFralhCNlpWaDI2SVJhcmRGcGtaaE1BWlptY3J0RVBRU3doQzl6cVVSQkFyU3VKVmRpUGZVWGlNeF8wVWNUZURUWWJGaFZaWnBSWXRiNVlLeldSQXZ4VV84NkViNFVQcTNxZ21LM043N2hYNkZvTE9zNlZQdzE4X011dGhMaHctZ1g",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/broadways-purple-rain-casts-the-revolution-alongside-jordan-fisher/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "2185b3ccff",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T18:46:02+00:00",
+   "published": "2026-12-15T18:46:02+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": null,
+   "title": "Katharine McPhee, Deborah Cox, Loren Allred & More to Join New York Pops Gala Honoring David Foster",
+   "quote": "Katharine McPhee, Deborah Cox, Loren Allred, and more will join The New York Pops to honor Grammy, Emmy, and Golden Globe Award-winning composer David Foster at the orchestra's 44th Birthday Gala, Hitman: The Music of David Foster, on Monday, April 26, 2027, at 7 p.m. in Stern Auditorium / Perelman Stage at Carnegie H…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-ad17116e921de540a6cafa37dc7ee694.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Katharine McPhee",
+     "knownFor": "American recording artist, singer and songwriter",
+     "score": 45,
+     "qid": "Q229282"
+    },
+    {
+     "name": "David Foster",
+     "knownFor": "Canadian musician, record producer, songwriter",
+     "score": 41,
+     "qid": "Q77112"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Katharine-McPhee-Deborah-Cox-Loren-Allred-More-to-Join-New-York-Pops-Gala-Honoring-David-Foster-20261215",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "559b4b2807",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T18:34:16+00:00",
+   "published": "2026-12-15T18:34:16+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "The Interestings",
+   "title": "Corbin Bleu, Damon Daunno and More to Star in Sara Bareilles' THE INTERESTINGS at Berkeley Rep",
+   "quote": "The cast and creative team have been revealed for the world premiere of The Interestings at Berkeley Repertory Theatre. Based on Meg Wolitzer's New York Times bestselling novel, the new musical features music and lyrics by two-time Grammy Award-winning singer-songwriter Sara Bareilles, a book by Wolitzer and MacArthur…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-83b783683acfe2512fc6f81a46f6c59e.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Corbin Bleu",
+     "knownFor": "American actor",
+     "score": 224,
+     "qid": "Q4617"
+    },
+    {
+     "name": "Sara Bareilles",
+     "knownFor": "Waitress",
+     "score": 50,
+     "qid": "Q230445"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM1B5blF4NWJ4Wm9CZmQ4eW1WRHBVSk9TaXJLZWJKelpkNnNISWlabWdCaVNXRGdIbGY1VncxRFBxNFdKU3UxT2pXVjJSbzJWcDl2MDRwc0V0RGlJM1I1aG9qVUliRG9MZ0Q3N3BjU244d1pJcnVhcWxpOFFsRkU5OUdWSVRCanJxV3V6eDdWZ25LRTAyTWlxY0x2MGFzX2hDdlBMYlk0QTVBVXkwNTJUN2FlZEhYMjlwT2pyQUcwUkU5Q2k0N0V3ckhHazdZWEhJZnBNQTNR",
+     "feed": "gn-to-star"
+    },
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Corbin-Bleu-Damon-Daunno-and-More-to-Star-in-Sara-Bareilles-THE-INTERESTINGS-at-Berkeley-Rep-20261215",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "b215b74b27",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T18:26:16+00:00",
+   "published": "2026-12-15T18:26:16+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": "MCC Theater",
+   "placedBy": "venue",
+   "type": "casting",
+   "show": "Rumors",
+   "title": "Lisa Rinna, Phaedra Parks and the Cast of RUMORS Meet the Press",
+   "quote": "The cast of the upcoming Off-Broadway revival of Neil Simon's Rumors recently met the press ahead of the production's January opening. Check out photos from the meet and greet!Directed by Tony Award winner Zhailon Levingston, Rumors will play a limited engagement at the Newman Mills Theater at The Robert W.",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-bfaaee81419aab17d2a31397dc4cbaff.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Lisa Rinna",
+     "knownFor": "actor, writer",
+     "score": 25,
+     "qid": "Q239576"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Lisa-Rinna-Phaedra-Parks-and-the-Cast-of-RUMORS-Meet-the-Press-20261215",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "0c5290db68",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T18:18:11+00:00",
+   "published": "2026-12-15T18:18:11+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "The Great Gatsby",
+   "title": "Ephraim Sykes to succeed Corbin Bleu in 'The Great Gatsby' on Broadway",
+   "quote": "Tony Award nominee Ephraim Sykes (Ain't Too Proud, Hamilton) will join the Broadway musical The Great Gatsby as Nick Carraway beginning February 1, 2027. Olivier Award nominee Corbin Bleu will play his final performance in the role on January 3, 2027, rather than January 24, as previously announced, due to scheduling…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-48f497cef3530b09030c44651a72d7e8.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Corbin Bleu",
+     "knownFor": "American actor",
+     "score": 224,
+     "qid": "Q4617"
+    }
+   ],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1NfbFZrYzFxb2ZOcUhkWmYwR19mVGVkZnF2M3ZKaUlTRHVILTlEM0VaYWZzeWJoQ3lDRWdnVWxlX1JxRE5uQUduZ19MQWZFXzVSd0VxZ3g5QzhyX2FsSzBVbzRVWkY5Ui10eks0UVZNWEl5THVBTFo0UjdSRHd3aXhJeDZrdG9IVnZSSGlxLW9kVkFUSjE4aWNSVmRzaHBldnBjSlB5Y2VxVlE5bWZvTzRqWk1oQkEzRFAtZEV4dw",
+     "feed": "gn-to-star"
+    },
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Ephraim-Sykes-to-Join-THE-GREAT-GATSBY-on-Broadway-Corbin-Bleu-to-Depart-Early-20261215",
+     "feed": "broadwayworld"
+    },
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/ephraim-sykes-to-join-broadways-the-great-gatsby/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "300b9f3f11",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T17:49:47+00:00",
+   "published": "2026-12-15T17:49:47+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": "Vineyard Theatre",
+   "placedBy": "venue",
+   "type": "casting",
+   "show": "Petra",
+   "title": "Gideon Adlon, Jenny Ikeda and More to Star in PETRA at Vineyard Theatre",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Gideon Adlon",
+     "knownFor": "American actress",
+     "score": 25,
+     "qid": "Q47487414"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZEJXNjJua0tGbzBxbko2RFFPM3VoLVlXZW1Pb3pVVkhYY1ZqTWZjYU83N2lwQjY2TmR2U3NHbTd3enUtdjFFUEw3NEJUMlVjTHc4Wl95TVhDNmZtbDkwUjc4bGRyX21KMk5JT1JYbTJ6Vmdnd3luUTVCeDRIdzdMbngybTVrQzBzY3I4VFlfTUVQNnVuU0w2TWdzbGdUX0tjM2FiQnhUWXc5a1MxdXhzWDJFdFF6VHQ0U1U5aDJTWlJvczZZd0lUb0d3",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "2df00d9c45",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-11-20T14:04:53+00:00",
+   "published": "2026-12-15T17:14:17+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Damn Yankees",
+   "title": "Neil Patrick Harris to Star in Broadway Revival of ‘Damn Yankees’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Neil Patrick Harris",
+     "knownFor": "8-Bit Christmas, Glee",
+     "score": 72,
+     "qid": "Q485310"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "92f271a8bc",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T15:41:11+00:00",
+   "published": "2026-12-15T15:41:11+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Mix And Master",
+   "title": "Queen Latifah Joins Producing Team for MIX AND MASTER on Broadway",
+   "quote": "Roundabout Theatre Company has announced that Grammy, Emmy and Golden Globe Award winner Queen Latifah has joined the producing team of the new Broadway play Mix and Master by Dominique Morisseau with direction by Kamilah Forbes.Mix and Master will star previously announced Tony Award-winner Ruben Santiago-Hudson as “…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-de871b8e9e0d0373445099b77b59853f.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Queen Latifah",
+     "knownFor": "Ice Age, Living Single",
+     "score": 68,
+     "qid": "Q1112005"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Queen-Latifah-Joins-Producing-Team-for-MIX-AND-MASTER-on-Broadway-20261215",
+     "feed": "broadwayworld"
+    },
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/queen-latifah-joins-producing-team-of-broadways-mix-and-master/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "6b960ff4e1",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T13:46:00+00:00",
+   "published": "2026-12-15T13:46:00+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "opening",
+   "show": null,
+   "title": "World Premiere Sara Bareilles Musical The Interestings Finds Its Cast",
+   "quote": "Broadway favorites Corbin Bleu, Julia Knitel, Christiani Pitts, and more will bring the Meg Wolitzer novel to the stage.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Corbin-Bleu-credit-Allan-Amato.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Sara Bareilles",
+     "knownFor": "Waitress",
+     "score": 50,
+     "qid": "Q230445"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHNEdTk2a08tVHZPU3B1WV9YLU00c0lEeFpjR2dMZnhyUlNiY2taRDJLY1NuXzRpMVhCajhEOHZ3c0FLcDNHLUZWNVhtWUNLd0JLejVfMU5YQmVPb1A5QjRMd0pZdURJTURsdUx3TjBHcWdNeDlIUDU0ajIwZnZqbFhQQjl2Rm5weUE1WnlUakVja0Y3MThZR25qMFg5Um8",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/world-premiere-sara-bareilles-musical-the-interestings-finds-its-cast",
+     "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "153b4c82ad",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T13:09:58+00:00",
+   "published": "2026-12-15T13:09:58+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": null,
+   "title": "The Great Days of Bowen Yang",
+   "quote": "In his Broadway debut in Oh, Mary! , the fast-talking Saturday Night Live alum is discovering the extraordinary pleasure of slowing down.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/02_Bowen-Yang_Photo-by-Heather-Gershonowitz.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Bowen Yang",
+     "knownFor": "Chinese-American comedian",
+     "score": 25,
+     "qid": "Q60737294"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/the-great-days-of-bowen-yang-oh-mary",
+     "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "b3963135b1",
    "priority": 2,
    "watched": [],
@@ -177,42 +651,6 @@
      "name": "New York Theatre Guide",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOFpCX2pidEM1QzBwWDF1VU16Yl9HRGdwSHRGOWhDQUd4Y0ZuU2hUQVl2d1ZpT0ctbENiMzF1ZXVsenlrRTJ4SFFKM1V2TXdyWWd1LTZCd2RzVDVzNE4tV21TcGYzRkNTTlZ0TDYyZjVHTGFJeFJ6ZVpmbjVUbzJwNVRqVWR5MGVheC1QVHlFMDR3d00yNjhXS0NJXzBwSktNTTRDb1FuNUNxWlRNbDQ0MWNBc2NESEIwaDg2VnBScW1HRERh",
      "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "2df00d9c45",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-11-20T14:04:53+00:00",
-   "published": "2026-12-11T22:06:56+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Damn Yankees",
-   "title": "Neil Patrick Harris to Star in Broadway Revival of ‘Damn Yankees’",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Neil Patrick Harris",
-     "knownFor": "8-Bit Christmas, Glee",
-     "score": 72,
-     "qid": "Q485310"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
-     "feed": "gn-to-star"
     }
    ],
    "status": "published"
@@ -656,42 +1094,6 @@
    "status": "review"
   },
   {
-   "id": "f2fdce70f3",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-12-07T19:01:00+00:00",
-   "published": "2026-12-07T19:01:00+00:00",
-   "city": "Chicago",
-   "tier": "Chicago major",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "17 Celebrities Who Played Roxie Hart in Chicago on Broadway, from Pamela Anderson to Ariana Madix",
-   "quote": "",
-   "quoteSource": "People",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Pamela Anderson",
-     "knownFor": "Canadian actress and model",
-     "score": 109,
-     "qid": "Q83325"
-    }
-   ],
-   "sources": [
-    {
-     "name": "People",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzlpclU5QXp5V2ZYS1VmMjNJcG1ONUt1MzBpWHZMTmxuc0oxUkRkTzQ4V0I3TzFPMEFnZjBPNGoya2R0aEl4ZEpxNjBxdkVocnQ3allhdXdHYnhvSmRfbzZpQXZuWDZnX21LczgySDItOFROSERmT2ZsVkFlYWRSeF9ILXI",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "d9ff675fe8",
    "priority": 2,
    "watched": [],
@@ -800,6 +1202,42 @@
    "status": "review"
   },
   {
+   "id": "f2fdce70f3",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-07T19:01:00+00:00",
+   "published": "2026-12-07T08:00:00+00:00",
+   "city": "Chicago",
+   "tier": "Chicago major",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "17 Celebrities Who Played Roxie Hart in Chicago on Broadway, from Pamela Anderson to Ariana Madix",
+   "quote": "",
+   "quoteSource": "People",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Pamela Anderson",
+     "knownFor": "Canadian actress and model",
+     "score": 109,
+     "qid": "Q83325"
+    }
+   ],
+   "sources": [
+    {
+     "name": "People",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzlpclU5QXp5V2ZYS1VmMjNJcG1ONUt1MzBpWHZMTmxuc0oxUkRkTzQ4V0I3TzFPMEFnZjBPNGoya2R0aEl4ZEpxNjBxdkVocnQ3allhdXdHYnhvSmRfbzZpQXZuWDZnX21LczgySDItOFROSERmT2ZsVkFlYWRSeF9ILXI",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "ef732584ea",
    "priority": 2,
    "watched": [],
@@ -830,6 +1268,11 @@
     {
      "name": "Spectrum News NY1",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2xxZTFydl9LTDEyQ2I5Tk1tLUJGdC1uaW96bzZUVnhjYjI5djB3UDlaV2U4UUFnU3VYQ2dpTW52UGlZZTFJcFRYRUdiY1NxUGwtN0dZUUFHclFyZTZHREV0VzFBS1BCWHdhYmZXcTgtTHlEWFkzelJXM3V4NTU1ZlN5RXpWdDdKX3p5eDB3TnJRNzlrX3p5ZThxdlo1QTgxbTNVejlXWmdtTnJzamdJ",
+     "feed": "gn-bway-debut"
+    },
+    {
+     "name": "Spectrum News",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOU1YckhQYTN2MnI2WHZmZ3pmWldxT0pQTkc4a2pLUFNMTUE3RjlJRzFtV2hlcGxkald6c015QTcwYXQyWWEwaUZ0QlZ2eEYwWktQNlVVOERPVkl4V1NnV2ZtOEJvRlEtckdHT2M3SGV4cERNRWU1NElRWDRuN2xHZWtmY2VCdnBtVXUzYzB1aFpLQklxcGE0TkFTd2wxN2J2YnM1RUZwd2FfdXRCZE9TbTNhOERDeEdYV3U4cA",
      "feed": "gn-bway-debut"
     }
    ],
@@ -1782,118 +2225,976 @@
    "status": "review"
   },
   {
-   "id": "f0022367d7",
-   "priority": 2,
+   "id": "0ca9bcc28a",
+   "priority": 3,
    "watched": [],
-   "firstSeen": "2026-11-24T22:39:21+00:00",
-   "published": "2026-11-24T22:39:21+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "The Value Of Names",
-   "title": "Richard Kind, Dan Lauria and More to Star in THE VALUE OF NAMES Benefit Reading at Odyssey Theatre",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Richard Kind",
-     "knownFor": "American actor",
-     "score": 50,
-     "qid": "Q449959"
-    }
-   ],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT2d5WTFKZGVYa25NbHJ4Yk81RnhGOU1RdjhUYlRudUNzZ3JXR1ZSX1doR2Nia0lQVWlWSjRoMWdKVHU1QXhyM3I4d0x2V3VuUS00V3luenZYdVBtWUdJUzc2UkVWQWdnSkhLZzBQbDh1YUtvZktfc3I0U1RxWG5QSXh0anpNa3I2WkRmN2dIY3hmek5KR0dadHJFSHdKV1VDU0xQdHB3d1RXeG9FV1lKRkQzMVdzS1JyczhtN3FOZUxJR0Q0c2pMdnRRMnZIZUR6VXpNQmVRYldqX1RlbzVGbmtaaTVlNDR4X3NKUw",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "25d52913e4",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-11-24T19:54:40+00:00",
-   "published": "2026-11-24T19:54:40+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "You Will Get Sick",
-   "title": "Tyne Daly and More to Star in YOU WILL GET SICK Reading at Lobby Theatre",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Tyne Daly",
-     "knownFor": "American actress",
-     "score": 39,
-     "qid": "Q255651"
-    }
-   ],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVDlDZnFtQU4weUl0UU5vaVNGMFNsdHB6YTFjWkZnV1pmNGZBZW5ETURHaUp3Wjl6OGNvYVRmU25sYzRkZ1lUVVplNC16YnAwRHh2bGhQdE1wYU9LY3R5ZTU2Y3ZRaHlNdk9oS1RBcXNDbXBJdURaWFFxZHRjbURvN242NFhMRDdFZnRadjliUU96b2RPZHZiM0hLNU5pWUZBTmJuQWxlU2RjcndaTFQ5VWtvMTdOalFma3ItNUFWdXA1LUZzc0VEVndmaw",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "d3be86f961",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-11-24T16:58:22+00:00",
-   "published": "2026-11-24T16:58:22+00:00",
+   "firstSeen": "2026-12-15T22:29:50+00:00",
+   "published": "2026-12-15T22:29:50+00:00",
    "city": "New York",
    "tier": "Off-Broadway",
    "venue": null,
    "placedBy": "words",
    "type": "casting",
-   "show": "Faydra",
-   "title": "April Matthis and Campbell Scott to Join FAYDRA Starring Julianne Moore Off-Broadway",
-   "quote": "Additional cast members have been revealed for ​Manhattan Theatre Club's Faydra, starring Julianne Moore. This world premiere by Sarah Ruhl will be directed by Tony Award nominee Les Waters.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-99664e3931f050451992315da6905e03.jpg",
-   "imageCredit": "BroadwayWorld",
+   "show": "I Became We",
+   "title": "'I Became We' to play encore Off-Broadway run",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
    "imageWidth": 0,
    "imageHeight": 0,
-   "celebs": [
+   "celebs": [],
+   "sources": [
     {
-     "name": "Julianne Moore",
-     "knownFor": "British-American actress and author",
-     "score": 107,
-     "qid": "Q80405"
-    },
-    {
-     "name": "Campbell Scott",
-     "knownFor": "American actor",
-     "score": 36,
-     "qid": "Q528527"
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS1Z3XzVIZGwtOER5QU5JZ3BBR1k0YU1GdGV0WWJ1RzJuWGFjT2pYcUJXX21XNjhwWV9oRkU2R0hXN0Zjd0dhdE5PMm9TS0otTWlzUmlKU3Y5alpobERobk9GV2JBMWVWMHoyQTZJTHUtMWU0MnRvX0toLXM5THNxT2UyNjhxRUlzbXg5SHZrTjJNS2ZRRlRVZG44NG1IUQ",
+     "feed": "gn-offbway-casting"
     }
    ],
+   "status": "published"
+  },
+  {
+   "id": "02ea799501",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T21:37:26+00:00",
+   "published": "2026-12-15T21:37:26+00:00",
+   "city": "Chicago",
+   "tier": "Chicago major",
+   "venue": "Goodman Theatre",
+   "placedBy": "venue",
+   "type": null,
+   "show": "In The Loop",
+   "title": "Cast Revealed for IN THE LOOP at Goodman Theatre",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
    "sources": [
     {
      "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/April-Matthis-and-Campbell-Scott-to-Join-FAYDRA-Starring-Julianne-Moore-Off-Broadway-20261124",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUnltV3hsWThJU28zbHAzQmp5anNyb1FRV3NwbWFMdUxfY01QZTVDOTBPZzZaT0hDbExhTkdFR3JSLVBWbDRfa2RQS1pHYWREcXF4TEMxbGgzMU94aWp0a29kbmFabGdFVHp0QTFKS0VETEljQzVERUYyZDlFTGJjTXRSZWh3QnhnR2ZHNmhOSDl3ZmpmWXRLbW1RbHBzR2pVWnNTMXhR",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "2aa182f5ab",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T21:19:48+00:00",
+   "published": "2026-12-15T21:19:48+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Galileo",
+   "title": "Broadway’s $23 Million ‘Galileo’ Musical To Close As Major Flop",
+   "quote": "Galileo, one of the more attention-getting musicals of the current Broadway season – and one of its most disastrously reviewed – will close in January, just a month after its official opening. Producers announced the early closing today.",
+   "quoteSource": "Deadline",
+   "image": "https://deadline.com/wp-content/uploads/2026/02/image004-3.jpg",
+   "imageCredit": "Deadline",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://deadline.com/2026/12/galileo-musical-broadway-closing-1237251144/",
+     "feed": "deadline-theater"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "e08a4a6699",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T21:05:00+00:00",
+   "published": "2026-12-15T21:05:00+00:00",
+   "city": "Chicago",
+   "tier": "Chicago major",
+   "venue": "Goodman Theatre",
+   "placedBy": "venue",
+   "type": null,
+   "show": null,
+   "title": "Goodman Theatre casts In the Loop, a Chicago transit adventure for audiences aged 0 to 5",
+   "quote": "",
+   "quoteSource": "News",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "News",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NXMya0VJd0JtU29tR1k3emJ5WWFGQ1FyQ0NNNnVZMHBPZUhpMDRuOHF0ODZNa2dwZ1pkS01DNXN3WVQ1TkwxYkQyM3ZhTVlLcXZEaWczeVIwaW44RlBXSlFBV2IwT3dUdHpkN2p5ZnpzNjBCN1E",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "57bf95fd22",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T21:00:14+00:00",
+   "published": "2026-12-15T21:00:14+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "closing",
+   "show": "Galileo",
+   "title": "Broadway’s ‘Galileo’ Musical Will Close After Brief Run",
+   "quote": "The show, about the Italian scientist whose ideas landed him in trouble with the Catholic Church, will end its short run on Jan. 10.",
+   "quoteSource": "The New York Times",
+   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/00cul-broadway-galileo-cvwz/00cul-broadway-galileo-cvwz-mediumSquareAt3X-v2.jpg",
+   "imageCredit": "Richard Termine for The New York Times",
+   "imageWidth": 1800,
+   "imageHeight": 1799,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
+     "feed": "nyt-theater"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "eadee9d838",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T20:53:31+00:00",
+   "published": "2026-12-15T20:53:31+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Wicked",
+   "title": "Emma Flynn and Keri René Fuller set departure dates from Broadway’s ‘Wicked’",
+   "quote": "Fuller and Flynn both joined the production in March.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/Wicked-final-perfs.jpg",
+   "imageCredit": "Broadway News",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/emma-flynn-and-keri-rene-fuller-set-departure-dates-from-broadways-wicked/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "5c9e8e9288",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T20:34:13+00:00",
+   "published": "2026-12-15T20:34:13+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "opening",
+   "show": "Dolly",
+   "title": "Broadway Grosses: Week Ending 12/13/26 Sets Record as DOLLY Debuts to Full Houses",
+   "quote": "Click below to access all the Broadway grosses from all the shows for the week ending 12/13/2026 in BroadwayWorld's grosses section. Also, you will find information on each show's historical grosses, cumulative grosses and other statistics on how each show stacked up this week and in the past.Of note this week: DOLLY:…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/680-076a41098774814880e8a2e6168285d9.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-121326-20261215",
      "feed": "broadwayworld"
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "fe94e777b1",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T20:26:15+00:00",
+   "published": "2026-12-15T20:26:15+00:00",
+   "city": "Chicago",
+   "tier": "Chicago major",
+   "venue": "Court Theatre",
+   "placedBy": "venue",
+   "type": null,
+   "show": null,
+   "title": "Court Theatre’s Tituba gives magnificent voice to the scapegoat of The Crucible",
+   "quote": "Sydney Charles in the title role of Tituba , presented by Court Theatre at Rockefeller Chapel \" data-large-file=\"https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/Sydney-Charles.-Photo-by-Michael-Brosilow-1-scaled-e1797365757756.jpg?fit=780%2C631&ssl=1\" /> Tituba , through 12/20, Court Theatre at Rockefel…",
+   "quoteSource": "Chicago Reader",
+   "image": "https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/Sydney-Charles.-Photo-by-Michael-Brosilow-1-scaled-e1797365757756.jpg?fit=1024%2C829&ssl=1",
+   "imageCredit": "Chicago Reader",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Chicago Reader",
+     "url": "https://chicagoreader.com/performing-arts/theater/theater-review/tituba-court-theatre-rockefeller-chapel/",
+     "feed": "chicago-reader"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "46737c0aa1",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T20:10:52+00:00",
+   "published": "2026-12-15T20:10:52+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "extension",
+   "show": "Are the Bennet Girls OK?",
+   "title": "'Are the Bennet Girls OK?' names Off-Broadway cast, extends run",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjBBeDFtQThTYlNxTTRZd3pyRGlqQTN5M3J6NzZHN3dHUTJQVHpLLUF0N1RPUGhFa0FUb1p4QU0ycTc2bjBVdXVSNWJjUXRUUkZISU1tWmptcmUxaFJqME9aLTIzVGpVZGZwMmRVWXdfNEd4UTBHbXF6Q2lhcGFUYUJzYlVHYnRZVXlTdk16X2gxQy1WTlU3MkQtR0VaWjI3LWN0a1A0WFBFZ1VMUHR2ZFp6TQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "143d84111c",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T19:39:21+00:00",
+   "published": "2026-12-15T19:39:21+00:00",
+   "city": "Chicago",
+   "tier": "Chicago storefront",
+   "venue": "Redtwist Theatre",
+   "placedBy": "venue",
+   "type": null,
+   "show": "L.C.",
+   "title": "Private transporters take a troubled teen on a road trip in L.C. Bernadine’s Flying Monkeys",
+   "quote": "Maddy Hudson (left), Drew Longo, and Skylar McClure in Flying Monkeys at Redtwist Theatre \" data-large-file=\"https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/FLYINGMONKEYS_RedtwistTheatre_PhotographyBy_Eric-Watkins_1-1-e1797362939280.jpg?fit=780%2C521&ssl=1\" /> Flying Monkeys , through 1/17/27 at Redtwis…",
+   "quoteSource": "Chicago Reader",
+   "image": "https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/FLYINGMONKEYS_RedtwistTheatre_PhotographyBy_Eric-Watkins_1-1-e1797362939280.jpg?fit=1024%2C684&ssl=1",
+   "imageCredit": "Chicago Reader",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Chicago Reader",
+     "url": "https://chicagoreader.com/performing-arts/theater/theater-review/flying-monkeys-redtwist-theatre/",
+     "feed": "chicago-reader"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "a1fc9af572",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T19:35:00+00:00",
+   "published": "2026-12-15T19:35:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": "The Public Theater",
+   "placedBy": "venue",
+   "type": "extension",
+   "show": null,
+   "title": "Are the Bennet Girls OK? names its Public Theater cast and extends to March 7",
+   "quote": "",
+   "quoteSource": "News",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "News",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEZLdkYtSlJtMDBiZjFRc3ZhblRaOENFQ05oanlTN2FRTktjZFdJNmZvU0R5OFlfaVVpUjBObjFTS1JCY1pRdFdtWkpHaEc3TWUxX2prS2N2YWI2azBtc2RjX2VEUzdPN19rY3dLenFUN2pfSDVzTmlqZWh2eHNYaldjaHpaRnN6aEJ4YjJ1eWRmOTVDRU1QWTB5Z2g",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "4439bd690f",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T19:26:26+00:00",
+   "published": "2026-12-15T19:26:26+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Taskmaster Live On Stage",
+   "title": "TASKMASTER LIVE ON STAGE Adds Barclays Center Date After Selling Out Madison Square Garden",
+   "quote": "Taskmaster Live On Stage has added a performance at Barclays Center in Brooklyn on December 28, 2027, following the sellout of its previously announced Madison Square Garden show.Greg Davies and Alex Horne will bring the live adaptation of the BAFTA Award-winning and International Emmy Award-nominated television serie…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-c4f7ade05404507db792e913d26cda74.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/TASKMASTER-LIVE-ON-STAGE-Adds-Barclays-Center-Date-After-Selling-Out-Madison-Square-Garden-20261215",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "f199a21d55",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T18:06:30+00:00",
+   "published": "2026-12-15T18:06:30+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Raúl Esparza on Trading the Courtroom for the Cosmos in His Broadway Return as Galileo",
+   "quote": "The 'Law & Order' alum opens up to The Hollywood Reporter about coming back to Broadway to play history's most famous rebel astronomer and the timely message the musical tells about truth and power.",
+   "quoteSource": "The Hollywood Reporter",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/lifestyle/arts/raul-esparza-galileo-musical-broadway-return-interview-1236768851/",
+     "feed": "thr-arts"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "0e16acf6a4",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T17:37:21+00:00",
+   "published": "2026-12-15T17:37:21+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Petra",
+   "title": "'Petra' sets Off-Broadway cast and creative team",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFRneFdPSXowWTdQNlJZUWJMckRvckpkZXBGTERKSTZVb2sxRHN2ZDFSN2JWVUpvMlA0X1p6NjJpT1o2MFRYOEo2VTd5S1VzRzJGM1FNc1lXWWo1WmpEdUVsbjlBbFlKelQwUWJJYUdYYjNYeGxBbTZIVzEwM1JiV1FVR3lmVm1mU0M1Zk5sNmU0dTBuMlFyY3RJWjE2cDM3Tnc",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "e83e6e9003",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T17:17:42+00:00",
+   "published": "2026-12-15T17:17:42+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": "Classic Stage Company",
+   "placedBy": "venue",
+   "type": "casting",
+   "show": "Come Back To The 5 & Dime",
+   "title": "Carolee Carmello Joins COME BACK TO THE 5 & DIME, JIMMY DEAN, JIMMY DEAN at Classic Stage Company",
+   "quote": "Three-time Tony Award nominee Carolee Carmello will join the cast of Classic Stage Company's New York premiere of Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean: A New Musical.Based on the play by Ed Graczyk, the musical features a book and original concept by Ashley Robinson, music by Dan Gillespie Sells, and lyri…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-4c2cdf1b62a3b8b1e221f9f0edaa03c8.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Carolee-Carmello-Joins-COME-BACK-TO-THE-5-DIME-JIMMY-DEAN-JIMMY-DEAN-at-Classic-Stage-Company-20261215",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "2f968d6905",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T17:11:09+00:00",
+   "published": "2026-12-15T17:11:09+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "Majestic Theatre",
+   "placedBy": "venue",
+   "type": "casting",
+   "show": "Purple Rain",
+   "title": "Emily Victoria Bordonaro, Sadie Fridley and Zack Segel Join PURPLE RAIN as Members of The Revolution",
+   "quote": "Three actor-musicians have joined the cast of the upcoming Broadway musical Purple Rain as members of The Revolution, the onstage band backing The Kid (Jordan Fisher). Emily Victoria Bordonaro (Wendy), Sadie Fridley (Lisa), and Zack Segel (Bobby Z) will all make their Broadway debuts, performing the music live alongsi…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-c743383eff09fbe79fcb2a30b3c5339a.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Emily-Victoria-Bordonaro-Sadie-Fridley-and-Zack-Segel-Join-PURPLE-RAIN-as-Members-of-The-Revolution-20261215",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "0f8e8eff5f",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T17:10:49+00:00",
+   "published": "2026-12-15T17:10:49+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean",
+   "title": "Carolee Carmello completes 'Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean' Off-Broadway cast",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMVg5SFlndndZM0Vlai1TbGpZWEFycG9aeFlFY0F3Xy1IU2JMakttNV9Qcld5VGdrZnEwZ3Y2c2hVT2o3dUQ4aUdIb01BaXJqd2x1S3pFMDJVUXNGU1ROaEhFUTd3bHlsbllCR3VZeklvX2lTUi1oYjRLcy1pbWpBZUpETnVYWlBvN1dCdUNzNW9nSGo0LWZHNnoxalJIQlBzSUN3ZG5INktXQWJ0YjNwYThHVGFJR0JzWXVsRGNwdW9vdXB3bFBzWEhOMElYd1MwWkIySjB0S0lvanpMRExFT2x3",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "155ae8e6b0",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T17:08:00+00:00",
+   "published": "2026-12-15T17:08:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": "Vineyard Theatre",
+   "placedBy": "venue",
+   "type": null,
+   "show": "Petra",
+   "title": "Lucy Taylor leads the cast of Tina Satter’s PETRA at Vineyard Theatre",
+   "quote": "",
+   "quoteSource": "News",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "News",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUJUUjZlTGNPSW4teV9yVlJEbW5KQlhqRVFNekVFQnQ2aElSWTVqbXVoSXVKbzExV3g3eVFDSThLeDBqX05LbHA2bWkzaEgyemwwWUhWcFYtM2ZweEp3WTFuaHVrZy1OdHZQbW0zOTZvVDdud1c5NXQ0cExFbV9yelRwUTZoUTJzSVBvdHRuZw",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "cf7eba351c",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T17:00:00+00:00",
+   "published": "2026-12-15T17:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Midnight",
+   "title": "Round ‘Midnight’: How YouTube creator Todrick Hall hopes to bring his hit downtown musical to Broadway",
+   "quote": "",
+   "quoteSource": "Gold Derby",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Gold Derby",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMWZBSFRhN3pPenh6VVk5TmN2UzROT1VaZnYtLUU4Vm4xUmNNZTczLU5SUjBVWXZqOGswd3lUUnZNc2RfTlMyS2RnQ0luaVNzRVZYNWJJUmFTdmhJTGtHVllaSmthcHZBTThXcHd0OXVVZ3dZaHQ4NnozbmlkRWtIc00zSFU2ejBnai10RFlUSzNWTlVaZlhLWGljOWllYzUxdjExNQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "1cf56b7b92",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T16:58:00+00:00",
+   "published": "2026-12-15T16:58:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Emily Victoria Bordonaro, Sadie Fridley and Zack Segel will play The Revolution in Purple Rain on Broadway",
+   "quote": "",
+   "quoteSource": "News",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "News",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObGNEMWEtNkpydXNKUjlUWVFUOGd0VXBobkVsLWtKYkhTajVuMl9lcnlMeDNVNEJRaGlKM01aUWR3LVVwRUl0Q2hjZHJlUmNmdG1obzVoNWJxbWZjMmRFN1VwUHZ5VGdFRE82WDFmbGVFUm0wQWhhVy1iZkZjaXFBWA",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "c179aa7f60",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T16:40:00+00:00",
+   "published": "2026-12-15T16:40:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Bradley Gibson, Jake Pedersen, More Will More Sing at Broadway Tuesdays at Paramount",
+   "quote": "The ongoing bimonthly Broadway concert event is hosted at Paramount Times Square – A Generator Hotel.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Bradley-Gibson_2026-07-15-165756_yaye.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/bradley-gibson-jake-pedersen-more-will-more-sing-at-broadway-tuesdays-at-paramount",
+     "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "d3d9d102c7",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T16:36:00+00:00",
+   "published": "2026-12-15T16:36:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Dolly Musical Sells Out 1st Week and Joins The $1 Million Club, and More From Last Week's Broadway Grosses",
+   "quote": "The jukebox biomusical is among the newest titles currently in previews on the Main Stem.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Broadway-Grosses-Green-2026-HR.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/dolly-musical-sells-out-first-week-and-joins-the-1-million-club-and-more-from-last-weeks-broadway-grosses",
+     "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "c1dc5f4276",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T16:30:13+00:00",
+   "published": "2026-12-15T16:30:13+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "new production",
+   "show": null,
+   "title": "Clay Aiken Knew He'd Lost American Idol Before It Was Announced on the Air",
+   "quote": "Plus, the time Patrick Wilson accidentally flashed an 11-year-old girl in The Full Monty .",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/IMG_6127.jpeg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/clay-aiken-knew-hed-lost-american-idol-before-it-was-announced-on-the-air",
+     "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "261b65508a",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T16:18:00+00:00",
+   "published": "2026-12-15T16:18:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "Shubert Theatre",
+   "placedBy": "venue",
+   "type": "closing",
+   "show": null,
+   "title": "Broadway's Galileo Will Close in January",
+   "quote": "The rock musical, starring Raúl Esparza, opened earlier this month at the Shubert Theatre.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Raul-Esparza-by-Matthew-Murphy-and-Evan-Zimmerman-1.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/broadways-galileo-will-close-in-january",
+     "feed": "playbill"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "d8a8d674b4",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T16:15:13+00:00",
+   "published": "2026-12-15T16:15:13+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Everyday Rapture",
+   "title": "Sherie Rene Scott to Reprise Role in EVERYDAY RAPTURE in Concert at Carnegie Hall",
+   "quote": "Transport Group will present a one-night-only concert of Everyday Rapture, the two-time Tony Award-nominated musical by Dick Scanlan and Sherie Rene Scott, on Monday, February 22, 2027, at 8 p.m. at Carnegie Hall's Stern Auditorium/Perelman Stage.",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-a41f2dde892cc7b03fdf5a8e4ce13c05.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Sherie-Rene-Scott-to-Reprise-Role-in-EVERYDAY-RAPTURE-in-Concert-at-Carnegie-Hall-20261215",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "603a20f1e0",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-09-27T19:30:00+00:00",
+   "published": "2026-12-15T16:09:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Broadway Real Estate: Current and Future Theatre Bookings",
+   "quote": "Keep track of the shows booked into each Broadway theatre.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/bway-real-estate.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/broadway-real-estate",
+     "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "4b3bf00490",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T15:53:09+00:00",
+   "published": "2026-12-15T15:53:09+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "The Gilded Age",
+   "title": "Exclusive: THE GILDED AGE Casting Director Reveals Which 5-Time Tony Nominee He Wants in Season 5",
+   "quote": "With The Gilded Age coming back for a fifth season, there will be plenty more chances to see your favorite Broadway alum appear in the hit HBO series.In an exclusive interview with BroadwayWorld, casting director Bernard Telsey — who exclusively spoke to BroadwayWorld alongside fellow casting director Adam Caldwell ab…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-d350e5822fb70dc5375f057e9dc9b86d.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Exclusive-THE-GILDED-AGE-Casting-Director-Reveals-Which-5-Time-Tony-Nominee-He-Wants-in-Season-5-20261215",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "7d65d35133",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T15:40:49+00:00",
+   "published": "2026-12-15T15:40:49+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "St. James Theatre",
+   "placedBy": "venue",
+   "type": "opening",
+   "show": null,
+   "title": "Twelve Days of Christmas: John Behlmann",
+   "quote": "The holidays are upon us and BroadwayWorld is continuing our favorite annual tradition of celebrating the holiday season with a Twelve Days of Christmas countdown. This year we are featuring some of our favorite members of the 2026 Broadway scene to share their most cherished holiday songs, films, and performances.",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-e6aa04b4442deca0897c5d82803fb6db.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Twelve-Days-of-Christmas-John-Behlmann-20261215",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "61dc8adfcf",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T14:28:12+00:00",
+   "published": "2026-12-15T14:28:12+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "s Ruby Barker, WEDNESDAY",
+   "title": "BRIDGERTON's Ruby Barker, WEDNESDAY's Luyanda Unati Lewis-Nyawo, and More to Star in Greenwich Theatre Solo Season",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNTFidzRybF9KNGZJSVhyOTVVbTVmTm9wQnk0Vm5BWnNObWk1NnVaR3dWVnZncXZFcldFWF83cHlIc3RrZ3dJS1dLZ0JXN2kwUU9nNGZ2OWRCSmdSTUNzSUs4WXk1QUtIWmVwNWg2RmpuT3NWUzJ3M3BaZ1hrT1FGY0pHRWR6SEt5TXdKQkItdVZLNDVGMGQxQ3VhRDhLS0xNX0pWd3NrczcxM0JiVlpCTnVuTEhlVEFGcU92b2MyZTN5SmJFTy1ScU8tRlRyMGtLeUlXUnBiZ1piRGZsblhRVS1RdVVTMHJTQzVQZlp3TTlPdDUxVEpUQg",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "7278ef6b6b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T13:29:25+00:00",
+   "published": "2026-12-15T13:29:25+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Ephraim Sykes Will Join Cast of Broadway's The Great Gatsby",
+   "quote": "Michael Maliakel is also returning to the musical as Corbin Bleu moves up his departure date.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/RENT30-9326.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOW1jejZ5cFFEaG5vaTU2cWR3c0JfT2w4R3lNVXZ2aHE2OC1JcjhYSXZYMjc4RUdrTl9YT2kzNzcyLWlwTmZ0NGpIQnZZRWFqNTVTbE00MFdpUnNLRVo4NWlLN29FN1p6cGxwOUFnTTZJUjJCdkhBSG9ETVFOMHlYc3p5TW8zNFRueFk2NGJITGc",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/ephraim-sykes-will-join-cast-of-broadways-the-great-gatsby",
+     "feed": "playbill"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "1c6adaa250",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T13:05:00+00:00",
+   "published": "2026-12-15T13:05:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Broadway Purple Rain Musical Finds Its Revolution Band",
+   "quote": "All three will make their Broadway debuts in the screen-to-stage Prince musical.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Emily-Victoria-Zack-Segel-and-Sadie-Fridley-HR.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/broadway-purple-rain-musical-finds-its-the-revolution-band",
+     "feed": "playbill"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "17b233932a",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-06T14:00:00+00:00",
+   "published": "2026-12-15T13:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Buena Vista Social Club",
+   "title": "‘Buena Vista Social Club’ Hits Rare Broadway Milestone: Profitability",
+   "quote": "The musical, which opened in 2025, has just one more month left in its Broadway run, but it will live on in touring productions.",
+   "quoteSource": "The New York Times",
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15cul-broadway-profit-tjfh/15cul-broadway-profit-tjfh-mediumSquareAt3X.jpg",
+   "imageCredit": "Sara Krulwich/The New York Times",
+   "imageWidth": 1800,
+   "imageHeight": 1800,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html",
+     "feed": "nyt-theater"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://deadline.com/2026/12/buena-vista-social-club-broadway-recoups-1237250578/",
+     "feed": "deadline-theater"
+    },
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/broadways-buena-vista-social-club-recoups/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "58c3c68ac9",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T12:00:00+00:00",
+   "published": "2026-12-15T12:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Broadway in 2027: 3 things keeping me up at night",
+   "quote": "Damian Bazadona, founder and president of ad firm Situation, shares the big questions — and some possible answers.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/Damian-Bazadona-Approved-125.jpg",
+   "imageCredit": "Broadway News",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/broadway-in-2027-3-things-keeping-me-up-at-night/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "93d92b0d2b",
@@ -1961,15 +3262,15 @@
    "published": "2026-12-15T05:00:22+00:00",
    "city": "New York",
    "tier": "Broadway",
-   "venue": "Samuel J. Friedman Theatre",
+   "venue": null,
    "placedBy": "words",
-   "type": "opening",
+   "type": null,
    "show": "Awake And Sing",
    "title": "Meet the Cast of AWAKE AND SING!, Now Playing on Broadway",
-   "quote": "Next up at Manhattan Theatre Club is the new Broadway production of Clifford Odets' landmark 1935 American drama, Awake and Sing! Directed by Tyne Rafaeli, Awake and Sing!",
+   "quote": "",
    "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-75824d16ace3577dcca1149f31e8d16a.jpg",
-   "imageCredit": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
    "imageWidth": 0,
    "imageHeight": 0,
    "celebs": [],
@@ -1978,14 +3279,9 @@
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUFPOWZFak1lN3hTMG0ybnZzNkVqczQxV0xncEJURFQ3eUxRMjYwYkhNTld3RW1lUmtfbnluU2ZxQm1GTy15THU4bTBrekJSSzJLZnQwbThrMThLR2FObDNLT2pjVkxoYUt6UDN1dTBKd3Vlc0YxdlkxTk5nUVU1S1pRalNpVm0zS0VuZkExcWFneEZORGd3eVBOUDBFaVFqWjh4eQ",
      "feed": "gn-bway-casting"
-    },
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Meet-the-Cast-of-AWAKE-AND-SING-Now-Playing-on-Broadway-20261215",
-     "feed": "broadwayworld"
     }
    ],
-   "status": "published"
+   "status": "review"
   },
   {
    "id": "71790136de",
@@ -2336,18 +3632,18 @@
    "status": "review"
   },
   {
-   "id": "7616a02da5",
+   "id": "939699fbf2",
    "priority": 3,
    "watched": [],
-   "firstSeen": "2026-10-23T14:16:47+00:00",
-   "published": "2026-12-14T15:34:48+00:00",
+   "firstSeen": "2026-10-05T13:52:46+00:00",
+   "published": "2026-12-14T16:20:04+00:00",
    "city": "New York",
-   "tier": "Broadway",
+   "tier": "Off-Broadway",
    "venue": null,
    "placedBy": "words",
-   "type": "new production",
-   "show": "Galileo",
-   "title": "‘Galileo’ Announces Full Broadway Cast Ahead of November Opening",
+   "type": "casting",
+   "show": "2:22 – A Ghost Story",
+   "title": "‘2:22 – A Ghost Story’ Sets Cast for Off-Broadway Premiere",
    "quote": "",
    "quoteSource": "TicketNews",
    "image": null,
@@ -2358,8 +3654,129 @@
    "sources": [
     {
      "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVXd1BIT3R6a2l1M2RHVVdlQ1Vab2daX2FpQ1duUDU3VEdLQ2lIYUxhYWo1Zk5COHhyNnBDRV9IYW00cDNjdld4V01jM1dwcE0zdFFablM4WmZzZVZBN3FDeno4dFh1b1RYaXAtVjFKSkttNmxFRjlucFE1TFlNM3NMRVhzNTItTmlzd2lpTHVRc00",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "d8baa1ed98",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-14T11:16:18+00:00",
+   "published": "2026-12-14T16:16:18+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Jim Newman, Kenny Lee IV, Jimmy Nicholas, More Cast in Off-Broadway Musical Simps",
+   "quote": "",
+   "quoteSource": "Playbill",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTmdzaUd1SmJzM0lSay10S19IdE81QkNVUi1rVlh1a3ZUQnpNTWNDYWhXRlhTUTViQ1lnWFkyTDRNRmlycEVRNGVjbnpWNk5UUHdaLUdjbkRkalBqVEZMTmV4c3g3QTB1aS1kUGVlRUkzQ29waUpYMnlGX2xZbUkzbzBSbzlTdVBZM3l5aWxPdXF2YmtXeVdCVE5RN0pzLWw5Q1hLNkN3QmdadXc",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "57d00d573b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-09-18T17:33:41+00:00",
+   "published": "2026-12-14T16:00:18+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Midnight",
+   "title": "Full Cast Revealed for Todrick Hall’s New Musical ‘Midnight’ Ahead of Off-Broadway Debut",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0FfOWRsNjVsdWVUZ050VkkzbWx4dUR0OVotelpfcHQ2MjJaYUNBWjhGaFJjS0NsSTBUWlhvMUFfZHRHRkR0dWxFZGpqTXVyQUdFWUdkVlBoZHQ5UkJycXNGaXhlNkR1cWpIdHBsUlpDam9EU3hvN2N3Z3pXbnRFMU5QcXVxUWpBRkl1VWI5MW9DMXJ2eTJCVGI5dHp6cHhQRUlrUjA0ZzFwdUIxdVowU2RNTklGbm5yZDFINnZn",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "6ed885ed3b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-24T20:52:30+00:00",
+   "published": "2026-12-14T15:53:35+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Inter Alia",
+   "title": "Full Cast Set for Broadway’s ‘Inter Alia’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xaVgxbnRVVEVNeFR6ZjZPYVZZckNGeTJDY1VYeVk0TzFadGN2ZkhRTnIxZWttUDdMakQtNThWRi1UOWhDLXhnZGs2WUlfbzNEU21Jc2p6WTB0YTFjYjBtYjlodmRZb01Dc1h3REVVdmZzem1ZVlgzQ2puNzNIdjQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "7616a02da5",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-10-23T14:16:47+00:00",
+   "published": "2026-12-14T15:51:07+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "Shubert Theatre",
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Galileo",
+   "title": "‘Galileo’ Announces Full Broadway Cast Ahead of November Opening",
+   "quote": "BroadwayWorld has just learned that the new Broadway musical Galileo will play its final performance at the Shubert Theatre on Sunday, January 10, 2027, at 3:00 PM. The show will have played 26 preview performances and 41 regular performances at the time of its closing.Galileo began performances on Tuesday, November 1…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-a0fd9b7cd7fcf83d77900d83be61b1cf.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3dQWFRHT0EzS0kyeGZKTE1Ic3hlZXZrYXNsUko5S2tjdXdOVXNnaHFfWV9pVlJNa2dNbUFqYjVEWnJQR2l0ajFtdjRidFdFRWR5V1RrWjhWbS1iVDJPVDF5cWR4UU5IUkxWN3RoVERDbDVIWDM0a3FCUjVkal9QUkdYN3NaX1dTMTVtZFk0WmdUWkZsdVFXTC1iTk9aM3c",
      "feed": "gn-bway-casting"
+    },
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/GALILEO-Sets-Broadway-Closing-Date-20261215",
+     "feed": "broadwayworld"
     }
    ],
    "status": "published"
@@ -2517,15 +3934,15 @@
    "published": "2026-12-14T13:00:17+00:00",
    "city": "New York",
    "tier": "Broadway",
-   "venue": "Circle in the Square",
+   "venue": null,
    "placedBy": "words",
    "type": "closing",
    "show": "Just in Time",
    "title": "'Just in Time' to close on Broadway",
-   "quote": "JUST IN TIME will play its final Broadway performance at Circle in the Square Theatre on Sunday January 10, 2027. Produced by Tom Kirdahy, Robert Ahrens and John Frost, JUST IN TIME recouped its $12.5 million capitalization during its record-breaking run.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-ce50deee62da78eb64f7ccd55947fb95.jpg",
-   "imageCredit": "BroadwayWorld",
+   "quote": "“Just In Time” will launch a North American tour in June 2027.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/143975-23.jpg",
+   "imageCredit": "Broadway News",
    "imageWidth": 0,
    "imageHeight": 0,
    "celebs": [],
@@ -2534,11 +3951,6 @@
      "name": "New York Theatre Guide",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZG5mZEg2M2FzcFFaRlVETjdNdHJUTUlIT3RnOFI3ZTNhcWplR29lWm1BMUZvNkpxcjcwX200eWhrMUxGWFdaU1NvSjlpYkVwVWJLNnhIdExFRWx4UFFXSUJaUlJMcGx3aGJQRXRReFNmTmJwSXFtNUZrSV9MZFFDdXMyV2R1dThPOEloWUxhTFM",
      "feed": "gn-to-star"
-    },
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/JUST-IN-TIME-Sets-Broadway-Closing-Date-20261214",
-     "feed": "broadwayworld"
     },
     {
      "name": "Broadway News",
@@ -2630,40 +4042,6 @@
     {
      "name": "Playbill",
      "url": "https://playbill.com/article/watch-gilded-age-stars-denee-benton-and-jordan-donica-sing-o-holy-night-at-carnegie-hall",
-     "feed": "playbill"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "d8baa1ed98",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-14T11:16:18+00:00",
-   "published": "2026-12-14T11:16:18+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Jim Newman, Kenny Lee IV, Jimmy Nicholas, More Cast in Off-Broadway Musical Simps",
-   "quote": "Shannon Molly Flynn will direct the new work from Hamish Marissen-Clark and Alec Steinhorn.",
-   "quoteSource": "Playbill",
-   "image": "https://assets.playbill.com/editorial/_verticalListLarge/JGP_0111_2026-04-21-170240_lnjo.jpg",
-   "imageCredit": "Playbill",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTmdzaUd1SmJzM0lSay10S19IdE81QkNVUi1rVlh1a3ZUQnpNTWNDYWhXRlhTUTViQ1lnWFkyTDRNRmlycEVRNGVjbnpWNk5UUHdaLUdjbkRkalBqVEZMTmV4c3g3QTB1aS1kUGVlRUkzQ29waUpYMnlGX2xZbUkzbzBSbzlTdVBZM3l5aWxPdXF2YmtXeVdCVE5RN0pzLWw5Q1hLNkN3QmdadXc",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "Playbill",
-     "url": "https://playbill.com/article/jim-newman-kenny-lee-iv-jimmy-nicholas-more-cast-in-off-broadway-musical-simps",
      "feed": "playbill"
     }
    ],
@@ -2766,7 +4144,7 @@
    "tier": "Broadway",
    "venue": null,
    "placedBy": "words",
-   "type": "casting",
+   "type": null,
    "show": "A Few Good Men",
    "title": "Broadway’s ‘A Few Good Men’ cast applauds Sen. Mark Kelly",
    "quote": "",
@@ -2783,17 +4161,12 @@
      "feed": "gn-bway-casting"
     },
     {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSS1paU1ReUpmc1d1UWhQUkkxSi1PRUxEZHB5V3BJOXU1SGk0alF6clpuaVZvUi16cVpmMUt3NHA2bUpnM1NMc3l5SHNMeUlqY1ZDSkpmcXdrc1djR2tURUJXTWpnZzVrYW9vdGlyZmJCTFlnYlUySVBveDBWYnp5Y290dzloWndjTi1iRXBIUWVPZw",
-     "feed": "gn-bway-casting"
-    },
-    {
      "name": "Modern Ghana",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TMTFwWGZwTkM2b2RyT3MxZGwxbzQ4Xy1WNEJXNXZmYUszV0d6TFdLaUxBY2FYZTNRVE1rb3NmVmFCaHpjWHdVeVBhakVrWDVsckc3UVZMZWpxdXRTdV9Z0gFcQVVfeXFMT3B3b044aDdTZkJieDNWRWwyTkQzNm5sVjhyYVVMUWk5eXZWc3Qxd3p1N3NBNXJWYWVvQUJUNkpkZTRLLXdkd0EtZTFyRHdsU3cySHZxTkx4TkNwTWc",
      "feed": "gn-bway-casting"
     }
    ],
-   "status": "published"
+   "status": "review"
   },
   {
    "id": "4f8d438033",
@@ -2825,35 +4198,6 @@
    "status": "published"
   },
   {
-   "id": "6ed885ed3b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T20:52:30+00:00",
-   "published": "2026-12-13T09:47:30+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Inter Alia",
-   "title": "Full Cast Set for Broadway’s ‘Inter Alia’",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xaVgxbnRVVEVNeFR6ZjZPYVZZckNGeTJDY1VYeVk0TzFadGN2ZkhRTnIxZWttUDdMakQtNThWRi1UOWhDLXhnZGs2WUlfbzNEU21Jc2p6WTB0YTFjYjBtYjlodmRZb01Dc1h3REVVdmZzem1ZVlgzQ2puNzNIdjQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "73d3b9d16a",
    "priority": 3,
    "watched": [],
@@ -2877,6 +4221,35 @@
     {
      "name": "TicketNews",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX1JGVzR5c1p6NlpqcnpJRUVKOXl0UEc4QXhBUTBubVZMUUhmYzFrTWtSVWptU1VhT25aRlJaSnRGZEJNVFRkNVZ1NEczSzdpaWJZX0k2MFlUOEVxMUl2YlgySlZGUUhQNEo4OS1Zcmd4NW9ORzl3NDZsMkZvRWxJZ19BLWhoWVJvWTB2eEFMT3VZNGdaYUw3RDlwTjJLcTlteV96QncyYzREUVE",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "5c870fbc98",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-13T08:00:00+00:00",
+   "published": "2026-12-13T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Work of Devotion",
+   "title": "'Work of Devotion' sets Off-Broadway cast",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVnlNTlFQX2VCMzRRc3ltYWp3d2lwUTQ3SXVDRFNfRzc4ckI1SHRjRFl0VjdaTXlZVWRqZmh2eFM0WFB3ZEg2ZE53S0JxSUZhOTFCYVJTbm5fMFBKWmpWZDN2NUJnREVZWHI1MDlvY1ZJdTZDNnItMlJXRlNTT1F4ODN4ZjYzSy0wWFdPWDFtcGhNT0wyOFF3Xw",
      "feed": "gn-offbway-casting"
     }
    ],
@@ -2964,35 +4337,6 @@
     {
      "name": "TicketNews",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3R2WnRZd2hRdmF3UW9OY3dTZ1cwNlF6Ykx0UjRXOFo4cXBhOEpXQlRkR0hkY2F3QmN2a3Bsd2tzMXY1a1c5Y05IMFVYWHJybFE1MnZ5NElVN1hzTmRMalZYUmpwOWxHZ0Rwa2t2R1oyaHFqdDdMOEpnc2lES1cwOHptV2NSREFMX0tTX0k0R1dVX3E2MU0tdUZLWQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "939699fbf2",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-10-05T13:52:46+00:00",
-   "published": "2026-12-12T05:16:41+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "2:22 – A Ghost Story",
-   "title": "‘2:22 – A Ghost Story’ Sets Cast for Off-Broadway Premiere",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVXd1BIT3R6a2l1M2RHVVdlQ1Vab2daX2FpQ1duUDU3VEdLQ2lIYUxhYWo1Zk5COHhyNnBDRV9IYW00cDNjdld4V01jM1dwcE0zdFFablM4WmZzZVZBN3FDeno4dFh1b1RYaXAtVjFKSkttNmxFRjlucFE1TFlNM3NMRVhzNTItTmlzd2lpTHVRc00",
      "feed": "gn-bway-casting"
     }
    ],
@@ -3463,35 +4807,6 @@
    "status": "published"
   },
   {
-   "id": "9921c743a5",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-10T14:40:00+00:00",
-   "published": "2026-12-10T21:43:48+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Mary!",
-   "title": "Hannah Solow to Star in OH, MARY! at The National Theatre",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTm4tYklvallkUTdReUVvS29NRFRVQlBsWm4wdi1ZWjUyVURwUjM4VHM4cndkNXR0MUtVN2p3X1Jia0tjX1QyRVZzRndCMV9TUUxvRjRQODdsS29rZ0tCTllvajFTSjNZX2wwQzZlT3lXZ3U4S2xHbXRhcl9VVEpiVEFFTnUtNHdpWjJWMXhvbE9xVEhSUnRDT2lEUFlOd091NGxYaGFMcVlQQ3VVWjVHY0pPa0NITm8",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "8ca1fe0c4a",
    "priority": 3,
    "watched": [],
@@ -3558,8 +4873,8 @@
    "city": "New York",
    "tier": "Broadway",
    "venue": "Todd Haimes Theatre",
-   "placedBy": "venue",
-   "type": "opening",
+   "placedBy": "words",
+   "type": "new production",
    "show": "Mix and Master",
    "title": "Broadway’s ‘Mix and Master’ announces design team",
    "quote": "Directed by Kamilah Forbes, performances begin January 5, 2027 at Broadway’s Todd Haimes Theatre, with opening night set for January 27.",
@@ -3724,6 +5039,35 @@
      "name": "BroadwayWorld",
      "url": "https://www.broadwayworld.com/article/Design-Team-Revealed-for-MIX-AND-MASTER-Starring-Ruben-Santiago-Hudson-and-Kara-Young-20261210",
      "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "9921c743a5",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-10T14:40:00+00:00",
+   "published": "2026-12-10T15:49:06+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Mary!",
+   "title": "Hannah Solow to Star in OH, MARY! at Philadelphia's Miller Theater",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaXpiWGs3N2ctZERNMzNEdTRsckNjQnRjVUYtTElsRXY3cVhGOTVYRjlYN2tGWFo3NjRsc0FkQUM5eV94U1c0dTlHczlzazF6TmtjZm92WmkzUjFnTURzc3dkcURySVpRcU0zNU5lbnJNZW9jQUFFa0U0LXZ2d0NxQWd0UWNSbVdXUUdHTGR5V2JvU3NacnRCVHc3bVd0Z2FpTjZ6QlBBSTRuaVJxSURBcmZKb2hMUkRYVmx1YmZ0NGM",
+     "feed": "gn-to-star"
     }
    ],
    "status": "review"
@@ -6185,35 +7529,6 @@
    "status": "published"
   },
   {
-   "id": "add33dfe4d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-07T14:01:38+00:00",
-   "published": "2026-12-07T14:01:38+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": null,
-   "title": "Ayesha Curry to Star as Roxie Hart in Broadway’s Chicago",
-   "quote": "",
-   "quoteSource": "Broadway Shows",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway Shows",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDlrbktaUkNKaFpaT0UyZmhyWmk1dDd3TzhqMEY1QkNwV0txMUY5amdMZXJ1bEMxSG9uWTYtaWlkNi1RZk5lRVN0YlRCOFF6cGRDajY3MGZpa0R3RXdpbDBQbzlqWWtLeWIzVXhhZHVqWjdVVmNNVnNUallxc2RLdlc5dWstUHJJUEc2ZzJERHk5YUxqY0NwTQ",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "e0e232aeae",
    "priority": 3,
    "watched": [],
@@ -6357,6 +7672,35 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "add33dfe4d",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-07T14:01:38+00:00",
+   "published": "2026-12-07T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Ayesha Curry to Star as Roxie Hart in Broadway’s Chicago",
+   "quote": "",
+   "quoteSource": "Broadway Shows",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Broadway Shows",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDlrbktaUkNKaFpaT0UyZmhyWmk1dDd3TzhqMEY1QkNwV0txMUY5amdMZXJ1bEMxSG9uWTYtaWlkNi1RZk5lRVN0YlRCOFF6cGRDajY3MGZpa0R3RXdpbDBQbzlqWWtLeWIzVXhhZHVqWjdVVmNNVnNUallxc2RLdlc5dWstUHJJUEc2ZzJERHk5YUxqY0NwTQ",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "846fd0e3f6",
@@ -6705,35 +8049,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "57d00d573b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-09-18T17:33:41+00:00",
-   "published": "2026-12-04T21:28:07+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Midnight",
-   "title": "Full Cast Revealed for Todrick Hall’s New Musical ‘Midnight’ Ahead of Off-Broadway Debut",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0FfOWRsNjVsdWVUZ050VkkzbWx4dUR0OVotelpfcHQ2MjJaYUNBWjhGaFJjS0NsSTBUWlhvMUFfZHRHRkR0dWxFZGpqTXVyQUdFWUdkVlBoZHQ5UkJycXNGaXhlNkR1cWpIdHBsUlpDam9EU3hvN2N3Z3pXbnRFMU5QcXVxUWpBRkl1VWI5MW9DMXJ2eTJCVGI5dHp6cHhQRUlrUjA0ZzFwdUIxdVowU2RNTklGbm5yZDFINnZn",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "8be589e621",
@@ -9264,35 +10579,6 @@
    "status": "review"
   },
   {
-   "id": "ea76dfb5c4",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-01T16:59:00+00:00",
-   "published": "2026-12-01T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Come Back to the 5 & Dime Jimmy Dean Off-Broadway Musical Finds Cast",
-   "quote": "",
-   "quoteSource": "Playbill",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWZFRzNQdnlWXzAtVDFVX2xrYnpMbC1sZTdNY0R1aXpKd0Q4TlhIZjY0Z19SUmJmR2NiUGw1anFHem9KSnNTc3N0RWNqcFpwYXphZVVzd3gwYlkwelNOMVJrZ1h6Rm0yN3lUUkhBZ3FLdWJfOE9CRWZ1R2U3U1dPa3p3UzFySzB0X0pVa2tpY0VwR1E3ems0UDNNdkdkQU02",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "738038fa28",
    "priority": 3,
    "watched": [],
@@ -9316,6 +10602,35 @@
     {
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX0hoR2pNcHM3QTgwTk9GTXZGR3FKVEM5bVRRWkJYdlp5VnhzRlQzRVRoRDJzc1JMT2FNLTRLSjA4QWZ4UmplRk5FdUxQZzZJdFBrOXItZndvTUdRQURNUEV3Q0hvRlYzNl9rZmZBaVVMdnBmd2VmNjFBY1YwbHJQaWdVT2w4aDJOT2twaTdzalgtWC05aVJkajByVkFBeVJEN2JseUZGQkd4WXlZd1VaTC1pRGNqVUw3c183T0xDdjZxTU9sYTVrYTExWm1CaVE",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "ea76dfb5c4",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-01T16:59:00+00:00",
+   "published": "2026-12-01T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Come Back to the 5 & Dime Jimmy Dean Off-Broadway Musical Finds Cast",
+   "quote": "",
+   "quoteSource": "Playbill",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWZFRzNQdnlWXzAtVDFVX2xrYnpMbC1sZTdNY0R1aXpKd0Q4TlhIZjY0Z19SUmJmR2NiUGw1anFHem9KSnNTc3N0RWNqcFpwYXphZVVzd3gwYlkwelNOMVJrZ1h6Rm0yN3lUUkhBZ3FLdWJfOE9CRWZ1R2U3U1dPa3p3UzFySzB0X0pVa2tpY0VwR1E3ems0UDNNdkdkQU02",
      "feed": "gn-bway-casting"
     }
    ],
@@ -9577,35 +10892,6 @@
     {
      "name": "Playbill",
      "url": "https://playbill.com/article/broadways-harry-potter-and-the-cursed-child-surpasses-hello-dolly-in-the-record-books",
-     "feed": "playbill"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "603a20f1e0",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-09-27T19:30:00+00:00",
-   "published": "2026-11-29T20:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Broadway Real Estate: Current and Future Theatre Bookings",
-   "quote": "Keep track of the shows booked into each Broadway theatre.",
-   "quoteSource": "Playbill",
-   "image": "https://assets.playbill.com/editorial/_verticalListLarge/bway-real-estate.jpg",
-   "imageCredit": "Playbill",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://playbill.com/article/broadway-real-estate",
      "feed": "playbill"
     }
    ],
@@ -10540,35 +11826,6 @@
    "status": "review"
   },
   {
-   "id": "17b233932a",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-06T14:00:00+00:00",
-   "published": "2026-11-25T12:00:00+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Buena Vista Social Club",
-   "title": "Inside the intricate process of casting the band of ‘Buena Vista Social Club’",
-   "quote": "Saheem Ali, Marco Paguia and Dean Sharenow reveal their strategies for assembling expert musicians for Broadway and the tour.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/11/BUENA_VISTA_SOCIAL_CLUB_BROADWAY_1117_PJZEDIT_v001.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/inside-the-intricate-process-of-casting-the-band-of-buena-vista-social-club/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "ca32980297",
    "priority": 3,
    "watched": [],
@@ -10714,339 +11971,20 @@
    "status": "review"
   },
   {
-   "id": "dd718961e6",
+   "id": "a89cf16f1c",
    "priority": 3,
    "watched": [],
-   "firstSeen": "2026-11-24T21:49:14+00:00",
-   "published": "2026-11-24T21:49:14+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Old Story Time",
-   "title": "Oliver Samuels and Oliver Mair to Star in OLD STORY TIME at Jamaica Performing Arts Center",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOckNRWjd1ODdZTVN4aS1Dald5ZmlfU241T3pOdXJXS0hqeEpncEF1OWRYd3BURFJHVUl2VHpKbTBJdnVTMl9SOExlZkhVVTNnRUVtZkhNUkFQMmNMc2RjblowYURyV1JmM3JXcWNoTzJwbHdQSzVQZFQwS0JEUXhBZ2kwMEN5UjNwN3FRWUJhUk55QjJ6SHJaT0NhX0lCMVZYeFV4cmUxbWVnV1RCTjBBNlNBa2pCYWpLdkF2NzBnZEFyLWl2TUN1dW11RXlPSENOaDV3Y2wtVTlmSGFrQ2dEbnhXZnUtazZxSnc",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "8b6f7162d6",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T21:38:59+00:00",
-   "published": "2026-11-24T21:38:59+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": null,
-   "title": "Broadway Producers & Stagehands Union Reach Tentative Contract Deal, Avoiding Holiday Strike",
-   "quote": "The Broadway League and IATSE Local One of theater workers have reached a tentative deal to avoid a strike that could have disrupted the lucrative holiday season. The agreement is pending ratification by union members.",
-   "quoteSource": "Deadline",
-   "image": "https://deadline.com/wp-content/uploads/2023/07/Broadway-League.jpg",
-   "imageCredit": "Deadline",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://deadline.com/2026/11/broadway-producers-stagehands-union-deal-1237232887/",
-     "feed": "deadline-theater"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "ab10051ddd",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T21:25:33+00:00",
-   "published": "2026-11-24T21:25:33+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Hamilton",
-   "title": "Broadway Box Office: ‘Hamilton’ Rises Back Up to $3M, ‘Here There are Blueberries’ Cracks $1M",
-   "quote": "'Inter Alia,' starring Rosamund Pike, is also continuing to build momentum.",
-   "quoteSource": "The Hollywood Reporter",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://www.hollywoodreporter.com/lifestyle/arts/broadway-box-office-hamilton-rises-back-up-to-3m-here-there-are-blueberries-cracks-1m-1236762460/",
-     "feed": "thr-arts"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "ce6721f0ac",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T21:00:47+00:00",
-   "published": "2026-11-24T21:00:47+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "U.S.",
-   "title": "Sheria Irving to Star in First U.S. Regional Production of PRIMA FACIE at Arena Stage",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNVJYYWRGb3FTOVhaZWV2YXFmZ1FjV3lSbmxMQU1rbldPdkF1Qm1rRHkwTVE2MndTZzhzRlJvNElYcVdxTnBsMnJHSVJxRWdlemFJWGVsaEVVOHpXSDg5SVAzeW9kMTMzQ2xHb2lFVkpNYUl4NzhCSHk1XzUtendVMlNBSkxqZXBscjV5UV9jbmktZTBfcElMTHk0cUg5YWRvUXRYR2wtSUEyZFp4OTZtM3J2WjZvNVN6T1FsZVRNVlM2NGFTWmwwQmxhSVBCRzdUSHRUX0NPSDQzbnBY",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "8f377f698b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T17:10:07+00:00",
-   "published": "2026-11-24T20:14:38+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "extension",
-   "show": "Buena Vista Social Club",
-   "title": "Yankees legend Bernie Williams extends run in Broadway’s ‘Buena Vista Social Club’",
-   "quote": "Williams will perform through the end of the show’s run on January 17, 2027.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/11/143493-11.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/yankees-legend-bernie-williams-extends-run-in-broadways-buena-vista-social-club/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "41dd7c0258",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T20:11:36+00:00",
-   "published": "2026-11-24T20:11:36+00:00",
-   "city": "Chicago",
-   "tier": "Chicago major",
-   "venue": "Steppenwolf Theatre Company",
-   "placedBy": "venue",
-   "type": "opening",
-   "show": null,
-   "title": "From Chicago: Adirondack Chair Circle Bans Books, at Steppenwolf",
-   "quote": "",
-   "quoteSource": "New York Stage Review",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "New York Stage Review",
-     "url": "https://nystagereview.com/2026/11/24/from-chicago-adirondack-chair-circle-bans-books-at-steppenwolf/",
-     "feed": "ny-stage-review"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "c213995ad9",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T19:52:17+00:00",
-   "published": "2026-11-24T19:52:17+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Iatse",
-   "title": "Broadway Stagehands Union IATSE Local One Strikes Tentative Deal with Broadway League to Avert Strike",
-   "quote": "BroadwayWorld has just learned that the Broadway League and IATSE Local One have struck a tentative deal (pending ratification by their members) to avoid a strike. Members of the union will vote on the agreement at the next monthly meeting, set for December 20.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-2066820824cc8f39769b481439e63005.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Broadway-Stagehands-Union-IATSE-Local-One-Strikes-Deal-with-Broadway-League-to-Avert-Strike-20261124",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "86ef093bdf",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T19:25:39+00:00",
-   "published": "2026-11-24T19:25:39+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": "Broadhurst Theatre",
-   "placedBy": "words",
-   "type": "opening",
-   "show": "Hamilton",
-   "title": "Broadway Grosses: Week Ending 11/22/26 - HAMILTON Tops $3 Million; Three Shows Open",
-   "quote": "Click below to access all the Broadway grosses from all the shows for the week ending 11/22/2026 in BroadwayWorld's grosses section. Also, you will find information on each show's historical grosses, cumulative grosses and other statistics on how each show stacked up this week and in the past.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/680-076a41098774814880e8a2e6168285d9.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-112226-20261124",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "7e7c79b930",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T18:29:50+00:00",
-   "published": "2026-11-24T18:29:50+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": "Majestic Theatre",
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Purple Rain",
-   "title": "Up on the Marquee: PURPLE RAIN Arrives on Broadway",
-   "quote": "Prince is coming to Broadway! Featuring over 20 of the icon's hits, including “When Doves Cry,” “I Would Die 4 U,” \"Take Me with You,\" and \"The Beautiful Ones,\" PURPLE RAIN is an electrifying new musical based on the Grammy- winning album and Oscar-winning film.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-782f626babe8b9af8106aa24a7934472.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Up-on-the-Marquee-PURPLE-RAIN-Arrives-on-Broadway-20261124",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "f75fe9e533",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-23T21:19:59+00:00",
-   "published": "2026-11-24T18:00:54+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "George Floyd",
-   "title": "Viola Davis Calls Out 'George Floyd' Musical As Playbill Apologizes For ‘Hateful’ Casting Notice",
-   "quote": "",
-   "quoteSource": "Black Enterprise",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Black Enterprise",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkJVd3g3aHk2R2NfeFA0R0pBeVNQdjNnbS1taHIxYnk2RmR1M2NFLTl1S3V2RVlXSkU2Ni00YVRlM3FYMnlDYXZGSEVpQmw5aTFZUGwtM3RDekNIcVZUSTBVWXlidFE1ell4QlItZG5LQmdDR3hFd21pTlBQcXNxSzZjUHI2NWtfQktLZ3Z3",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "288335dfb4",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T18:00:23+00:00",
-   "published": "2026-11-24T18:00:23+00:00",
+   "firstSeen": "2026-11-25T01:53:39+00:00",
+   "published": "2026-11-25T01:53:39+00:00",
    "city": "New York",
    "tier": "Off-Broadway",
-   "venue": "New York City Center",
-   "placedBy": "venue",
-   "type": null,
-   "show": "In The Heights",
-   "title": "Veronica Vazquez-Jackson Recalls Early IN THE HEIGHTS Character Lincoln, Who Was Nina’s Gay Brother",
-   "quote": "Diehard In the Heights fans may know that long before the musical came to Broadway in 2008, there was a character named Lincoln who was Nina Rosario’s brother. Veronica Vazquez-Jackson, who recently played Camila Rosario in the New York City Center staging of Lin-Manuel Miranda and Quiara Alegría Hudes’ musical, revea…",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-46c8492ca2e7c22d0e4894f37589fcca.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Veronica-Vazquez-Jackson-Recalls-Early-IN-THE-HEIGHTS-Character-Lincoln-Who-Was-Ninas-Gay-Brother-20261124",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "1b6fc2093e",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T17:02:31+00:00",
-   "published": "2026-11-24T17:02:31+00:00",
-   "city": "New York",
-   "tier": "Broadway",
    "venue": null,
    "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Megan Hilty and the Cast of It’s a Wonderful Life Celebrate a Holiday Classic on Broadway",
+   "type": "transfer",
+   "show": "Two Strangers (Carry a Cake Across New York)",
+   "title": "“Two Strangers (Carry a Cake Across New York)” Announces Off-Broadway Transfer",
    "quote": "",
-   "quoteSource": "Broadway Shows",
+   "quoteSource": "TicketNews",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -11054,99 +11992,12 @@
    "celebs": [],
    "sources": [
     {
-     "name": "Broadway Shows",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTW5nQTBJRXVfeDI3SU95Q1dtUXRyNkh3MW9LdlVQNThRWUJlOThlekdBeEE0eGxoVGtZZ0xhQ0xybWszVG9IYTNQSjh2SldWQnQ3bndLSFg5NXRlMTFUZjhNTVBydm1hZ1lOazM1RHlqM3JHNDRGLVVkWmY1S3p1U25iNGNPVDdMQTEzMzU5OGZrTnJ0SXBZem1BSk1FMFhKNHJsSGFWRDZVejRoTGJWUmI3bmhhZnBPSkZZZDVVMUxxRXFF",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "eb59cdfc67",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T16:40:00+00:00",
-   "published": "2026-11-24T16:40:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "American Horror Story",
-   "title": "Steven Hack Dead: 'American Horror Story', Broadway 'Cats' Actor Was 68",
-   "quote": "",
-   "quoteSource": "Deadline",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MZDEyZG56aXJZUkR4SEJfWU00LUhKb2tHVThaY0hfSzZQTmdBTlluZXJVd3hDbGJLWHpUNkpveW9YUzYyeEFabElScG02b093dzhGQnE4aWMwMTlMaHVkeXJDOXpmTGRa",
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVDc2M3kzVm15clpzdVQzT2ljdkVWUWpSYVNlRFNrMHpyUWUtdU1FM1dhVlVRRWVnNmpPMGRhc2llbFhjZ2N0NTJhUXBZVzFwX245a2ktc0ZGVVpZSUl2eTVJa3p1cGU0QzNkaUdKWUZJNFdQU0hGQTJ5bFhrTmhWaWE5MTE5TDJCa3QzYnc5bWRmZ3kyMlY0WEo1RnRKZHBIY2ZOX0tLTU1DTXU1aGIw",
      "feed": "gn-offbway-casting"
     }
    ],
-   "status": "review"
-  },
-  {
-   "id": "f74ebebc4a",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T16:22:00+00:00",
-   "published": "2026-11-24T16:22:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Lorin Latarro Will Direct and Choreograph Broadway-Aimed Carmen in Spain",
-   "quote": "The project will feature My Fault star Eva Ruiz.",
-   "quoteSource": "Playbill",
-   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Chess-Opening-Night-@shawnsalleyphotography-Full-Resolution-83.jpg",
-   "imageCredit": "Playbill",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://playbill.com/article/lorin-latarro-will-direct-and-choreograph-broadway-aimed-carmen-in-spain",
-     "feed": "playbill"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "aa07dfb260",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T16:07:33+00:00",
-   "published": "2026-11-24T16:07:33+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Hamilton Cracks $3 Million Again as Holiday Season Flourishes, and More From Last Week's Broadway Grosses",
-   "quote": "The long-running musical currently features original cast member Christopher Jackson, back for an encore as George Washington.",
-   "quoteSource": "Playbill",
-   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Broadway-Grosses-Yellow-2026-HR.jpg",
-   "imageCredit": "Playbill",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://playbill.com/article/hamilton-cracks-3-million-again-as-holiday-season-flourishes-and-more-from-last-weeks-broadway-grosses",
-     "feed": "playbill"
-    }
-   ],
-   "status": "review"
+   "status": "published"
   },
   {
    "id": "5cdc4e2eb2",
@@ -11178,209 +12029,6 @@
    "status": "review"
   },
   {
-   "id": "0029245047",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T14:15:00+00:00",
-   "published": "2026-11-24T15:48:44+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "The Comedy About Spies",
-   "title": "‘The Comedy About Spies’ to Open on Broadway This Spring",
-   "quote": "The spoof is from the same team as the slapstick comedy 'The Play That Goes Wrong.'",
-   "quoteSource": "The Hollywood Reporter",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://www.hollywoodreporter.com/lifestyle/arts/comedy-about-spies-broadway-1236762141/",
-     "feed": "thr-arts"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "67ea74b14b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T15:48:36+00:00",
-   "published": "2026-11-24T15:48:36+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": null,
-   "title": "Exclusive: Oh My Pod U Guys- Matteo Lane is a World Renowned Homosexual",
-   "quote": "The latest episode of Oh My Pod U Guys (hosted by Jayke Workman) is here! Oh My Pod U Guys is a weekly musical theater and pop culture chat show, in which Jayke discusses current events in the world of theater and the arts, and interviews some of your favorite Broadway personalities and members of the LGBTQ+ community!",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-dd647c7db1e68814a09b3544d2f6c753.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Exclusive-Oh-My-Pod-U-Guys-Matteo-Lane-is-a-World-Renowned-Homosexual-20261124",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "9066fff147",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T15:00:43+00:00",
-   "published": "2026-11-24T15:00:43+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Cdg",
-   "title": "Leeds Playhouse Names Lucy Casson CDG Associate Casting Director",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmc2aWNUVTk2VzFWQUlVS1ZuTGR5RTNSMm9kQWd6TkpCV2hxQnNJcUF5YmJURTBJYW5jRGhuWER1cGFsbkRRcUgxbVRlZmJYcTdXUDVxSzJ3cVk2SmhMUy1qYk8tOVZEdkp0MUd0NVl1cDRCeEpPSUpsTms2ek5lelYzRFJ3NEdvYU5jcHZROHozYTBKQy04ZUFKU1p2NEhMa1M5OFhXYm8xbEh5Uk9oRHNRTU90b09vLUJLY1R6RDE",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "dded056e30",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T14:15:07+00:00",
-   "published": "2026-11-24T14:15:07+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "The Comedy About Spies",
-   "title": "THE COMEDY ABOUT SPIES to Open on Broadway This March",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUNVYkFrMzFrcXFCVFBKZm9aWHBSdDdlNER6SGVYd0hGVTM1Rk5zbWpaY1VJeVRRWndKUktCMjBhclhVZlUzOVRXc2EtQ2NpRzFrOVhaQldaN29NLTd2M25mcWRRbXNlTThhTzdUZ2J5OUNrcjRPeE1aWTRkUlRISnNoQy1pbHh4SGJpeUkxMXM5RDRHMnU1b25fSjFVQ1gyRXc",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "da77d94f5c",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T14:00:07+00:00",
-   "published": "2026-11-24T14:00:07+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Play That Goes Wrong",
-   "title": "‘Play That Goes Wrong’ Team to Bring Spy Spoof to Broadway",
-   "quote": "“The Comedy About Spies,” which had an earlier run in London, will be part of New York’s play-heavy spring season.",
-   "quoteSource": "The New York Times",
-   "image": "https://static01.nyt.com/images/2026/11/25/arts/24cul-broadway-spies/24cul-broadway-spies-mediumSquareAt3X.jpg",
-   "imageCredit": "Matt Crockett",
-   "imageWidth": 1800,
-   "imageHeight": 1800,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The New York Times",
-     "url": "https://www.nytimes.com/2026/11/24/theater/mischief-comedy-about-spies-broadway.html",
-     "feed": "nyt-theater"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "cfd34b8064",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T14:00:00+00:00",
-   "published": "2026-11-24T14:00:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Travesty",
-   "title": "Sasha Velour’s ‘Travesty’ Sets Off-Broadway Debut (Exclusive)",
-   "quote": "Marking the 'RuPaul's Drag Race' winner's first off-Broadway showing, Feb. 28 will be opening night.",
-   "quoteSource": "The Hollywood Reporter",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://www.hollywoodreporter.com/lifestyle/arts/sasha-velour-travesty-off-broadway-debut-1236760638/",
-     "feed": "thr-arts"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "d9ac740d1a",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T13:05:28+00:00",
-   "published": "2026-11-24T13:05:28+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "U.S.",
-   "title": "Kimber Elayne Sprawl and Dylan S. Wallach to Star in U.S. Premiere of OLD FOOLS by Tristan Bernays",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMzNoT1hKZzFoZW1NN2tOVkoxbzQ3Y1R2emZadUNQQUZ2TEpqczMzNDlqYXhlQnUtNlkyVFFYTW5DS3p4Q0J3VE5Md2IzZk1YaEJic09TeUpLMm5aQkxoZl90SE0zWlFZcHdKUmRPQ0RHdjNzLWVNdFc2LTFmZkRQb0htMHpUX1l6QXAyWGxIbFdybzl4VU00bHlKZ0d6NDVCT1Rkem1pelBjOExyMUJxb1FLOGlCT2l2QUVvTkpCS2hCRmJFMWtRR1pWR2dweGRBWnJUVFJVT3A0SlM0Q0tDMDhFQXp4SHdudm11aTBFSTU",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "bd9424c6a7",
    "priority": 3,
    "watched": [],
@@ -11405,122 +12053,6 @@
      "name": "American Theatre",
      "url": "https://www.americantheatre.org/2026/11/24/can-hanukkah-sparkle/",
      "feed": "american-theatre"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "39090085e5",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T13:00:12+00:00",
-   "published": "2026-11-24T13:00:12+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Stranger Things: The First Shadow",
-   "title": "As ‘Stranger Things: The First Shadow’ nears its final Broadway bow, four original cast members look back",
-   "quote": "",
-   "quoteSource": "New York Theatre Guide",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcmpzMGpVTU1kRm5hMjdFbVBJQW5jTUd2ZTBWZzA1aTVjUnZINWRkWm1JWXhMRV9oTHVkNm8xUS1JUXZnWGlXa1ZURnJoSDZBTkUzdzNfVWplUE02c2VYSWl3Z2NwVmRxZkpRS01VXzV6dFhPcGx5MHU5WlVfUkJKRFJUeDhzWUFpdXkxZUk0cWhKM2ZFOEV1YVdrVmJHTUdWWE9HTU5Cc0dnUWtjVWpMRzk2RjVsci1Vb1BGeU96MlRQbXNrMGJVUDFKaS1KNUJWTzBqT2tNYU5KLU5OMkZoLUdjTDV1SmgtdFp4LTRhWWdySTA",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "c65e7c3653",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T12:05:00+00:00",
-   "published": "2026-11-24T12:05:00+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": null,
-   "title": "Sam Bailey to star in razzle-dazzle spectacular Chicago on Milton Keynes stage",
-   "quote": "",
-   "quoteSource": "Milton Keynes Citizen",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Milton Keynes Citizen",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMWtJVzNSeEhrazJsQVB1Q0RYTUE4aFAxMTAwLVg1TEIxbkN1OW43SUZQLXBSN3R1NGR0OEEyMGE5V3lDY3JRQV9SY2lFUDZMWUNzRFJxcXFsNFlYaGV5ZjJNYUhST0luazVadFQwOXAyVnlpT0lyWW8yUFBkNEV6MTlEOW9FVzZEaUlSSnVIWEZFNGt5WmZkVjhlX09HUFhsQjVKTVA0OFZiZjVJVmhnSHFsVEFEZzBHTk9iXzJvMW5UTlFqcE95dDhsczU5T3I4QW9aWVFDZW9QSkNBNno2QXl3OA",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "42105eca33",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T12:00:00+00:00",
-   "published": "2026-11-24T12:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Catching up with Broadway Advocacy Coalition on its 10th anniversary",
-   "quote": "BAC’s executive director, Elz Cuya Jones, shares an update and future plans for the Tony Award-winning organization.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/11/2025-Elz-Headshot.jpeg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/catching-up-with-broadway-advocacy-coalition-on-its-10th-anniversary/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "13d78f4037",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T11:22:38+00:00",
-   "published": "2026-11-24T11:22:38+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "new production",
-   "show": "Port of Entry",
-   "title": "ATPT Announces Final Season of “Port of Entry”",
-   "quote": "",
-   "quoteSource": "Choose Chicago",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Choose Chicago",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMi00bGJ6ZmZOZ2toR0RmYmF5YWdaY19ORzdnazJTXzJCaVAwdkpIM2cwVzRRM29GUVV4WXppNjYtaUltUHJKV083Ulp2MFlOSnM0YXROZC1xODdhZTFwd19kWVJpTkZpZmp5NWluU3NobDk1Y1k5dl9ZeTd3ZmN6YlpqcTliRXlwOTU3WUQ4a09HOXhQZkR3",
-     "feed": "gn-chicago-announces"
     }
    ],
    "status": "review"
