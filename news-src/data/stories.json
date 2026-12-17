@@ -2,6 +2,42 @@
  "version": "0.1.0",
  "stories": [
   {
+   "id": "f9181bfd45",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-16T21:39:23+00:00",
+   "published": "2026-12-16T21:39:23+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": null,
+   "title": "Complete Cast Set for Channing Tatum’s Magic Mike Live in New York City",
+   "quote": "",
+   "quoteSource": "Broadway In Columbus",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Channing Tatum",
+     "knownFor": "Smallfoot, The Book of Life",
+     "score": 68,
+     "qid": "Q212064"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Broadway In Columbus",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ3RWYnVGTWhiLXh6SzJYdUtQb0hmTXpQLUNrYlF4MnZ0MXI3SUN3ejZxdkszRlItanE4bEdPV1NyMk9mWUZQVWFrZHpZeENOLVMyMDdEWk5lejhxYlV1TEtUaXVJWnBzZFJwMFdRc0pzZHNYX090dVV4dDVoSjV3MWVvTk4yR1Fsck1EZWhpN3gteXE1dG9ZMXJIdVlHNWRNZjBRRk1xSW43Zw",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "2dceb7477d",
    "priority": 2,
    "watched": [],
@@ -321,6 +357,42 @@
    "status": "review"
   },
   {
+   "id": "2df00d9c45",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-11-20T14:04:53+00:00",
+   "published": "2026-12-15T23:50:57+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Damn Yankees",
+   "title": "Neil Patrick Harris to Star in Broadway Revival of ‘Damn Yankees’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Neil Patrick Harris",
+     "knownFor": "8-Bit Christmas, Glee",
+     "score": 72,
+     "qid": "Q485310"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "bfc46993d4",
    "priority": 2,
    "watched": [],
@@ -529,10 +601,10 @@
    "type": "casting",
    "show": "The Interestings",
    "title": "Corbin Bleu, Damon Daunno and More to Star in Sara Bareilles' THE INTERESTINGS at Berkeley Rep",
-   "quote": "The cast and creative team have been revealed for the world premiere of The Interestings at Berkeley Repertory Theatre. Based on Meg Wolitzer's New York Times bestselling novel, the new musical features music and lyrics by two-time Grammy Award-winning singer-songwriter Sara Bareilles, a book by Wolitzer and MacArthur…",
+   "quote": "",
    "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-83b783683acfe2512fc6f81a46f6c59e.jpg",
-   "imageCredit": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
    "imageWidth": 0,
    "imageHeight": 0,
    "celebs": [
@@ -554,11 +626,6 @@
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM1B5blF4NWJ4Wm9CZmQ4eW1WRHBVSk9TaXJLZWJKelpkNnNISWlabWdCaVNXRGdIbGY1VncxRFBxNFdKU3UxT2pXVjJSbzJWcDl2MDRwc0V0RGlJM1I1aG9qVUliRG9MZ0Q3N3BjU244d1pJcnVhcWxpOFFsRkU5OUdWSVRCanJxV3V6eDdWZ25LRTAyTWlxY0x2MGFzX2hDdlBMYlk0QTVBVXkwNTJUN2FlZEhYMjlwT2pyQUcwUkU5Q2k0N0V3ckhHazdZWEhJZnBNQTNR",
      "feed": "gn-to-star"
-    },
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Corbin-Bleu-Damon-Daunno-and-More-to-Star-in-Sara-Bareilles-THE-INTERESTINGS-at-Berkeley-Rep-20261215",
-     "feed": "broadwayworld"
     }
    ],
    "status": "review"
@@ -667,42 +734,6 @@
      "name": "TicketNews",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTFaM2FoQ1JZZW5nc3pWcmFPYzNMWDZpbm5wc3YtZkZaZHpmV3pUUUlxa0lka2ZOVmlMZXQ0ZldkNm1EOG53U1p3SnZnbFBpSVBxcTdjdl81eVlManp2elh2YTU5blVMRWhMeGFaV0JyY0lwRy1XNnJvaDFLY2Y3V0RUTWJQLXBrVXJkSzJIaUx0Qk1qZ1ZiRmF6OXpRQnNTR29vRmpzalZnQ2h0bXlKVGRLRmpJSmNieW1xaEt3",
      "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "2df00d9c45",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-11-20T14:04:53+00:00",
-   "published": "2026-12-15T17:14:17+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Damn Yankees",
-   "title": "Neil Patrick Harris to Star in Broadway Revival of ‘Damn Yankees’",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Neil Patrick Harris",
-     "knownFor": "8-Bit Christmas, Glee",
-     "score": 72,
-     "qid": "Q485310"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
-     "feed": "gn-to-star"
     }
    ],
    "status": "published"
@@ -900,10 +931,10 @@
    "type": "casting",
    "show": "The Great Gatsby",
    "title": "Ephraim Sykes to succeed Corbin Bleu in 'The Great Gatsby' on Broadway",
-   "quote": "Tony Award nominee Ephraim Sykes (Ain't Too Proud, Hamilton) will join the Broadway musical The Great Gatsby as Nick Carraway beginning February 1, 2027. Olivier Award nominee Corbin Bleu will play his final performance in the role on January 3, 2027, rather than January 24, as previously announced, due to scheduling…",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-48f497cef3530b09030c44651a72d7e8.jpg",
-   "imageCredit": "BroadwayWorld",
+   "quote": "He succeeds Corbin Bleu in the role, who will play his final performance on January 3.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/140185-14.jpg",
+   "imageCredit": "Broadway News",
    "imageWidth": 0,
    "imageHeight": 0,
    "celebs": [
@@ -919,11 +950,6 @@
      "name": "New York Theatre Guide",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1NfbFZrYzFxb2ZOcUhkWmYwR19mVGVkZnF2M3ZKaUlTRHVILTlEM0VaYWZzeWJoQ3lDRWdnVWxlX1JxRE5uQUduZ19MQWZFXzVSd0VxZ3g5QzhyX2FsSzBVbzRVWkY5Ui10eks0UVZNWEl5THVBTFo0UjdSRHd3aXhJeDZrdG9IVnZSSGlxLW9kVkFUSjE4aWNSVmRzaHBldnBjSlB5Y2VxVlE5bWZvTzRqWk1oQkEzRFAtZEV4dw",
      "feed": "gn-to-star"
-    },
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Ephraim-Sykes-to-Join-THE-GREAT-GATSBY-on-Broadway-Corbin-Bleu-to-Depart-Early-20261215",
-     "feed": "broadwayworld"
     },
     {
      "name": "Broadway News",
@@ -1529,7 +1555,7 @@
    "show": "Inter Alia",
    "title": "Rosamund Pike makes Broadway debut in 'Inter Alia'",
    "quote": "",
-   "quoteSource": "Spectrum News",
+   "quoteSource": "Spectrum News NY1",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -1543,6 +1569,11 @@
     }
    ],
    "sources": [
+    {
+     "name": "Spectrum News NY1",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2xxZTFydl9LTDEyQ2I5Tk1tLUJGdC1uaW96bzZUVnhjYjI5djB3UDlaV2U4UUFnU3VYQ2dpTW52UGlZZTFJcFRYRUdiY1NxUGwtN0dZUUFHclFyZTZHREV0VzFBS1BCWHdhYmZXcTgtTHlEWFkzelJXM3V4NTU1ZlN5RXpWdDdKX3p5eDB3TnJRNzlrX3p5ZThxdlo1QTgxbTNVejlXWmdtTnJzamdJ",
+     "feed": "gn-bway-debut"
+    },
     {
      "name": "Spectrum News",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOU1YckhQYTN2MnI2WHZmZ3pmWldxT0pQTkc4a2pLUFNMTUE3RjlJRzFtV2hlcGxkald6c015QTcwYXQyWWEwaUZ0QlZ2eEYwWktQNlVVOERPVkl4V1NnV2ZtOEJvRlEtckdHT2M3SGV4cERNRWU1NElRWDRuN2xHZWtmY2VCdnBtVXUzYzB1aFpLQklxcGE0TkFTd2wxN2J2YnM1RUZwd2FfdXRCZE9TbTNhOERDeEdYV3U4cA",
@@ -2426,6 +2457,64 @@
    "status": "review"
   },
   {
+   "id": "b8384071eb",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-17T00:45:54+00:00",
+   "published": "2026-12-17T00:45:54+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Space Girl",
+   "title": "Theatre Above the Law Announces Cast of SPACE GIRL",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYkJ0VGU1NmdiRzFyMTJJNzF1NE5kT0NmLVMzczFuNGpjajVLVFU3RGVYb0RDMDdSR08xRS1IX2lhS2xXLXJvN3pLVDdwTUx4RXRSSFcxNERrb0U4aXRpeHlWMTdydC1ILXFaWXNoSU5UYlFraEllbzY5emlvRmJwRXlkdjdJQWV1MW9URGhYd2Qyc0tuWXdTYm9wa05JSjJwTy1DVFQ2NWQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "a460a3442a",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-17T00:31:35+00:00",
+   "published": "2026-12-17T00:31:35+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Drag Race",
+   "title": "‘Drag Race’ Icon Michelle Visage Makes Broadway Debut in ‘Schmigadoon’ Musical – First Photos Released!",
+   "quote": "",
+   "quoteSource": "IMDb",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XQlRkb1lhMmZBaUQ4aU4xM0NNcG9sWmtiZ0xHaVNVVGhXWlhZTFRSb3VRSEJFOTNPNkFNc2pkQ0hPMU80NFRMc3lFVDliY01HbVNJSXR3VHZTVHhORDlORmQ3YTJDQQ",
+     "feed": "gn-bway-debut"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "50e2745d4e",
    "priority": 3,
    "watched": [],
@@ -2449,6 +2538,11 @@
     {
      "name": "Broadway Shows",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3loVEt0Unlyb05obWxyc0U3bDdXelhKbVJMcGJENVpmSHVaNXBDQTh4VjlfV002M1lrRUkwQmFWNWtLV0I0a21lWlVGTi1vNmRPaV90Qnd2WlJfeUdqTi1YUmYyQ3ZhdUpMNjVvTGE5bmh5SUZKRFRlXzZtcUpRNk9HVnROVXdyTHBBanJ4MlFUN1U",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "Broadway at the Hobby Center",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUDNiWGpUOEVoaEtFQTRlcFBNdF9vWFdGRWpvLWZYU2lwaG1DWHBYRkhUTVhqS1lnLVFobXdmdFVRZ0Nmdi1VTzhTNG1la1hvelpVT1JtN01HVTdzQ3hQWVlaQldocVhNMnlrd3lTNEFoLURIZ3A5dnE5YmVlS0Fpd1A2ZUQ1VnVieDM2SU1oMA",
      "feed": "gn-bway-casting"
     }
    ],
@@ -2481,9 +2575,19 @@
      "feed": "gn-bway-casting"
     },
     {
+     "name": "Broadway News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbldLZHNQSDR4c2hwRHVSRE11T1VkWDJZX2tMSzUtNzBNNmJ3RlRhRFlEYWtVbVBKS0NYUzViMEdmakxyVTEyOVpWSURqaUJCQkI0UEtoZEdpMmR1dUF5bFp0UmZWMWZXV2k5VGVnYUdFNnBLRjMxV25DaERFbi1rUVUwejZ6RU9S",
+     "feed": "gn-bway-casting"
+    },
+    {
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGY2d2pNUmhtRlRPb2hVRUJKeGhyaUZSYXE5a3Bpc2hNaFJpWVhwWVlGdmRfUkI0Z0tWN2Q3dTlsNVRfVm9haEtzUi03S0ptc0R2UHd4YWczSDFvQVN5WVFtTEhiUzE0V2p4S0hSemEwanlsTWFYRnBxLUN2WlY2UGZtMXgzZHhtUnJtWUQ3ZnItejZtNHlTUnR0akdwM0s1dlg0LWhWWU93bGthVFh6aHhoV0QzbDE4WUdsd3NqNmZ6d0N2Vl9WeUZhYw",
      "feed": "gn-bway-casting"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFhTUVJRSWxPUGNWbDlKUUVUY0tuVjBqUEVkQmFIbG5QMm1kRTU1NlBaS21wMzAxZGE5ZjBQcWVENjNDT18tRGhnVjNNbVo4YmRjS1dRNUQxXzMzVHVPcHBKRTFqekVsbTd6RnVkT0E4RWwyNmxxWGZIYmJ1LWtaUXM1aGx5THdoTzlHWlNUWmdqVXd1Z2xJcE5oSWRUUzFKX1hQTEtHM0tlMmVTMkFOT2MwUEFpQXQ0Snc",
+     "feed": "gn-to-star"
     },
     {
      "name": "New York Theatre Guide",
@@ -2499,9 +2603,48 @@
      "name": "Deadline",
      "url": "https://deadline.com/2026/12/broadway-gloria-isa-briones-susannah-flood-chris-perfetti-1237252521/",
      "feed": "deadline-theater"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/lifestyle/arts/isa-briones-chris-perfetti-susannah-flood-gloria-broadway-1236778800/",
+     "feed": "thr-arts"
+    },
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/gloria-sets-broadway-cast-with-isa-briones-and-more/",
+     "feed": "broadway-news"
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "e606f2a5ab",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-16T19:17:50+00:00",
+   "published": "2026-12-16T19:17:50+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Purple Rain Broadway Musical Casts The Revolution",
+   "quote": "",
+   "quoteSource": "The Hype Magazine",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "The Hype Magazine",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTEwYjlwSXB6QzRpbTJiYnE5UnBXcWF3c21TVnJ4M0ltRV9CNVMtMHhhOWRteTNHYnkyVlAyNkJqTy14V2txcTRYaWE0X0ZTSXpmUUtHLXltZ0ZvaGVjcm43OThMUlRRTVZLbjkycjRaQ0xuVWVmZmFyeHY5RXhkNG9NMHlpV3dMQ21ENXR5NVdsNzBpT3VocQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "04f5226a41",
@@ -2623,6 +2766,40 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "9949c8b46a",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-16T15:42:14+00:00",
+   "published": "2026-12-16T15:42:14+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Isa Briones, Chris Perfetti, More to Star in Branden Jacobs-Jenkins’ Gloria on Broadway",
+   "quote": "The Pulitzer finalist satire is about young editorial assistants who seize a traumatic event to get ahead professionally.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/ISA-BRIONES-SUSANNAH-FLOOD-CHRIS-PERFETTI-TRE-SCOTT.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd3pNMDZONFFxeVBLQWhaemVMLThnc2NWMjlPbzVrWkFERVRSZjd1X2ZtaWhvSUJpemg2TkJEelNkSmhidDZWeXBOQ3lrMDVKc01wZ2t1VVNKd1Y0WWpOVzRhdUE5OTlIZ3hVRTZJY01ZRDdjOTVKNWg0dWhzd2FiOHg5MDdPZTAxb3k4aUZrOVA0bU1OZmc",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/see-whos-starring-in-branden-jacobs-jenkins-gloria-on-broadway",
+     "feed": "playbill"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "9d3fda1824",
@@ -2923,6 +3100,35 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "6ed885ed3b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-24T20:52:30+00:00",
+   "published": "2026-12-15T23:43:36+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Inter Alia",
+   "title": "Full Cast Set for Broadway’s ‘Inter Alia’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xaVgxbnRVVEVNeFR6ZjZPYVZZckNGeTJDY1VYeVk0TzFadGN2ZkhRTnIxZWttUDdMakQtNThWRi1UOWhDLXhnZGs2WUlfbzNEU21Jc2p6WTB0YTFjYjBtYjlodmRZb01Dc1h3REVVdmZzem1ZVlgzQ2puNzNIdjQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "02ea799501",
@@ -3300,35 +3506,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "6ed885ed3b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T20:52:30+00:00",
-   "published": "2026-12-15T17:24:16+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Inter Alia",
-   "title": "Full Cast Set for Broadway’s ‘Inter Alia’",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xaVgxbnRVVEVNeFR6ZjZPYVZZckNGeTJDY1VYeVk0TzFadGN2ZkhRTnIxZWttUDdMakQtNThWRi1UOWhDLXhnZGs2WUlfbzNEU21Jc2p6WTB0YTFjYjBtYjlodmRZb01Dc1h3REVVdmZzem1ZVlgzQ2puNzNIdjQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "7616a02da5",
@@ -4576,10 +4753,10 @@
    "type": "closing",
    "show": "Just in Time",
    "title": "'Just in Time' to close on Broadway",
-   "quote": "“Just In Time” will launch a North American tour in June 2027.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/143975-23.jpg",
-   "imageCredit": "Broadway News",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
    "imageWidth": 0,
    "imageHeight": 0,
    "celebs": [],
@@ -4588,11 +4765,6 @@
      "name": "New York Theatre Guide",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZG5mZEg2M2FzcFFaRlVETjdNdHJUTUlIT3RnOFI3ZTNhcWplR29lWm1BMUZvNkpxcjcwX200eWhrMUxGWFdaU1NvSjlpYkVwVWJLNnhIdExFRWx4UFFXSUJaUlJMcGx3aGJQRXRReFNmTmJwSXFtNUZrSV9MZFFDdXMyV2R1dThPOEloWUxhTFM",
      "feed": "gn-to-star"
-    },
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/just-in-time-sets-broadway-closing-date/",
-     "feed": "broadway-news"
     }
    ],
    "status": "published"
@@ -4852,7 +5024,7 @@
    "sources": [
     {
      "name": "Modern Ghana",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EMGFQanNpanhUN3ZZa0tsREZHM0JVelhBb3BjcFp2RERkdzhzamJTOVEtZEd0ME1fNHNnMFM1RVhUSVNhZmE4cmFMLXpNY1ZscG5XTzY0QzZjQzNISFNN0gFcQVVfeXFMT3B3b044aDdTZkJieDNWRWwyTkQzNm5sVjhyYVVMUWk5eXZWc3Qxd3p1N3NBNXJWYWVvQUJUNkpkZTRLLXdkd0EtZTFyRHdsU3cySHZxTkx4TkNwTWc",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TMTFwWGZwTkM2b2RyT3MxZGwxbzQ4Xy1WNEJXNXZmYUszV0d6TFdLaUxBY2FYZTNRVE1rb3NmVmFCaHpjWHdVeVBhakVrWDVsckc3UVZMZWpxdXRTdV9Z0gFcQVVfeXFMT3B3b044aDdTZkJieDNWRWwyTkQzNm5sVjhyYVVMUWk5eXZWc3Qxd3p1N3NBNXJWYWVvQUJUNkpkZTRLLXdkd0EtZTFyRHdsU3cySHZxTkx4TkNwTWc",
      "feed": "gn-bway-casting"
     }
    ],
@@ -7880,35 +8052,6 @@
    "status": "review"
   },
   {
-   "id": "494b8c14c6",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-07T20:50:40+00:00",
-   "published": "2026-12-07T20:50:40+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": null,
-   "title": "Has Stunt Casting On Broadway Gone Too Far? Whitney Leavitt Fires Back",
-   "quote": "",
-   "quoteSource": "Yahoo",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3VQclNPZjF5UTA5WXlwR3Q2cl95eF83M0NBZ0FwQTE0bFNtaDRST05rYldDQlN4VjVTUno5THlZMXBxZFBQUTAyblRTbGZoVHZTU1ZzUFlwRFJxSmJtZm0ta21HZ0NfYlp2VXNvMUxlb1pQMzQ4RnI0X21KcWpfaC1yTFJlaVc3OUZoMmFWVnJpajFoQjRQNmM2clhaUzhkWS1R",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "3892f4c36a",
    "priority": 3,
    "watched": [],
@@ -8347,6 +8490,35 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "494b8c14c6",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-07T20:50:40+00:00",
+   "published": "2026-12-07T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Has Stunt Casting On Broadway Gone Too Far? Whitney Leavitt Fires Back",
+   "quote": "",
+   "quoteSource": "Yahoo",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3VQclNPZjF5UTA5WXlwR3Q2cl95eF83M0NBZ0FwQTE0bFNtaDRST05rYldDQlN4VjVTUno5THlZMXBxZFBQUTAyblRTbGZoVHZTU1ZzUFlwRFJxSmJtZm0ta21HZ0NfYlp2VXNvMUxlb1pQMzQ4RnI0X21KcWpfaC1yTFJlaVc3OUZoMmFWVnJpajFoQjRQNmM2clhaUzhkWS1R",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "add33dfe4d",
@@ -9509,35 +9681,6 @@
    "status": "review"
   },
   {
-   "id": "faf72dee8e",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-03T16:01:35+00:00",
-   "published": "2026-12-03T16:01:35+00:00",
-   "city": "Chicago",
-   "tier": "Chicago major",
-   "venue": "Goodman Theatre",
-   "placedBy": "venue",
-   "type": null,
-   "show": null,
-   "title": "Lorenzo Rush Jr. directs the all-new, three-night-only engagement, December 18, 19, 20 at Goodman Theatre",
-   "quote": "",
-   "quoteSource": "Suburban Chicagoland",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Suburban Chicagoland",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaUFqTWQ1TC1CUDhDd0hDM2ZEUElIMHlRbFE0Yk45WnBwbXItUEpjUWpfQVcwV2YyVzdBNXFtb1pRRTNoUFZzQUprZGtzMS1OUXN1NWVzS29HVlFQamZxREFUZnBjam84N0hxV0NTbWhaSmRwZDdNM2Nlb201ZjJwbEowN29qY1R4VHV2NnU5aVRuNlBzazh1SllXY1lqME45NW94cHFsTzV2dGxBMy1PNDVjcVVsN1lENXNTc0hPeVFadHJ6Q3ZsTHNkT19jLUNjbTJ1b2gzWjRaU1dD",
-     "feed": "gn-chicago-venues"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "d817343d7c",
    "priority": 3,
    "watched": [],
@@ -9939,6 +10082,35 @@
      "name": "Deadline",
      "url": "https://deadline.com/2026/12/phil-dunster-royal-shakespeare-company-richard-ii-1237238591/",
      "feed": "deadline-theater"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "faf72dee8e",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-03T16:01:35+00:00",
+   "published": "2026-12-03T08:00:00+00:00",
+   "city": "Chicago",
+   "tier": "Chicago major",
+   "venue": "Goodman Theatre",
+   "placedBy": "venue",
+   "type": null,
+   "show": null,
+   "title": "Lorenzo Rush Jr. directs the all-new, three-night-only engagement, December 18, 19, 20 at Goodman Theatre",
+   "quote": "",
+   "quoteSource": "Suburban Chicagoland",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Suburban Chicagoland",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaUFqTWQ1TC1CUDhDd0hDM2ZEUElIMHlRbFE0Yk45WnBwbXItUEpjUWpfQVcwV2YyVzdBNXFtb1pRRTNoUFZzQUprZGtzMS1OUXN1NWVzS29HVlFQamZxREFUZnBjam84N0hxV0NTbWhaSmRwZDdNM2Nlb201ZjJwbEowN29qY1R4VHV2NnU5aVRuNlBzazh1SllXY1lqME45NW94cHFsTzV2dGxBMy1PNDVjcVVsN1lENXNTc0hPeVFadHJ6Q3ZsTHNkT19jLUNjbTJ1b2gzWjRaU1dD",
+     "feed": "gn-chicago-venues"
     }
    ],
    "status": "review"
@@ -12088,64 +12260,6 @@
     }
    ],
    "status": "published"
-  },
-  {
-   "id": "b4f1eac1fd",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-26T00:00:00+00:00",
-   "published": "2026-11-26T00:00:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "5 Broadway & Off-Broadway Shows for Every Member of the Family",
-   "quote": "If your family doesn't like theatre, it just means they haven't seen the right show yet.",
-   "quoteSource": "Playbill",
-   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Best-Showtunes-900-x-643-px-15.jpg",
-   "imageCredit": "Playbill",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://playbill.com/article/5-broadway-off-broadway-shows-for-every-member-of-the-family",
-     "feed": "playbill"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "644be9ebbf",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-25T22:32:21+00:00",
-   "published": "2026-11-25T22:32:21+00:00",
-   "city": "New York",
-   "tier": "Off-Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "s Simon Jones To Narrate Marble Church",
-   "title": "The Gilded Age's Simon Jones To Narrate Marble Church's Christmas Concert: Star of Wonder at Marble Collegiate Church Off-Off-Broadway (Dec 13, 2026)",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV1dMdGRQTEEtZko4dlNfOGV1M0dad3ZKYnBySDd0Q3dxLVJOWEtrM2YydUI1a1VsRnd2N3lSWF8zQ001c2YtS2VLOGpIbGRoeGl4emUtMUJlMDBLNjFTa1RycFBSbnB2RTBVZkczMG1neS05NUxmci1DQkVBRzFJVHFrUHI4SENEdUVLNEtEeF8tc2x0ODVXcXBYVzJKZmY4WkUxVkVLR0QxS2F4Zkxjc0FuMzRVQk5TTUg0d0g3VHg2b0JOSVczWkZTemxjczNDeW5UTDBqUFY1YVQyMUdQSDZwMkpQdw",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
   },
   {
    "id": "f3e39973e8",
