@@ -3827,6 +3827,15 @@
   "qid": null,
   "score": 0
  },
+ "Concession Options": {
+  "checkedAt": "2026-12-18T18:00:01+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
  "Concord Theatricals": {
   "checkedAt": "2026-11-12T20:40:39+00:00",
   "description": null,
@@ -5138,6 +5147,15 @@
   "qid": "Q273177",
   "score": 19
  },
+ "Douglas Lyons Breaks": {
+  "checkedAt": "2026-12-18T17:59:48+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
  "Downstate Delays": {
   "checkedAt": "2026-10-12T21:35:01+00:00",
   "description": null,
@@ -6060,6 +6078,15 @@
  },
  "Fill Seats": {
   "checkedAt": "2026-10-28T02:02:42+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
+ "Film Directed": {
+  "checkedAt": "2026-12-18T18:00:06+00:00",
   "description": null,
   "isPerformer": false,
   "isPerson": false,
@@ -7620,6 +7647,15 @@
   "qid": null,
   "score": 0
  },
+ "Harry Groener": {
+  "checkedAt": "2026-12-18T17:59:56+00:00",
+  "description": "American actor",
+  "isPerformer": true,
+  "isPerson": true,
+  "knownFor": [],
+  "qid": "Q566885",
+  "score": 20
+ },
  "Harry Hamlin": {
   "checkedAt": "2026-10-01T18:43:23+00:00",
   "description": "American actor",
@@ -8334,6 +8370,18 @@
   "qid": null,
   "score": 0
  },
+ "Imelda Staunton": {
+  "checkedAt": "2026-12-18T18:00:03+00:00",
+  "description": "British actress (born 1956)",
+  "isPerformer": true,
+  "isPerson": true,
+  "knownFor": [
+   "Into the Woods",
+   "Sweeney Todd: The Demon Barber of Fleet Street"
+  ],
+  "qid": "Q234798",
+  "score": 60
+ },
  "Immediate Capital": {
   "checkedAt": "2026-10-13T19:46:43+00:00",
   "description": null,
@@ -8788,6 +8836,18 @@
   "qid": null,
   "score": 0
  },
+ "James Baldwin": {
+  "checkedAt": "2026-12-18T17:59:39+00:00",
+  "description": "American writer (1924–1987)",
+  "isPerformer": false,
+  "isPerson": true,
+  "knownFor": [
+   "Go Tell It on the Mountain",
+   "Giovanni's Room"
+  ],
+  "qid": "Q273210",
+  "score": 82
+ },
  "James Corrigan": {
   "checkedAt": "2026-10-19T19:03:58+00:00",
   "description": "American runner",
@@ -8806,6 +8866,24 @@
   "qid": "Q117743548",
   "score": 0
  },
+ "James Ijames Welcome": {
+  "checkedAt": "2026-12-18T17:59:42+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
+ "James Ijames World": {
+  "checkedAt": "2026-12-18T17:59:34+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
  "James Lance": {
   "checkedAt": "2026-11-04T20:18:48+00:00",
   "description": "British actor",
@@ -8816,6 +8894,15 @@
   ],
   "qid": "Q6137743",
   "score": 12
+ },
+ "James Mack": {
+  "checkedAt": "2026-12-18T17:59:45+00:00",
+  "description": "American chemist",
+  "isPerformer": false,
+  "isPerson": true,
+  "knownFor": [],
+  "qid": "Q124632655",
+  "score": 1
  },
  "James Monroe Iglehart": {
   "checkedAt": "2026-10-13T19:46:13+00:00",
@@ -10180,6 +10267,15 @@
   "qid": "Q240490",
   "score": 29
  },
+ "Juliet A Few": {
+  "checkedAt": "2026-12-18T18:00:08+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
  "Juliet Stevenson": {
   "checkedAt": "2026-09-25T17:51:41+00:00",
   "description": "English actor (born 1956)",
@@ -10792,6 +10888,15 @@
   "qid": "Q59811996",
   "score": 3
  },
+ "Kyle Sircus": {
+  "checkedAt": "2026-12-18T17:59:53+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
  "Kylie Minogue": {
   "checkedAt": "2026-10-16T17:12:07+00:00",
   "description": "Australian singer and actress (born 1968)",
@@ -10938,6 +11043,15 @@
   "knownFor": [],
   "qid": "Q195129",
   "score": 36
+ },
+ "Laura Innes": {
+  "checkedAt": "2026-12-18T17:59:57+00:00",
+  "description": "American actress",
+  "isPerformer": true,
+  "isPerson": true,
+  "knownFor": [],
+  "qid": "Q235503",
+  "score": 27
  },
  "Laura Linney": {
   "checkedAt": "2026-11-02T22:11:48+00:00",
@@ -11585,6 +11699,15 @@
   "knownFor": [],
   "qid": "Q11833191",
   "score": 17
+ },
+ "Liza Lapira": {
+  "checkedAt": "2026-12-18T17:59:59+00:00",
+  "description": "American actress",
+  "isPerformer": true,
+  "isPerson": true,
+  "knownFor": [],
+  "qid": "Q287596",
+  "score": 23
  },
  "Local One Strikes": {
   "checkedAt": "2026-11-24T22:57:10+00:00",
@@ -12873,6 +12996,15 @@
   "qid": "Q87471822",
   "score": 1
  },
+ "Miki Abraham": {
+  "checkedAt": "2026-12-18T17:59:50+00:00",
+  "description": "American actor and singer",
+  "isPerformer": false,
+  "isPerson": true,
+  "knownFor": [],
+  "qid": "Q140026603",
+  "score": 1
+ },
  "Miles Malleson": {
   "checkedAt": "2026-11-20T20:57:05+00:00",
   "description": "English actor (1888–1969)",
@@ -13080,6 +13212,15 @@
   "qid": null,
   "score": 0
  },
+ "Motorsports Romance": {
+  "checkedAt": "2026-12-18T18:00:10+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
  "Moves Indoors": {
   "checkedAt": "2026-09-25T17:47:56+00:00",
   "description": null,
@@ -13118,6 +13259,15 @@
  },
  "Music Hall": {
   "checkedAt": "2026-10-08T02:34:37+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
+ "Music Leadership Team": {
+  "checkedAt": "2026-12-18T17:59:55+00:00",
   "description": null,
   "isPerformer": false,
   "isPerson": false,
@@ -13706,6 +13856,15 @@
  },
  "Nominee Jenn Colella": {
   "checkedAt": "2026-11-17T04:58:25+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
+ "Nominees Put Michael": {
+  "checkedAt": "2026-12-18T17:59:43+00:00",
   "description": null,
   "isPerformer": false,
   "isPerson": false,
@@ -14731,6 +14890,15 @@
   "qid": null,
   "score": 0
  },
+ "Playhouse Creatures": {
+  "checkedAt": "2026-12-18T17:59:51+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
  "Playing Six Instruments": {
   "checkedAt": "2026-11-11T20:01:08+00:00",
   "description": null,
@@ -15396,6 +15564,15 @@
  },
  "Receive Industry Reading": {
   "checkedAt": "2026-10-20T17:48:57+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
+ "Reclining Seats": {
+  "checkedAt": "2026-12-18T18:00:00+00:00",
   "description": null,
   "isPerformer": false,
   "isPerson": false,
@@ -16315,6 +16492,15 @@
   "isPerson": true,
   "knownFor": [],
   "qid": "Q116475127",
+  "score": 0
+ },
+ "Sam Peggs": {
+  "checkedAt": "2026-12-18T17:59:44+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
   "score": 0
  },
  "Sam Pinkleton": {
@@ -17718,6 +17904,15 @@
   "qid": null,
   "score": 0
  },
+ "Steven Showalter": {
+  "checkedAt": "2026-12-18T17:59:54+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
  "Steven Skybell": {
   "checkedAt": "2026-12-11T06:26:01+00:00",
   "description": "actor",
@@ -18105,6 +18300,15 @@
   "qid": null,
   "score": 0
  },
+ "Tanya Reynolds": {
+  "checkedAt": "2026-12-18T18:00:07+00:00",
+  "description": "British actress",
+  "isPerformer": true,
+  "isPerson": true,
+  "knownFor": [],
+  "qid": "Q27864271",
+  "score": 18
+ },
  "Tap Dance Show": {
   "checkedAt": "2026-11-02T22:11:44+00:00",
   "description": null,
@@ -18318,6 +18522,15 @@
   "qid": null,
   "score": 0
  },
+ "Theatres Following Mari": {
+  "checkedAt": "2026-12-18T18:00:02+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
  "Theatrical Agent Diane": {
   "checkedAt": "2026-10-27T18:35:16+00:00",
   "description": null,
@@ -18446,6 +18659,15 @@
  },
  "Thriller Trust": {
   "checkedAt": "2026-11-17T21:32:00+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
+ "Throttled Author Lauren": {
+  "checkedAt": "2026-12-18T18:00:09+00:00",
   "description": null,
   "isPerformer": false,
   "isPerson": false,
@@ -18977,6 +19199,15 @@
   "knownFor": [],
   "qid": "Q7831171",
   "score": 7
+ },
+ "Track-by-Track Breakdown": {
+  "checkedAt": "2026-12-18T17:59:47+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
  },
  "Tragedy Plus Comedy": {
   "checkedAt": "2026-11-03T03:51:27+00:00",
@@ -19725,6 +19956,15 @@
   "qid": null,
   "score": 0
  },
+ "Welcome Christina Jones": {
+  "checkedAt": "2026-12-18T17:59:49+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
  "Welcome Kendrick Mitchell": {
   "checkedAt": "2026-11-27T21:50:13+00:00",
   "description": null,
@@ -19736,6 +19976,24 @@
  },
  "Welcome Nick Drake": {
   "checkedAt": "2026-10-16T17:11:55+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
+ "Welcome Table": {
+  "checkedAt": "2026-12-18T17:59:38+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
+ "Welcome Table Finds": {
+  "checkedAt": "2026-12-18T17:59:36+00:00",
   "description": null,
   "isPerformer": false,
   "isPerson": false,
@@ -19997,6 +20255,15 @@
   "qid": null,
   "score": 0
  },
+ "William Jackson Harper": {
+  "checkedAt": "2026-12-18T17:59:37+00:00",
+  "description": "American actor",
+  "isPerformer": true,
+  "isPerson": true,
+  "knownFor": [],
+  "qid": "Q28133940",
+  "score": 22
+ },
  "William Jakrapatr": {
   "checkedAt": "2026-11-04T20:18:35+00:00",
   "description": null,
@@ -20161,6 +20428,15 @@
  },
  "World Don't Want": {
   "checkedAt": "2026-10-02T18:14:59+00:00",
+  "description": null,
+  "isPerformer": false,
+  "isPerson": false,
+  "knownFor": [],
+  "qid": null,
+  "score": 0
+ },
+ "World Now": {
+  "checkedAt": "2026-12-18T18:00:12+00:00",
   "description": null,
   "isPerformer": false,
   "isPerson": false,
