@@ -145,11 +145,6 @@
    "sources": [
     {
      "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFlrU2Z4NkpMcnY0elc1UmgyZkJ0TjJNcXl2ZkNSMDFLdnJrRlU1QnI1NVpQM296T2lfTmN5V2pPRVpKeXl1eHhBVFVPeGM3bnZJMGdaX1RldkxXYjlDem5rSzdaNkdjVDU2bzVNNVB4TFV2MUN4dXIzNk1GX2FjZ3hSRkVaM1ItNDhjUEdOSmdvdHE2TWd5NEtFVUZNN1VBZVh3QW1rSnpiZTdyWW1iR2FqWjNLNlRTbHdTRENLQS14MnA1Tl94Nw",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "BroadwayWorld",
      "url": "https://www.broadwayworld.com/article/Dene-Benton-and-Chase-Infiniti-to-Star-in-THE-GREAT-COMET-Concert-at-Carnegie-Hall-20261217",
      "feed": "broadwayworld"
     }
@@ -184,11 +179,6 @@
     }
    ],
    "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFlmT19pcjRVWkhnUkpadll4YUpZdGdCVEhGVE5DamVwN253aXhCMW8xSW90cThEWHhhVnNHTGw3Y0p2UWlheWZSMDEzNkM3RTNQblpLS2FtRjB0T0hxWFlydzJPdGFmU0Vodm94eUhSMDk1YTl1VWpPeHJleHFaVC1JbmdRcE12bng4MjE0b19WSEhKVmlfeWRPMDVjaHVCZDZHcGlZTEgwaUtUcTBTaDdha0IzbXc",
-     "feed": "gn-to-star"
-    },
     {
      "name": "The Hollywood Reporter",
      "url": "https://www.hollywoodreporter.com/lifestyle/arts/chase-infiniti-denee-benton-great-comet-benefit-concert-1236778497/",
@@ -240,9 +230,9 @@
    "firstSeen": "2026-12-17T12:16:54+00:00",
    "published": "2026-12-17T12:16:54+00:00",
    "city": "New York",
-   "tier": "Off-Broadway",
+   "tier": "Broadway",
    "venue": "Vineyard Theatre",
-   "placedBy": "venue",
+   "placedBy": "words",
    "type": null,
    "show": null,
    "title": "Lin-Manuel Miranda, Judy Kuhn, Adam Lambert, More Set for John Kander's 100th Birthday Broadway Concert",
@@ -448,18 +438,8 @@
    "sources": [
     {
      "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlRBYjI5NWtrd1BvNnJuQ1ltM3lqQlhPODczSnlqMXRSV1RxTG4ybF90cGlkVDcxY3hkazJ2YU10Ujh4QUhjMnVEYVFIQ3cwVE12WExZZG5qZDBPc3d2bmJacXV0eFR2VGF4em9PeWFmZ1p2NjJ0NzJ0Vm9iM1hDWk5xc3FfbE40LTAyel9XY29YWkk1UUxBQVBOakFHeHhzbU1PYWk2YlotRHRnMVI3NTMyUGxwbEowaEJQTU81NmNibGx5TTRsNlVHaw",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "BroadwayWorld",
      "url": "https://www.broadwayworld.com/article/Lea-DeLaria-Santino-Fontana-Rory-OMalley-and-More-to-Star-in-Encores-LET-EM-EAT-CAKE-20261216",
      "feed": "broadwayworld"
-    },
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUtnakQ3OGthZG9jWTFLeTAxeGw4TzdjYURMRVo4bHd1d0ptNUVVY1U4YktSdnlYR2hTMHVTQjNuZWRrMGZCS2tzendUWGtHU3BsUnlubEZDd2FIOXcxT3RCX1JFWXJCZDd2T1M0eGZadmRJNnhTelBhSHV4Njg3UVZseTZNbTUzcTJRdm1jRXB0TmZIdnNKa3ZtTktYNjRDNE9SY091dmlkZ1lUM0NGSEdhbWpZNGpwSDl5b3pWLTVmVzEx",
-     "feed": "gn-offbway-casting"
     }
    ],
    "status": "published"
@@ -501,6 +481,47 @@
    "status": "review"
   },
   {
+   "id": "6a9305b60a",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-16T14:44:33+00:00",
+   "published": "2026-12-16T15:32:18+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "Vivian Beaumont Theater",
+   "placedBy": "words",
+   "type": "casting",
+   "show": "The Sound Of Music",
+   "title": "Ben Barnes To Make Broadway Debut In ‘The Sound Of Music’ Revival; Victoria Clark Joins Cast",
+   "quote": "Ben Barnes will make his Broadway debut this spring in Lincoln Center Theater’s much-anticipated revival of The Sound of Music, joining the previously announced Jasmine Amy Rogers and the newly announced Victoria Clark. The first Broadway revival of the classic Rodgers & Hammerstein musical in nearly 30 years, The Sou…",
+   "quoteSource": "Deadline",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/261203_SOUND_OF_MUSIC_PROMO_LCT_1316_PJZEDIT_v003.jpg",
+   "imageCredit": "Deadline",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Ben Barnes",
+     "knownFor": "British actor and singer",
+     "score": 47,
+     "qid": "Q310086"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://deadline.com/2026/12/ben-barnes-broadway-sound-of-music-victoria-clark-1237252037/",
+     "feed": "deadline-theater"
+    },
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/ben-barnes-and-victoria-clark-join-broadways-the-sound-of-music/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "3de31b133a",
    "priority": 2,
    "watched": [],
@@ -535,67 +556,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "6a9305b60a",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-12-16T14:44:33+00:00",
-   "published": "2026-12-16T14:44:33+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": "Vivian Beaumont Theater",
-   "placedBy": "words",
-   "type": "casting",
-   "show": "The Sound of Music",
-   "title": "Ben Barnes, Victoria Clark join Jasmine Amy Rogers in 'The Sound of Music' Broadway cast",
-   "quote": "Ben Barnes will make his Broadway debut this spring in Lincoln Center Theater’s much-anticipated revival of The Sound of Music, joining the previously announced Jasmine Amy Rogers and the newly announced Victoria Clark. The first Broadway revival of the classic Rodgers & Hammerstein musical in nearly 30 years, The Sou…",
-   "quoteSource": "Deadline",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/261203_SOUND_OF_MUSIC_PROMO_LCT_1316_PJZEDIT_v003.jpg",
-   "imageCredit": "Deadline",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Ben Barnes",
-     "knownFor": "British actor and singer",
-     "score": 47,
-     "qid": "Q310086"
-    }
-   ],
-   "sources": [
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYmdwTXRLbW9jaWV2UzFzRjZ2VTJMSWdNWF9KMk1nY0xQd2E1c0lCdlhxZV9xdUR5WjhSajFlYV9vQVd0OGpDanlsWVdhMks5VW5faF9xRzFWdWtJYW1IZTR3TU5PVXdUTmNZQ0dXUG9Xb2JsXzZaZ3VuajI4OTBrNmJUT0Z3cm90aUZLN213ZmJyMUk4SlFHTXlVNFJlMmlieWJFc0RwRDhrNjIzSGd4Zlp6eTlodDAyYXJNTnRsMnJaN3o0eW9XX2RSMUZYRXpaZjV2bWRR",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX042WDFRQkVvWl9KVDN6Y1hsWnFlWWJwRXRyTFVGQzR2R09TcWtkX0F3TFE0T0gwUHRPOXozeDVCYTI3ZTRVcEt4WW9wbHpDS1BLZm12Z2dRWWstVWFsVHljcHp3eHVJUjVDSkFWSDBwMnQwbFlmaVJzSnk3RmptWUVBVzdGeWFRN2hENTVfeTl0VXAx",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORm1tU0F5T21SQlNlSUZwMDNJaGlkZkdzbzhRcXU4WWhIQkUtRGphdnI0U0dOWkxkb2Y2Tmg3Y3h5dEphMkpJYlBRM0NyWUx6WGFUMERPZldwZ3Z3NDd1clVGWXJtUUlpWmlmc1FKM2hyVmRyUkFvc1lnelBSV0VDbGdXYjExb3dIR3FtTFVuU0hYclVld1lDVVRIV0hNTFIxMVEzb3I2cGo4S3BpMUpCNk1NaDhDWFZlNWMzdDNNZnNsSXNlWnFwNUJZZEpEcFk",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "The Arts Shelf",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFlKeHZseUxaSGVQZk5vVXZXX2Vvd0paUjRySHhzWE1IWm1NM19TZEdBM3ZKYVhuWnFidGJBOVlLdWFhOGtzRE9HWkstRFBXeFNfTEUwd0RvbGtRRG5yR01WU0FnM2VvdlNUR3BHMjNFcXZ2aVJDb0NYTXBPN1VoR2F3NkZMVThwQXY3NkpobjVwbVF4",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://deadline.com/2026/12/ben-barnes-broadway-sound-of-music-victoria-clark-1237252037/",
-     "feed": "deadline-theater"
-    },
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/ben-barnes-and-victoria-clark-join-broadways-the-sound-of-music/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "f03b450fe3",
@@ -889,8 +849,8 @@
    "city": "New York",
    "tier": "Broadway",
    "venue": "Majestic Theatre",
-   "placedBy": "words",
-   "type": "casting",
+   "placedBy": "venue",
+   "type": null,
    "show": "Purple Rain",
    "title": "Broadway’s ‘Purple Rain’ casts The Revolution alongside Jordan Fisher",
    "quote": "The production begins preview performances at the Majestic Theatre on March 12, 2027.",
@@ -910,21 +870,11 @@
    "sources": [
     {
      "name": "Broadway News",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnlhV3pwWmpjTFU0RzdFbmtIaXFralhCNlpWaDI2SVJhcmRGcGtaaE1BWlptY3J0RVBRU3doQzl6cVVSQkFyU3VKVmRpUGZVWGlNeF8wVWNUZURUWWJGaFZaWnBSWXRiNVlLeldSQXZ4VV84NkViNFVQcTNxZ21LM043N2hYNkZvTE9zNlZQdzE4X011dGhMaHctZ1g",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "The Source Magazine",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc0s3dVZzbmphbV94X3ZONzdmZlhfZ3ptanhuSVhLX3hJdWhNLWMtM05ndUlQaS1pdXBEOUVEZzlwaG9LOENYSGVIeTAxa2MxZW90ZUFxRWpmT3ZmVkJHSEtDY1JUQVRoQ09vSHotOC1IdzhIRkliS1V4NlVOMlFzeFFjY0M",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "Broadway News",
      "url": "https://www.broadwaynews.com/broadways-purple-rain-casts-the-revolution-alongside-jordan-fisher/",
      "feed": "broadway-news"
     }
    ],
-   "status": "published"
+   "status": "review"
   },
   {
    "id": "2185b3ccff",
@@ -2754,40 +2704,91 @@
    "status": "review"
   },
   {
-   "id": "0e82f6fe1d",
-   "priority": 2,
+   "id": "672bb73570",
+   "priority": 3,
    "watched": [],
-   "firstSeen": "2026-11-12T08:00:00+00:00",
-   "published": "2026-11-26T23:57:28+00:00",
-   "city": "New York",
-   "tier": "Broadway",
+   "firstSeen": "2026-12-17T21:41:17+00:00",
+   "published": "2026-12-17T21:41:17+00:00",
+   "city": null,
+   "tier": null,
    "venue": null,
-   "placedBy": "words",
+   "placedBy": "none",
    "type": "casting",
-   "show": "Purple Rain",
-   "title": "Jordan Fisher To Star As Prince’s The Kid In Broadway Musical ‘Purple Rain’",
-   "quote": "",
-   "quoteSource": "That Eric Alper",
-   "image": null,
-   "imageCredit": null,
+   "show": "A.J.",
+   "title": "A.J. Shively, Sarah Stiles, Nancy Opel and Arnie Burton Join ON THE TOWN at Carnegie Hall",
+   "quote": "Additional cast members have been revealed for Leonard Bernstein's On the Town in Concert, taking place January 11 and 12, 2027, at Carnegie Hall's Stern Auditorium/Perelman Stage with Orchestra of St. Luke's.A.J.",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-9c86a2bf06e367590f48156fff6d6368.jpg",
+   "imageCredit": "BroadwayWorld",
    "imageWidth": 0,
    "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Jordan Fisher",
-     "knownFor": "American singer and actor",
-     "score": 28,
-     "qid": "Q19955856"
-    }
-   ],
+   "celebs": [],
    "sources": [
     {
-     "name": "That Eric Alper",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV25CbHlaU0J5cS1WSzNuTE5zS09ydWIxQjJ4NUxYN0Z0QjdiTWNCWlRzaDNaTUFCM2tTSzBDNGlid3Zia3BHN1UxU1JLX3Q3RWhKQkNoSi1vZEx2Q3RqVjZCX0haRVhfZlk1Y3E5dl9ha0xLbV9zc1ZBbXotcWZQQWJZbXlfRkZqYlFaRDF0M3REbFo4OWdYdmt2VHpPSmRUYm94ODcycnFFczF0RGlzREdxWFA",
-     "feed": "gn-to-star"
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/AJ-Shively-Sarah-Stiles-Nancy-Opel-and-Arnie-Burton-Join-ON-THE-TOWN-at-Carnegie-Hall-20261217",
+     "feed": "broadwayworld"
     }
    ],
-   "status": "published"
+   "status": "review"
+  },
+  {
+   "id": "02642672d2",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-17T21:36:15+00:00",
+   "published": "2026-12-17T21:36:15+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "new production",
+   "show": "Smalltown Boy",
+   "title": "New musical ‘Smalltown Boy’ sets New York readings",
+   "quote": "The musical will feature tracks popularized by ’80s new-wave artists like Tears for Fears, Cyndi Lauper and the Cure.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/Smalltown-Boy-readings.jpg",
+   "imageCredit": "Broadway News",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/new-musical-smalltown-boy-sets-new-york-readings/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "272c8baf68",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-17T20:17:14+00:00",
+   "published": "2026-12-17T20:17:14+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Cancer Will Not Stop Me",
+   "title": "Krystina Alabado Reveals Breast Cancer Diagnosis: 'Cancer Will Not Stop Me'",
+   "quote": "Broadway veteran Krystina Alabado has revealed that she has been diagnosed with breast cancer. In a new Instagram post, the Mean Girls alum shared that she is currently halfway through chemotherapy after learning of her diagnosis in September.In the caption, Alabado that she is \"100% going to be ok\" after catching it…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-698eba635dedb0a471975d485a80ec2c.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Krystina-Alabado-Reveals-Breast-Cancer-Diagnosis-Cancer-Will-Not-Stop-Me-20261217",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "3cde14afe2",
@@ -2817,6 +2818,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "21f4c23ba0",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-17T16:40:18+00:00",
+   "published": "2026-12-17T16:40:18+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "A.J.",
+   "title": "A.J. Shively, Arnie Burton, Nancy Opel, Sarah Stiles Join Cast of Carnegie Hall On the Town",
+   "quote": "Rob Berman will conduct the Orchestra of St. Luke's, launching a five-year initiative of classic musicals in concert.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Best-Showtunes-900-x-643-px-16.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/a-j-shively-arnie-burton-nancy-opel-sarah-stiles-join-cast-of-carnegie-hall-on-the-town",
+     "feed": "playbill"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "a7d82adf7d",
@@ -3212,12 +3242,12 @@
    "firstSeen": "2026-12-16T19:43:10+00:00",
    "published": "2026-12-16T19:43:10+00:00",
    "city": "New York",
-   "tier": "Broadway",
+   "tier": "Off-Broadway",
    "venue": "Second Stage Theater",
-   "placedBy": "words",
+   "placedBy": "venue",
    "type": "casting",
    "show": "Gloria",
-   "title": "‘Gloria’ sets Broadway cast with Isa Briones and more",
+   "title": "Isa Briones, Susannah Flood, Chris Perfetti and Tré Scott to Star in GLORIA on Broadway",
    "quote": "Initial cast members have been revealed for Second Stage Theater's upcoming Broadway premiere of Branden Jacobs-Jenkins' Pulitzer Prize-finalist play, Gloria, directed by Second Stage Artistic Director Evan Cabnet. Cabnet directed the 2015 world premiere Off-Broadway production of Gloria, as well as its 2017 Chicago s…",
    "quoteSource": "BroadwayWorld",
    "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-3fc546f83a55ecc9c18849f047a890e3.jpg",
@@ -3226,36 +3256,6 @@
    "imageHeight": 0,
    "celebs": [],
    "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbldLZHNQSDR4c2hwRHVSRE11T1VkWDJZX2tMSzUtNzBNNmJ3RlRhRFlEYWtVbVBKS0NYUzViMEdmakxyVTEyOVpWSURqaUJCQkI0UEtoZEdpMmR1dUF5bFp0UmZWMWZXV2k5VGVnYUdFNnBLRjMxV25DaERFbi1rUVUwejZ6RU9S",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0RUZlFYUFpOWUptZXVOY05taE5hLXdKbGhMYzR5WnByS09JaUZHVlZBQ0l4TU5aQ0JXcmdnaDNPMlYyZkRmTmxMN01sUGMwVVZjZnBaRnFiQ2NhT0xSWGxMbW5wYm5fZ0ZuRDBDSThWbklfcEVrZ3RuVG5TOHNDQTJham9xNGk1Z1JXSGRPTnVtZ3VwTlRIZkVCbXZGWlk",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFhTUVJRSWxPUGNWbDlKUUVUY0tuVjBqUEVkQmFIbG5QMm1kRTU1NlBaS21wMzAxZGE5ZjBQcWVENjNDT18tRGhnVjNNbVo4YmRjS1dRNUQxXzMzVHVPcHBKRTFqekVsbTd6RnVkT0E4RWwyNmxxWGZIYmJ1LWtaUXM1aGx5THdoTzlHWlNUWmdqVXd1Z2xJcE5oSWRUUzFKX1hQTEtHM0tlMmVTMkFOT2MwUEFpQXQ0Snc",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmxhR3ZMeVZzdHBPMkVIeUE2aDdHbFFZRjdUb2wwYS1Fd29wOW1nOEk4V2c4bGt0RGZydXgySm5sWkZpcDFCQU96LTEtUkNsYko3M25jOGt5TF9ObDBOdWVBcW9NdUo2cnJGWVJGM3hVakxXdzg0d1ZBLVFWM3FrUDJ0ekFnTnpTZlhRZm5rVVJlR3I1cmJ2Q21XU0RDWkVpMWZFemdJUWJpMS1SQ1hn",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uNjZTNFhDczNNbFBTTmFNNTZKYjRXRWxDTG16T1JCUXBjVlpaZDlkYkpBYXNHbWRZcW1PZVJLOVdQUk1CQ2tGTEEzYk1xRTg0QURQOFlHZlloNGQyaTNZa1ZhQm40QQ",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGY2d2pNUmhtRlRPb2hVRUJKeGhyaUZSYXE5a3Bpc2hNaFJpWVhwWVlGdmRfUkI0Z0tWN2Q3dTlsNVRfVm9haEtzUi03S0ptc0R2UHd4YWczSDFvQVN5WVFtTEhiUzE0V2p4S0hSemEwanlsTWFYRnBxLUN2WlY2UGZtMXgzZHhtUnJtWUQ3ZnItejZtNHlTUnR0akdwM0s1dlg0LWhWWU93bGthVFh6aHhoV0QzbDE4WUdsd3NqNmZ6d0N2Vl9WeUZhYw",
-     "feed": "gn-to-star"
-    },
     {
      "name": "BroadwayWorld",
      "url": "https://www.broadwayworld.com/article/Isa-Briones-Susannah-Flood-Chris-Perfetti-and-Tr-Scott-to-Star-in-GLORIA-on-Broadway-20261216",
@@ -3275,11 +3275,6 @@
      "name": "Broadway News",
      "url": "https://www.broadwaynews.com/gloria-sets-broadway-cast-with-isa-briones-and-more/",
      "feed": "broadway-news"
-    },
-    {
-     "name": "Broadway Shows",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3loVEt0Unlyb05obWxyc0U3bDdXelhKbVJMcGJENVpmSHVaNXBDQTh4VjlfV002M1lrRUkwQmFWNWtLV0I0a21lWlVGTi1vNmRPaV90Qnd2WlJfeUdqTi1YUmYyQ3ZhdUpMNjVvTGE5bmh5SUZKRFRlXzZtcUpRNk9HVnROVXdyTHBBanJ4MlFUN1U",
-     "feed": "gn-bway-casting"
     }
    ],
    "status": "published"
@@ -3323,9 +3318,9 @@
    "tier": "Broadway",
    "venue": null,
    "placedBy": "words",
-   "type": "closing",
+   "type": "new production",
    "show": "Downstate",
-   "title": "‘Downstate’ Set to Close on Broadway In January",
+   "title": "Broadway’s ‘Downstate’ announces early closing",
    "quote": "At the time of closing, it will have played 29 previews and 65 regular performances.",
    "quoteSource": "Broadway News",
    "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/144037-11.jpg",
@@ -3334,11 +3329,6 @@
    "imageHeight": 0,
    "celebs": [],
    "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlZSRWFMMF9HVFExNTJ3MHZkM09KWlpFQUhnZG1Hbk5CTlF6eFo4NEJYU0tLODhGQ1QxZ2xhSEFidUItWWhfZ1EtUlJrU0xaWXF0UEo1TFJwbTdOSGFGYzlaUDQ5eS1sTmtNa2dnbDNtVXM3SW5YZTM1RERTWFdvYVlhRF9MWEUxeWlDVmpjV3AyM256aEMwXzdfWQ",
-     "feed": "gn-to-star"
-    },
     {
      "name": "Broadway News",
      "url": "https://www.broadwaynews.com/broadways-downstate-announces-early-closing/",
@@ -3356,7 +3346,7 @@
    "city": "New York",
    "tier": "Off-Broadway",
    "venue": "Theatre Row",
-   "placedBy": "none",
+   "placedBy": "venue",
    "type": "casting",
    "show": "Smalltown Boy",
    "title": "Aimie Atkinson, Jeanna de Waal, Natalie Paris & More to Star in SMALLTOWN BOY Industry Presentations",
@@ -3368,11 +3358,6 @@
    "imageHeight": 0,
    "celebs": [],
    "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeGs0QzNHLUhkc0NUVGRmWGNUY1RfSzdSbW1wbU5iNkFoSmw2MXFPQUFFNVRUM2U0TngwS3l1amJ3V3FtSVgtMkdaWnB3aE5MMWQ2TER1WWpHUWlPaXgwVmFWU3NhS1BDN0Jha1RtdDlLcjFrX2pRYVpwX2F6YzVQeHhDVkFfMTZ3cmVyZEJLc0dyVWx3UHpiSk04TTFFLUxSc3hRSThnLXpRTVNzZS1wdmtCMTI4MDU2N2oxODh5TlJJemp3YkJ5dUJSb3FES2lOemF2VkR5LVdheVk",
-     "feed": "gn-to-star"
-    },
     {
      "name": "BroadwayWorld",
      "url": "https://www.broadwayworld.com/article/Aimie-Atkinson-Jeanna-de-Waal-Natalie-Paris-More-to-Star-in-SMALLTOWN-BOY-Industry-Presentations-20261216",
@@ -12854,35 +12839,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "1057395179",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-26T15:25:38+00:00",
-   "published": "2026-11-26T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": null,
-   "title": "Saint Lucian Shartoya Jn Baptiste makes Broadway debut",
-   "quote": "",
-   "quoteSource": "St. Lucia Times",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "St. Lucia Times",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT0hLbmRBelNoSjd1M1owT1ZVTmo2VFVvd1JZWUhkNXVoWXpnaEpRam14Qmhha1FMam1vcFNyUXliaEVkTzVQNDVWeVJIa2lEYi1XMTZFQU91MzdoWHdIN19FSDdpZVo5cEdkc0ZVdlpzRVY3cHVjUkpOZVdMc0hZWFN3VUtWR0h2MXNLYUhTRk5vN0gxU01KX3hyVQ",
-     "feed": "gn-bway-debut"
-    }
-   ],
-   "status": "published"
   }
  ]
 }
