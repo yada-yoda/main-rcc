@@ -182,42 +182,6 @@
    "status": "review"
   },
   {
-   "id": "2df00d9c45",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-11-20T14:04:53+00:00",
-   "published": "2026-12-17T17:18:42+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Damn Yankees",
-   "title": "Neil Patrick Harris to Star in Broadway Revival of ‘Damn Yankees’",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Neil Patrick Harris",
-     "knownFor": "8-Bit Christmas, Glee",
-     "score": 72,
-     "qid": "Q485310"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "79f76b8a93",
    "priority": 2,
    "watched": [],
@@ -397,11 +361,6 @@
    "sources": [
     {
      "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFlmT19pcjRVWkhnUkpadll4YUpZdGdCVEhGVE5DamVwN253aXhCMW8xSW90cThEWHhhVnNHTGw3Y0p2UWlheWZSMDEzNkM3RTNQblpLS2FtRjB0T0hxWFlydzJPdGFmU0Vodm94eUhSMDk1YTl1VWpPeHJleHFaVC1JbmdRcE12bng4MjE0b19WSEhKVmlfeWRPMDVjaHVCZDZHcGlZTEgwaUtUcTBTaDdha0IzbXc",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "The Hollywood Reporter",
      "url": "https://www.hollywoodreporter.com/lifestyle/arts/chase-infiniti-denee-benton-great-comet-benefit-concert-1236778497/",
      "feed": "thr-arts"
     }
@@ -443,6 +402,42 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "2df00d9c45",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-11-20T14:04:53+00:00",
+   "published": "2026-12-17T12:27:06+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Damn Yankees",
+   "title": "Neil Patrick Harris to Star in Broadway Revival of ‘Damn Yankees’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Neil Patrick Harris",
+     "knownFor": "8-Bit Christmas, Glee",
+     "score": 72,
+     "qid": "Q485310"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "9310d200bf",
@@ -564,9 +559,9 @@
    "placedBy": "none",
    "type": "casting",
    "show": null,
-   "title": "Complete Cast Set for Channing Tatum’s Magic Mike Live in New York City",
+   "title": "Complete Cast Set for Channing Tatum's Magic Mike Live in New York City",
    "quote": "",
-   "quoteSource": "Broadway at the Hobby Center",
+   "quoteSource": "Broadway Shows",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -581,14 +576,9 @@
    ],
    "sources": [
     {
-     "name": "Broadway at the Hobby Center",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVFIbHg4S0ZDWWhva1UtTUU5d2lZUW9JVVRFazF5ZkNwMkxwOUtXZkJWZTZqUkN1VktIbHk1ZnZtMG5jazJMeVpNR0hXMGJXQzB1WTZoUjNnTEhMeUw0YkpKVU84WlhyYkxiM1FsTkZRbjc0N0xVZVVUQVl3UVJ2UVMzRHdjQWduSElxQldpZ2d4ZVRGaXhxVTViVFNqSmhwaVEtdm1KaGc",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "Broadway",
+     "name": "Broadway Shows",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3BBTTZxQnNHX2JIMURBM3l4MDFwTXgxV0ZFWDdpdFRQU3NiQzg0NW5SWm1VZEpUUzEyU0F4VkdDRXhQaHBwazRaQnp0dkZDVjNOcURiUGdnS0FaaHBUV0xRWm0xUTNwTGFTUnJuLW9UV0dXSDJsSmVDaE8xSFkzYmVacXQ2dlhVdUVUTGktNHZvVUx2bTNsUEJ0MS1qMTJtcU8xYnhnUFdlN2VC",
-     "feed": "gn-offbway-casting"
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -749,7 +739,7 @@
    "placedBy": "words",
    "type": "casting",
    "show": "The Sound Of Music",
-   "title": "Ben Barnes Will Make Broadway Debut in THE SOUND OF MUSIC; Victoria Clark Joins the Cast",
+   "title": "Ben Barnes To Make Broadway Debut In ‘The Sound Of Music’ Revival; Victoria Clark Joins Cast",
    "quote": "Ben Barnes will make his Broadway debut this spring in Lincoln Center Theater’s much-anticipated revival of The Sound of Music, joining the previously announced Jasmine Amy Rogers and the newly announced Victoria Clark. The first Broadway revival of the classic Rodgers & Hammerstein musical in nearly 30 years, The Sou…",
    "quoteSource": "Deadline",
    "image": "https://deadline.com/wp-content/uploads/2026/12/261203_SOUND_OF_MUSIC_PROMO_LCT_1316_PJZEDIT_v003.jpg",
@@ -766,8 +756,8 @@
    ],
    "sources": [
     {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORm1tU0F5T21SQlNlSUZwMDNJaGlkZkdzbzhRcXU4WWhIQkUtRGphdnI0U0dOWkxkb2Y2Tmg3Y3h5dEphMkpJYlBRM0NyWUx6WGFUMERPZldwZ3Z3NDd1clVGWXJtUUlpWmlmc1FKM2hyVmRyUkFvc1lnelBSV0VDbGdXYjExb3dIR3FtTFVuU0hYclVld1lDVVRIV0hNTFIxMVEzb3I2cGo4S3BpMUpCNk1NaDhDWFZlNWMzdDNNZnNsSXNlWnFwNUJZZEpEcFk",
+     "name": "Deadline",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX042WDFRQkVvWl9KVDN6Y1hsWnFlWWJwRXRyTFVGQzR2R09TcWtkX0F3TFE0T0gwUHRPOXozeDVCYTI3ZTRVcEt4WW9wbHpDS1BLZm12Z2dRWWstVWFsVHljcHp3eHVJUjVDSkFWSDBwMnQwbFlmaVJzSnk3RmptWUVBVzdGeWFRN2hENTVfeTl0VXAx",
      "feed": "gn-bway-casting"
     },
     {
@@ -776,13 +766,8 @@
      "feed": "gn-bway-casting"
     },
     {
-     "name": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX042WDFRQkVvWl9KVDN6Y1hsWnFlWWJwRXRyTFVGQzR2R09TcWtkX0F3TFE0T0gwUHRPOXozeDVCYTI3ZTRVcEt4WW9wbHpDS1BLZm12Z2dRWWstVWFsVHljcHp3eHVJUjVDSkFWSDBwMnQwbFlmaVJzSnk3RmptWUVBVzdGeWFRN2hENTVfeTl0VXAx",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "The Arts Shelf",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFlKeHZseUxaSGVQZk5vVXZXX2Vvd0paUjRySHhzWE1IWm1NM19TZEdBM3ZKYVhuWnFidGJBOVlLdWFhOGtzRE9HWkstRFBXeFNfTEUwd0RvbGtRRG5yR01WU0FnM2VvdlNUR3BHMjNFcXZ2aVJDb0NYTXBPN1VoR2F3NkZMVThwQXY3NkpobjVwbVF4",
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORm1tU0F5T21SQlNlSUZwMDNJaGlkZkdzbzhRcXU4WWhIQkUtRGphdnI0U0dOWkxkb2Y2Tmg3Y3h5dEphMkpJYlBRM0NyWUx6WGFUMERPZldwZ3Z3NDd1clVGWXJtUUlpWmlmc1FKM2hyVmRyUkFvc1lnelBSV0VDbGdXYjExb3dIR3FtTFVuU0hYclVld1lDVVRIV0hNTFIxMVEzb3I2cGo4S3BpMUpCNk1NaDhDWFZlNWMzdDNNZnNsSXNlWnFwNUJZZEpEcFk",
      "feed": "gn-bway-casting"
     },
     {
@@ -2090,7 +2075,7 @@
    "show": "Inter Alia",
    "title": "Rosamund Pike makes Broadway debut in 'Inter Alia'",
    "quote": "",
-   "quoteSource": "Spectrum News NY1",
+   "quoteSource": "Spectrum News",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -2105,13 +2090,13 @@
    ],
    "sources": [
     {
-     "name": "Spectrum News NY1",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2xxZTFydl9LTDEyQ2I5Tk1tLUJGdC1uaW96bzZUVnhjYjI5djB3UDlaV2U4UUFnU3VYQ2dpTW52UGlZZTFJcFRYRUdiY1NxUGwtN0dZUUFHclFyZTZHREV0VzFBS1BCWHdhYmZXcTgtTHlEWFkzelJXM3V4NTU1ZlN5RXpWdDdKX3p5eDB3TnJRNzlrX3p5ZThxdlo1QTgxbTNVejlXWmdtTnJzamdJ",
+     "name": "Spectrum News",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOU1YckhQYTN2MnI2WHZmZ3pmWldxT0pQTkc4a2pLUFNMTUE3RjlJRzFtV2hlcGxkald6c015QTcwYXQyWWEwaUZ0QlZ2eEYwWktQNlVVOERPVkl4V1NnV2ZtOEJvRlEtckdHT2M3SGV4cERNRWU1NElRWDRuN2xHZWtmY2VCdnBtVXUzYzB1aFpLQklxcGE0TkFTd2wxN2J2YnM1RUZwd2FfdXRCZE9TbTNhOERDeEdYV3U4cA",
      "feed": "gn-bway-debut"
     },
     {
-     "name": "Spectrum News",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOU1YckhQYTN2MnI2WHZmZ3pmWldxT0pQTkc4a2pLUFNMTUE3RjlJRzFtV2hlcGxkald6c015QTcwYXQyWWEwaUZ0QlZ2eEYwWktQNlVVOERPVkl4V1NnV2ZtOEJvRlEtckdHT2M3SGV4cERNRWU1NElRWDRuN2xHZWtmY2VCdnBtVXUzYzB1aFpLQklxcGE0TkFTd2wxN2J2YnM1RUZwd2FfdXRCZE9TbTNhOERDeEdYV3U4cA",
+     "name": "Spectrum News NY1",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2xxZTFydl9LTDEyQ2I5Tk1tLUJGdC1uaW96bzZUVnhjYjI5djB3UDlaV2U4UUFnU3VYQ2dpTW52UGlZZTFJcFRYRUdiY1NxUGwtN0dZUUFHclFyZTZHREV0VzFBS1BCWHdhYmZXcTgtTHlEWFkzelJXM3V4NTU1ZlN5RXpWdDdKX3p5eDB3TnJRNzlrX3p5ZThxdlo1QTgxbTNVejlXWmdtTnJzamdJ",
      "feed": "gn-bway-debut"
     }
    ],
@@ -2734,42 +2719,6 @@
    "status": "published"
   },
   {
-   "id": "14ba394a6f",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-12-01T18:58:06+00:00",
-   "published": "2026-12-01T18:59:14+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Vine Joy Randolph set to star in Broadway",
-   "title": "Oscar winner Da’Vine Joy Randolph set to star in Broadway’s ‘Oh, Mary!’",
-   "quote": "",
-   "quoteSource": "Broadway News",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Da’Vine Joy Randolph",
-     "knownFor": "American actress",
-     "score": 30,
-     "qid": "Q5243751"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2I4empZZk4wcTVfSlI5RVpuaTAtLTl6MWRpTUpsa1h0VDJWUzQ5dVpWN0xDSUFfTFRsdDU2RVROQm5YWnM0WEJvM3ZuMjJMNUE5NVc1RU1lMTYxSUhiYmNuVTRvcXIxbFRnNEx0ODZTZElfTUZBbjhUNUo0RHdBcFJzWUItNURJOVhLd3FTRUV3ck9SNk5PdE9Haw",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "eef6adf029",
    "priority": 2,
    "watched": [],
@@ -2842,6 +2791,42 @@
    "status": "review"
   },
   {
+   "id": "14ba394a6f",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-01T18:58:06+00:00",
+   "published": "2026-12-01T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Vine Joy Randolph set to star in Broadway",
+   "title": "Oscar winner Da’Vine Joy Randolph set to star in Broadway’s ‘Oh, Mary!’",
+   "quote": "",
+   "quoteSource": "Broadway News",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Da’Vine Joy Randolph",
+     "knownFor": "American actress",
+     "score": 30,
+     "qid": "Q5243751"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Broadway News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2I4empZZk4wcTVfSlI5RVpuaTAtLTl6MWRpTUpsa1h0VDJWUzQ5dVpWN0xDSUFfTFRsdDU2RVROQm5YWnM0WEJvM3ZuMjJMNUE5NVc1RU1lMTYxSUhiYmNuVTRvcXIxbFRnNEx0ODZTZElfTUZBbjhUNUo0RHdBcFJzWUItNURJOVhLd3FTRUV3ck9SNk5PdE9Haw",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "663532e629",
    "priority": 2,
    "watched": [],
@@ -2912,6 +2897,64 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "d275035ec2",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-20T13:56:06+00:00",
+   "published": "2026-12-20T13:56:06+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "The Sound of Music",
+   "title": "Can We Talk About How Ridiculously Good the Casting of Broadway’s ‘The Sound of Music’ Is?",
+   "quote": "",
+   "quoteSource": "OnStage Blog",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "OnStage Blog",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUFh4RlFwSDdISFotbGI2THhqY3dtY21JSmZoazZiOVN5amJJaVFQYmFXODNmOHVNdm5nTzhjdl9Cd1o5RWJ4UzQ4RVc5emNjMVdfSUNvMHVRcmRYcmd0NzI3YWU4enRZRVlTcFFucXZsWlQwMG5CRTZndDBQeFAwWUZZZThQYVY4N3h0aEtub2p0VkJ1ci11dnhsZzFEUnZ3MDFGUFVyZHNMSloxcWlfaWtodXBFSUk2VmdzT2traVI5c25zZk5mUThVMA",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "2c13a58975",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-20T12:00:23+00:00",
+   "published": "2026-12-20T12:00:23+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Play BroadwayWorld's Sunday Crossword: December 20, 2026",
+   "quote": "This week's puzzle is built from the kind of news that fills a theatre week: a closing notice, a classic play's opening night and a few cast changes on the way in and out.The BroadwayWorld Crossword is live now. It has 14 answers in a 17x17 grid: five people, eight shows and one theatre term.",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/logo-300-preview.png",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Play-BroadwayWorlds-Sunday-Crossword-December-20-2026-20261220",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "39b1ea201e",
@@ -3288,13 +3331,18 @@
      "feed": "gn-bway-casting"
     },
     {
-     "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUpRRXRfLW81ZXFzR1pFeVNNZTRhbl9TOXJLRElsOXh4QWMyVEZtUW94Z0F6MEQ3NW8tSmxnbnlDWDhLcHhyVDZYbm95ejVydmdMd1NDNHJudlBNSU1Dc0pJRERmeU5GR2ItOFVuaXplbFliTzc4Sms4Z01Jb09fSWJfblVmU0c2bjlDMFZwTjFCS053MjBSbGRpckNueDREOHNLNkFCRWp1dTdEWW9LSw",
-     "feed": "gn-to-star"
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTkZ5SXBBeFFWeHhleXA1ZTBPNGwtek1URGU3cEh0THlVaDdORzFpeHNINTQtWWFyeUpUeUtyUWVBOFNrS2syVncwQURWU2NoLXBSVHBrTVRTZDhWdVRTVFdkOGlKZl9pVEVmcFBidUFrVGtNMUgtZGp6bEJBbmxRZ0RBYnVuMTM0aTctWG5OWFpvY1p1c09kcXFONWhLczMtNzkxRXhCTzl5MFZuajZyRHBsVE1aMnl3YUhhbU5vcmxsSGMxdmJZOUptY0VTLTA3czZ1cVlwZFdybWZtTHVOYVBSdm1MWXhySkx1bEM5VTByQjl1MXdzckVJbGhPbnQ4cFBWYTh3",
+     "feed": "gn-bway-casting"
     },
     {
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMU96YkFQTVZrdkpXdlUyM2VMRDNYRTNla0NjckZCaDkwQUhDWVVMaGttcVROYjlaUEp4N0N1OWVJSUgtM1pZVDdvZm9tUEllQ3c4SEI2alYxaFUxaVZJbzJQSXAxOGdNYzcxYlBqTm00RU0tal9STEJUNE5IUkJtcV9XM2o2NXBfd043TGNTaDlxUndLQU1BMmdYY0Z1NE1LZTRwVDAtV1dCSnFHX0JWdElzQ01tYjFXZ3dDVkJvemctOTB6bXBacUNLaWliMG1fV3gtY1NETWNOQnBScXhfVUZCLTlfbjRwTXF3TkgtR0dCYVBDQ0gwX2R3dGk5dw",
+     "feed": "gn-to-star"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUpRRXRfLW81ZXFzR1pFeVNNZTRhbl9TOXJLRElsOXh4QWMyVEZtUW94Z0F6MEQ3NW8tSmxnbnlDWDhLcHhyVDZYbm95ejVydmdMd1NDNHJudlBNSU1Dc0pJRERmeU5GR2ItOFVuaXplbFliTzc4Sms4Z01Jb09fSWJfblVmU0c2bjlDMFZwTjFCS053MjBSbGRpckNueDREOHNLNkFCRWp1dTdEWW9LSw",
      "feed": "gn-to-star"
     },
     {
@@ -3363,7 +3411,7 @@
     {
      "name": "Playbill",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQckt1Y19OeWhhY3F4QWhkcG92eEk3Ni1mQm9Ec3Rva19oU0FYbXhqYU1UdWFwdUVCVzBDbmp3WFF1ZmlETEFsWkpnV2J5RzUwSmJfLVdkdWhGUEJuWFVhZmJfWXJkZFVoU0l5X2tzOWxxVHB4TUpYTlYyWVRrbEVaX0dRMEFuVkpXMnBOdEUydWM3ZE00emctS2d1ekZkYjh6ZmxrMW1B",
-     "feed": "gn-bway-casting"
+     "feed": "gn-offbway-casting"
     },
     {
      "name": "Playbill",
@@ -4290,6 +4338,11 @@
      "feed": "gn-bway-casting"
     },
     {
+     "name": "The Hollywood Reporter",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFhTUVJRSWxPUGNWbDlKUUVUY0tuVjBqUEVkQmFIbG5QMm1kRTU1NlBaS21wMzAxZGE5ZjBQcWVENjNDT18tRGhnVjNNbVo4YmRjS1dRNUQxXzMzVHVPcHBKRTFqekVsbTd6RnVkT0E4RWwyNmxxWGZIYmJ1LWtaUXM1aGx5THdoTzlHWlNUWmdqVXd1Z2xJcE5oSWRUUzFKX1hQTEtHM0tlMmVTMkFOT2MwUEFpQXQ0Snc",
+     "feed": "gn-to-star"
+    },
+    {
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGY2d2pNUmhtRlRPb2hVRUJKeGhyaUZSYXE5a3Bpc2hNaFJpWVhwWVlGdmRfUkI0Z0tWN2Q3dTlsNVRfVm9haEtzUi03S0ptc0R2UHd4YWczSDFvQVN5WVFtTEhiUzE0V2p4S0hSemEwanlsTWFYRnBxLUN2WlY2UGZtMXgzZHhtUnJtWUQ3ZnItejZtNHlTUnR0akdwM0s1dlg0LWhWWU93bGthVFh6aHhoV0QzbDE4WUdsd3NqNmZ6d0N2Vl9WeUZhYw",
      "feed": "gn-to-star"
@@ -4317,11 +4370,6 @@
     {
      "name": "Broadway Shows",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3loVEt0Unlyb05obWxyc0U3bDdXelhKbVJMcGJENVpmSHVaNXBDQTh4VjlfV002M1lrRUkwQmFWNWtLV0I0a21lWlVGTi1vNmRPaV90Qnd2WlJfeUdqTi1YUmYyQ3ZhdUpMNjVvTGE5bmh5SUZKRFRlXzZtcUpRNk9HVnROVXdyTHBBanJ4MlFUN1U",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "Broadway at the Hobby Center",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUDNiWGpUOEVoaEtFQTRlcFBNdF9vWFdGRWpvLWZYU2lwaG1DWHBYRkhUTVhqS1lnLVFobXdmdFVRZ0Nmdi1VTzhTNG1la1hvelpVT1JtN01HVTdzQ3hQWVlaQldocVhNMnlrd3lTNEFoLURIZ3A5dnE5YmVlS0Fpd1A2ZUQ1VnVieDM2SU1oMA",
      "feed": "gn-bway-casting"
     }
    ],
@@ -5962,6 +6010,35 @@
    "status": "review"
   },
   {
+   "id": "d8be1ea912",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-14T18:33:41+00:00",
+   "published": "2026-12-14T18:33:41+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": "Second Stage Theater",
+   "placedBy": "venue",
+   "type": "new production",
+   "show": null,
+   "title": "Second Stage’s Work of Devotion Announces Off-Broadway Cast",
+   "quote": "",
+   "quoteSource": "Broadway Shows",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Broadway Shows",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0h2Y0NQVFF3SjZJd24zbFN1c2VwNnRaVUlJWHUwb2FfMl9SUjlrdUhaNWJOSUdTdzYwVFU0clVXS1Z1RXQ4cjZiaEhFNndLZW41eHZhWjd1UFNnQkZ3QklGLUp0ZzhxU0sxRHRsZ1RxdWpqbTZneTJNUGtrTE1qNXZTSUZaX0tOTXhna21OOG8zU0hRNTRIZm1hS2w",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "e79b610a5c",
    "priority": 3,
    "watched": [],
@@ -6431,40 +6508,6 @@
    "status": "review"
   },
   {
-   "id": "d8be1ea912",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-14T18:33:41+00:00",
-   "published": "2026-12-14T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": "Second Stage Theater",
-   "placedBy": "venue",
-   "type": "new production",
-   "show": null,
-   "title": "Second Stage’s Work of Devotion Announces Off-Broadway Cast",
-   "quote": "",
-   "quoteSource": "Broadway Shows",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway Shows",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0h2Y0NQVFF3SjZJd24zbFN1c2VwNnRaVUlJWHUwb2FfMl9SUjlrdUhaNWJOSUdTdzYwVFU0clVXS1Z1RXQ4cjZiaEhFNndLZW41eHZhWjd1UFNnQkZ3QklGLUp0ZzhxU0sxRHRsZ1RxdWpqbTZneTJNUGtrTE1qNXZTSUZaX0tOTXhna21OOG8zU0hRNTRIZm1hS2w",
-     "feed": "gn-offbway-casting"
-    },
-    {
-     "name": "Broadway at the Hobby Center",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1ZiWllrcXZDcHEzOUxZU1FMOHZQS2swQnV2MzM3Vm5CRlhaOWJCQ3NUYjhrSUdmNEFlWmpBTmNfb3FlYTBBZTJPcG1LQTJObmN0c1VCTWdGY0VZNXU3UHVKZE56TkFaelpyU05sb19OQkw3bHNiZW92emM4S1pNTUxZUGZxdEI0anBIN1UtaXJ3M1lzWDljQQ",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "46737c0aa1",
    "priority": 3,
    "watched": [],
@@ -6585,7 +6628,7 @@
    "priority": 3,
    "watched": [],
    "firstSeen": "2026-11-20T10:20:39+00:00",
-   "published": "2026-12-13T17:10:00+00:00",
+   "published": "2026-12-13T16:39:00+00:00",
    "city": "New York",
    "tier": "Broadway",
    "venue": null,
@@ -6594,7 +6637,7 @@
    "show": "A Few Good Men",
    "title": "Broadway’s ‘A Few Good Men’ cast applauds Sen. Mark Kelly",
    "quote": "",
-   "quoteSource": "Modern Ghana",
+   "quoteSource": "CNN",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -6602,8 +6645,8 @@
    "celebs": [],
    "sources": [
     {
-     "name": "Modern Ghana",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TMTFwWGZwTkM2b2RyT3MxZGwxbzQ4Xy1WNEJXNXZmYUszV0d6TFdLaUxBY2FYZTNRVE1rb3NmVmFCaHpjWHdVeVBhakVrWDVsckc3UVZMZWpxdXRTdV9Z0gFcQVVfeXFMT3B3b044aDdTZkJieDNWRWwyTkQzNm5sVjhyYVVMUWk5eXZWc3Qxd3p1N3NBNXJWYWVvQUJUNkpkZTRLLXdkd0EtZTFyRHdsU3cySHZxTkx4TkNwTWc",
+     "name": "CNN",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQTYwN2hBdF9tZ1J6V3BMX0tfTGFMVmo1bkxRdlp4ZUZKZFQ5MTZmOUZvQnc2akMyVUs3cko1TU1mRUpjWUV5c3ZrT0lOLVN1S1J3MGRMSE9NUUI5VENybmsxaGU5N3o1Ti1vWmkxRjg1YTh0SzM0c0ZkNXBzSEpQVXQtWXROTXJmbWxDWjA5YXpZMFpySDdJM0Y0YmJJUQ",
      "feed": "gn-bway-casting"
     }
    ],
@@ -7451,35 +7494,6 @@
    "status": "review"
   },
   {
-   "id": "9921c743a5",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-10T14:40:00+00:00",
-   "published": "2026-12-10T15:49:06+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Mary!",
-   "title": "Hannah Solow to Star in OH, MARY! at Philadelphia's Miller Theater",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaXpiWGs3N2ctZERNMzNEdTRsckNjQnRjVUYtTElsRXY3cVhGOTVYRjlYN2tGWFo3NjRsc0FkQUM5eV94U1c0dTlHczlzazF6TmtjZm92WmkzUjFnTURzc3dkcURySVpRcU0zNU5lbnJNZW9jQUFFa0U0LXZ2d0NxQWd0UWNSbVdXUUdHTGR5V2JvU3NacnRCVHc3bVd0Z2FpTjZ6QlBBSTRuaVJxSURBcmZKb2hMUkRYVmx1YmZ0NGM",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "d2089fb87d",
    "priority": 3,
    "watched": [],
@@ -7768,6 +7782,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "9921c743a5",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-10T14:40:00+00:00",
+   "published": "2026-12-10T08:00:00+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Mary!",
+   "title": "Hannah Solow to Star in OH, MARY! at Philadelphia's Miller Theater",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaXpiWGs3N2ctZERNMzNEdTRsckNjQnRjVUYtTElsRXY3cVhGOTVYRjlYN2tGWFo3NjRsc0FkQUM5eV94U1c0dTlHczlzazF6TmtjZm92WmkzUjFnTURzc3dkcURySVpRcU0zNU5lbnJNZW9jQUFFa0U0LXZ2d0NxQWd0UWNSbVdXUUdHTGR5V2JvU3NacnRCVHc3bVd0Z2FpTjZ6QlBBSTRuaVJxSURBcmZKb2hMUkRYVmx1YmZ0NGM",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "766899b3f8",
@@ -10084,7 +10127,7 @@
    "show": null,
    "title": "Ayesha Curry to Star as Roxie Hart in Broadway’s Chicago",
    "quote": "",
-   "quoteSource": "Broadway",
+   "quoteSource": "Broadway Shows",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -10092,7 +10135,7 @@
    "celebs": [],
    "sources": [
     {
-     "name": "Broadway",
+     "name": "Broadway Shows",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDlrbktaUkNKaFpaT0UyZmhyWmk1dDd3TzhqMEY1QkNwV0txMUY5amdMZXJ1bEMxSG9uWTYtaWlkNi1RZk5lRVN0YlRCOFF6cGRDajY3MGZpa0R3RXdpbDBQbzlqWWtLeWIzVXhhZHVqWjdVVmNNVnNUallxc2RLdlc5dWstUHJJUEc2ZzJERHk5YUxqY0NwTQ",
      "feed": "gn-to-star"
     }
@@ -11874,35 +11917,6 @@
    "status": "published"
   },
   {
-   "id": "043a908f2a",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-02T23:36:27+00:00",
-   "published": "2026-12-02T23:36:27+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Omeed'S Tapestries",
-   "title": "OMEED'S TAPESTRIES to Return to New York for Off-Broadway Engagement at American Theatre of Actors",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZzNraU5PSm4tc2tFbG15MjRIcm5vZkRobEEtRUlXTzh5OFhvZ1c2NXpKZnVDWkk2WHpYbHFSQndFN3BSM3A4OTB0U1NwLXV3T1p5bWJuRjBOQ2syYXV2eWdDYTlGQjkwOGlSdGowV0oyajZGMFQtaFNHX2lxMGtPd1RaOE5sWUFoVlVNWnUtZnB2Ukc2YUZfeTNveFF2MFlxVFhjdDREU0dXNko4WjdzcFFjVjQ3Z0F0X3pDZElPRGNxcUVBTk8tYzEwOXo4SFEzZk1taVFLdm9Ua3ExNWhfdW9JRG5lbTgyT19QaWNR",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "2e2e532941",
    "priority": 3,
    "watched": [],
@@ -12478,6 +12492,35 @@
      "name": "BroadwayWorld",
      "url": "https://www.broadwayworld.com/article/Wake-Up-With-BroadwayWorld-December-2-2026--Thanksgiving-Grosses-Set-New-Record-and-More-20261202",
      "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "043a908f2a",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-02T23:36:27+00:00",
+   "published": "2026-12-02T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Omeed'S Tapestries",
+   "title": "OMEED'S TAPESTRIES to Return to New York for Off-Broadway Engagement at American Theatre of Actors",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZzNraU5PSm4tc2tFbG15MjRIcm5vZkRobEEtRUlXTzh5OFhvZ1c2NXpKZnVDWkk2WHpYbHFSQndFN3BSM3A4OTB0U1NwLXV3T1p5bWJuRjBOQ2syYXV2eWdDYTlGQjkwOGlSdGowV0oyajZGMFQtaFNHX2lxMGtPd1RaOE5sWUFoVlVNWnUtZnB2Ukc2YUZfeTNveFF2MFlxVFhjdDREU0dXNko4WjdzcFFjVjQ3Z0F0X3pDZElPRGNxcUVBTk8tYzEwOXo4SFEzZk1taVFLdm9Ua3ExNWhfdW9JRG5lbTgyT19QaWNR",
+     "feed": "gn-offbway-casting"
     }
    ],
    "status": "review"
@@ -13348,122 +13391,6 @@
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNem9JWUJNOVd5WDctSjRFdmNmbzg4OFRKcl9EenFiQk9oZUI4R1FtSmI0cXJNT3FSR2IzUGVhV0RNMVhtelFPekhGTW9XbWV0RjhmcXp6ZXVsWnhUdUkyM3BUekM4YkhLOXczQkh3dGFrVmF2NDZtb1FEVFFIRUxwLXAydEJ4TDlMSWplS1g4VVRxc3RXQnRkZEFqSjNIN0tWOGhnS3JhcTVzdUJlVERsS0hwNWVTWF9ncUJXM05qdnVlRC1tYVNYbkhETi03YnlxMEVr",
      "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "38a9cf5961",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-29T16:23:39+00:00",
-   "published": "2026-11-29T16:23:39+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Man To Man",
-   "title": "MAN TO MAN Starring Tilda Swinton Draws More Than 34,000 Lottery Entries In Berlin",
-   "quote": "The Berliner Ensemble received lottery entries from more than 34,000 people in 105 countries for Man to Man, starring Tilda Swinton, Flicker Magazine reported. A total of 5,616 seats were available across eight performances, scheduled for February 9–14, 2027, on the theater’s main stage.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-aa9e771601277a1633c1216ef9fec189.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/MAN-TO-MAN-Starring-Tilda-Swinton-Draws-More-Than-34000-Lottery-Entries-In-Berlin-20261129",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "28b07054e3",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-28T16:55:42+00:00",
-   "published": "2026-11-29T13:51:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "See Chicago, The Lost Boys, Schmigadoon!, Wicked, More Perform in Broadway Medley at the 2026 Macy's Thanksgiving Day Parade",
-   "quote": "The 100th annual parade aired live from NYC after being rescheduled due to inclement weather.",
-   "quoteSource": "Playbill",
-   "image": "https://assets.playbill.com/videos/Discovery/_verticalListLarge/d517e693e725cdb24ab090d370bdd61e.jpg",
-   "imageCredit": "Playbill",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://playbill.com/article/see-chicago-the-lost-boys-schmigadoon-wicked-more-perform-in-broadway-medley-at-the-2026-macys-thanksgiving-day-parade",
-     "feed": "playbill"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "d95711ce5e",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-29T12:00:22+00:00",
-   "published": "2026-11-29T12:00:22+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": null,
-   "title": "Play BroadwayWorld's Sunday Crossword: November 29, 2026",
-   "quote": "This week's BroadwayWorld Crossword is up, with 18 answers in a 17x15 grid. Ten are people, four are shows and two are theatre terms.The clues lean on the week's headlines.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/logo-300-preview.png",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Play-BroadwayWorlds-Sunday-Crossword-November-29-2026-20261129",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "21cb34859a",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-29T10:00:53+00:00",
-   "published": "2026-11-29T10:00:53+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "new production",
-   "show": "Much Ado",
-   "title": "How Shakespeare’s ‘Much Ado’ Birthed the ‘Enemies-to-Lovers’ Genre",
-   "quote": "A new Broadway revival reminds us that the “enemies-to-lovers” genre was born when Shakespeare met Sally … and Harry and Rachel and Ross.",
-   "quoteSource": "The New York Times",
-   "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29cul-much-ado-romcom-btwc/29cul-much-ado-romcom-btwc-mediumSquareAt3X.jpg",
-   "imageCredit": "Sara Krulwich/The New York Times",
-   "imageWidth": 1800,
-   "imageHeight": 1800,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The New York Times",
-     "url": "https://www.nytimes.com/2026/11/29/theater/shakespeare-much-ado-about-nothing-rom-coms.html",
-     "feed": "nyt-theater"
     }
    ],
    "status": "review"
