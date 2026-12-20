@@ -2,6 +2,42 @@
  "version": "0.1.0",
  "stories": [
   {
+   "id": "be9bdb5f7e",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-09T20:13:02+00:00",
+   "published": "2026-12-19T10:07:51+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Harry Potter and the Cursed Child",
+   "title": "Rupert Grint to Return as Ron Weasley in Broadway’s ‘Harry Potter and the Cursed Child’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Rupert Grint",
+     "knownFor": "Harry Potter",
+     "score": 88,
+     "qid": "Q19190"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeU9tN2pGNzA0dk9JNEZDTUlNWkFNNHhkMTJ6SHF5OWJUak94WWRmSlRKaHpsbEcwWGlnZVJ3NE9JUHVVMVdHTHhoX2ZVQ2pSM281ZmxWRVN4czFTdlJObHFWcU1BSEFCQUNMZ0duczN0NkRqb2dVekk1MkpXemQ1dXppQ0RJQ20zdXp0dFVaQ0RnNG1NclJNVVZtT0YzemF6b2kxTXRUdTlwdjRYMnNvSjQtUmQ1elRuX2xWYg",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "2a9262bf0d",
    "priority": 2,
    "watched": [],
@@ -296,42 +332,6 @@
    "status": "published"
   },
   {
-   "id": "be9bdb5f7e",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-12-09T20:13:02+00:00",
-   "published": "2026-12-17T16:31:23+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Harry Potter and the Cursed Child",
-   "title": "Rupert Grint to Return as Ron Weasley in Broadway’s ‘Harry Potter and the Cursed Child’",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Rupert Grint",
-     "knownFor": "Harry Potter",
-     "score": 88,
-     "qid": "Q19190"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeU9tN2pGNzA0dk9JNEZDTUlNWkFNNHhkMTJ6SHF5OWJUak94WWRmSlRKaHpsbEcwWGlnZVJ3NE9JUHVVMVdHTHhoX2ZVQ2pSM281ZmxWRVN4czFTdlJObHFWcU1BSEFCQUNMZ0duczN0NkRqb2dVekk1MkpXemQ1dXppQ0RJQ20zdXp0dFVaQ0RnNG1NclJNVVZtT0YzemF6b2kxTXRUdTlwdjRYMnNvSjQtUmQ1elRuX2xWYg",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "32db09fba7",
    "priority": 2,
    "watched": [],
@@ -586,7 +586,7 @@
      "feed": "gn-bway-casting"
     },
     {
-     "name": "Broadway Shows",
+     "name": "Broadway",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3BBTTZxQnNHX2JIMURBM3l4MDFwTXgxV0ZFWDdpdFRQU3NiQzg0NW5SWm1VZEpUUzEyU0F4VkdDRXhQaHBwazRaQnp0dkZDVjNOcURiUGdnS0FaaHBUV0xRWm0xUTNwTGFTUnJuLW9UV0dXSDJsSmVDaE8xSFkzYmVacXQ2dlhVdUVUTGktNHZvVUx2bTNsUEJ0MS1qMTJtcU8xYnhnUFdlN2VC",
      "feed": "gn-offbway-casting"
     }
@@ -771,13 +771,13 @@
      "feed": "gn-bway-casting"
     },
     {
-     "name": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX042WDFRQkVvWl9KVDN6Y1hsWnFlWWJwRXRyTFVGQzR2R09TcWtkX0F3TFE0T0gwUHRPOXozeDVCYTI3ZTRVcEt4WW9wbHpDS1BLZm12Z2dRWWstVWFsVHljcHp3eHVJUjVDSkFWSDBwMnQwbFlmaVJzSnk3RmptWUVBVzdGeWFRN2hENTVfeTl0VXAx",
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYmdwTXRLbW9jaWV2UzFzRjZ2VTJMSWdNWF9KMk1nY0xQd2E1c0lCdlhxZV9xdUR5WjhSajFlYV9vQVd0OGpDanlsWVdhMks5VW5faF9xRzFWdWtJYW1IZTR3TU5PVXdUTmNZQ0dXUG9Xb2JsXzZaZ3VuajI4OTBrNmJUT0Z3cm90aUZLN213ZmJyMUk4SlFHTXlVNFJlMmlieWJFc0RwRDhrNjIzSGd4Zlp6eTlodDAyYXJNTnRsMnJaN3o0eW9XX2RSMUZYRXpaZjV2bWRR",
      "feed": "gn-bway-casting"
     },
     {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYmdwTXRLbW9jaWV2UzFzRjZ2VTJMSWdNWF9KMk1nY0xQd2E1c0lCdlhxZV9xdUR5WjhSajFlYV9vQVd0OGpDanlsWVdhMks5VW5faF9xRzFWdWtJYW1IZTR3TU5PVXdUTmNZQ0dXUG9Xb2JsXzZaZ3VuajI4OTBrNmJUT0Z3cm90aUZLN213ZmJyMUk4SlFHTXlVNFJlMmlieWJFc0RwRDhrNjIzSGd4Zlp6eTlodDAyYXJNTnRsMnJaN3o0eW9XX2RSMUZYRXpaZjV2bWRR",
+     "name": "Deadline",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX042WDFRQkVvWl9KVDN6Y1hsWnFlWWJwRXRyTFVGQzR2R09TcWtkX0F3TFE0T0gwUHRPOXozeDVCYTI3ZTRVcEt4WW9wbHpDS1BLZm12Z2dRWWstVWFsVHljcHp3eHVJUjVDSkFWSDBwMnQwbFlmaVJzSnk3RmptWUVBVzdGeWFRN2hENTVfeTl0VXAx",
      "feed": "gn-bway-casting"
     },
     {
@@ -2914,6 +2914,35 @@
    "status": "review"
   },
   {
+   "id": "39b1ea201e",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-19T18:22:22+00:00",
+   "published": "2026-12-19T18:22:22+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Broadway Shows Closing After The Holidays: Last Chance To See These Six Productions",
+   "quote": "The holiday season offers Broadway last-chancers the opportunity to grab a seat for one of the six shows closing immediately after the New Year’s weekend. More shows will be closing later in the month — watch for January 10 and 17 for a couple additional batches, but for now, here’s the rundown of the soonest-to-exit…",
+   "quoteSource": "Deadline",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/six-shows.jpg",
+   "imageCredit": "Deadline",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://deadline.com/2026/12/broadway-shows-closing-after-holidays-1237254971/",
+     "feed": "deadline-theater"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "71e236631d",
    "priority": 3,
    "watched": [],
@@ -3204,6 +3233,35 @@
    "status": "review"
   },
   {
+   "id": "766e316d65",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-18T10:43:00+00:00",
+   "published": "2026-12-18T15:43:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "William Jackson Harper, Moses Ingram, More Cast in Welcome Table Off-Broadway",
+   "quote": "",
+   "quoteSource": "Playbill",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHI4WEpxcGpnMDlrV2RWdEtYck93VmxaZkFuaW5CLXBTSlZxTlEtQ1BNMzAxRTY0VU1VcUNPWno2eThfRnNMeWl2dXEzWFpOV0JsZ2FpX1RJSEplSWh3Y2ZFcnRNTTFEdXVKLWJpckVSSi0tRHE1STg4eGJnVzIxcDRFcU5WdGlHY25aVkJXVVBFckhGR2RqUjVoVFVRcklCdmVmTVlkdU4zMUk0",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "3587a4c426",
    "priority": 3,
    "watched": [],
@@ -3403,40 +3461,6 @@
    "status": "review"
   },
   {
-   "id": "766e316d65",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-18T10:43:00+00:00",
-   "published": "2026-12-18T10:43:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "William Jackson Harper, Moses Ingram, More Cast in Welcome Table Off-Broadway",
-   "quote": "The play from James Ijames dramatizes a 1963 meeting between James Baldwin, Robert F. Kennedy, and a number of Black luminaries.",
-   "quoteSource": "Playbill",
-   "image": "https://assets.playbill.com/editorial/_verticalListLarge/The-Tony-Awards_Meet-the-nominees_2024_William-Jackson-Harper.jpg",
-   "imageCredit": "Playbill",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHI4WEpxcGpnMDlrV2RWdEtYck93VmxaZkFuaW5CLXBTSlZxTlEtQ1BNMzAxRTY0VU1VcUNPWno2eThfRnNMeWl2dXEzWFpOV0JsZ2FpX1RJSEplSWh3Y2ZFcnRNTTFEdXVKLWJpckVSSi0tRHE1STg4eGJnVzIxcDRFcU5WdGlHY25aVkJXVVBFckhGR2RqUjVoVFVRcklCdmVmTVlkdU4zMUk0",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "Playbill",
-     "url": "https://playbill.com/article/james-ijames-world-premiere-welcome-table-finds-casting-at-off-broadways-public",
-     "feed": "playbill"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "7a76e84425",
    "priority": 3,
    "watched": [],
@@ -3556,6 +3580,35 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "57d00d573b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-09-18T17:33:41+00:00",
+   "published": "2026-12-18T03:11:29+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Midnight",
+   "title": "Full Cast Revealed for Todrick Hall’s New Musical ‘Midnight’ Ahead of Off-Broadway Debut",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0FfOWRsNjVsdWVUZ050VkkzbWx4dUR0OVotelpfcHQ2MjJaYUNBWjhGaFJjS0NsSTBUWlhvMUFfZHRHRkR0dWxFZGpqTXVyQUdFWUdkVlBoZHQ5UkJycXNGaXhlNkR1cWpIdHBsUlpDam9EU3hvN2N3Z3pXbnRFMU5QcXVxUWpBRkl1VWI5MW9DMXJ2eTJCVGI5dHp6cHhQRUlrUjA0ZzFwdUIxdVowU2RNTklGbm5yZDFINnZn",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "6ed885ed3b",
@@ -3964,6 +4017,35 @@
    "status": "published"
   },
   {
+   "id": "939699fbf2",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-10-05T13:52:46+00:00",
+   "published": "2026-12-17T13:30:37+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "2:22 – A Ghost Story",
+   "title": "‘2:22 – A Ghost Story’ Sets Cast for Off-Broadway Premiere",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVXd1BIT3R6a2l1M2RHVVdlQ1Vab2daX2FpQ1duUDU3VEdLQ2lIYUxhYWo1Zk5COHhyNnBDRV9IYW00cDNjdld4V01jM1dwcE0zdFFablM4WmZzZVZBN3FDeno4dFh1b1RYaXAtVjFKSkttNmxFRjlucFE1TFlNM3NMRVhzNTItTmlzd2lpTHVRc00",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "1262e04668",
    "priority": 3,
    "watched": [],
@@ -4213,11 +4295,6 @@
      "feed": "gn-to-star"
     },
     {
-     "name": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uNjZTNFhDczNNbFBTTmFNNTZKYjRXRWxDTG16T1JCUXBjVlpaZDlkYkpBYXNHbWRZcW1PZVJLOVdQUk1CQ2tGTEEzYk1xRTg0QURQOFlHZlloNGQyaTNZa1ZhQm40QQ",
-     "feed": "gn-to-star"
-    },
-    {
      "name": "New York Theatre Guide",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmxhR3ZMeVZzdHBPMkVIeUE2aDdHbFFZRjdUb2wwYS1Fd29wOW1nOEk4V2c4bGt0RGZydXgySm5sWkZpcDFCQU96LTEtUkNsYko3M25jOGt5TF9ObDBOdWVBcW9NdUo2cnJGWVJGM3hVakxXdzg0d1ZBLVFWM3FrUDJ0ekFnTnpTZlhRZm5rVVJlR3I1cmJ2Q21XU0RDWkVpMWZFemdJUWJpMS1SQ1hn",
      "feed": "gn-to-star"
@@ -4278,40 +4355,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "4f73852de9",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-16T13:00:23+00:00",
-   "published": "2026-12-16T18:55:15+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "closing",
-   "show": "Downstate",
-   "title": "‘Downstate’ Set to Close on Broadway In January",
-   "quote": "At the time of closing, it will have played 29 previews and 65 regular performances.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/144037-11.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlZSRWFMMF9HVFExNTJ3MHZkM09KWlpFQUhnZG1Hbk5CTlF6eFo4NEJYU0tLODhGQ1QxZ2xhSEFidUItWWhfZ1EtUlJrU0xaWXF0UEo1TFJwbTdOSGFGYzlaUDQ5eS1sTmtNa2dnbDNtVXM3SW5YZTM1RERTWFdvYVlhRF9MWEUxeWlDVmpjV3AyM256aEMwXzdfWQ",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/broadways-downstate-announces-early-closing/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "04f5226a41",
@@ -4482,7 +4525,7 @@
     {
      "name": "Playbill",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaV9SX2FTWjBENEtxNmNJa2hRemJGaDlINXRVZldsWGhlU3YzQVZYZHZ2bE5zcmZPUU5SRHVLVUlLSVhDelNuZk1fOHFSa3VoT1g2U0VGbmdFRXdFLVNDM3VkaWVwX3lfU3h4cm41UEpjNklzM21YRk9QZTkwVG55NHZ1ZEdtZERPYjJXVkptc2twLTRKTU5nc1Y0ZUNmZDA",
-     "feed": "gn-offbway-casting"
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -4540,6 +4583,40 @@
     {
      "name": "Broadway News",
      "url": "https://www.broadwaynews.com/broadway-league-announces-recipients-of-the-2026-league-leadership-awards/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "4f73852de9",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-16T13:00:23+00:00",
+   "published": "2026-12-16T13:01:11+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "closing",
+   "show": "Downstate",
+   "title": "‘Downstate’ Set to Close on Broadway In January",
+   "quote": "At the time of closing, it will have played 29 previews and 65 regular performances.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/144037-11.jpg",
+   "imageCredit": "Broadway News",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlZSRWFMMF9HVFExNTJ3MHZkM09KWlpFQUhnZG1Hbk5CTlF6eFo4NEJYU0tLODhGQ1QxZ2xhSEFidUItWWhfZ1EtUlJrU0xaWXF0UEo1TFJwbTdOSGFGYzlaUDQ5eS1sTmtNa2dnbDNtVXM3SW5YZTM1RERTWFdvYVlhRF9MWEUxeWlDVmpjV3AyM256aEMwXzdfWQ",
+     "feed": "gn-to-star"
+    },
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/broadways-downstate-announces-early-closing/",
      "feed": "broadway-news"
     }
    ],
@@ -5595,35 +5672,6 @@
    "status": "published"
   },
   {
-   "id": "57d00d573b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-09-18T17:33:41+00:00",
-   "published": "2026-12-15T12:14:41+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Midnight",
-   "title": "Full Cast Revealed for Todrick Hall’s New Musical ‘Midnight’ Ahead of Off-Broadway Debut",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0FfOWRsNjVsdWVUZ050VkkzbWx4dUR0OVotelpfcHQ2MjJaYUNBWjhGaFJjS0NsSTBUWlhvMUFfZHRHRkR0dWxFZGpqTXVyQUdFWUdkVlBoZHQ5UkJycXNGaXhlNkR1cWpIdHBsUlpDam9EU3hvN2N3Z3pXbnRFMU5QcXVxUWpBRkl1VWI5MW9DMXJ2eTJCVGI5dHp6cHhQRUlrUjA0ZzFwdUIxdVowU2RNTklGbm5yZDFINnZn",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "58c3c68ac9",
    "priority": 3,
    "watched": [],
@@ -6059,35 +6107,6 @@
    "status": "review"
   },
   {
-   "id": "939699fbf2",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-10-05T13:52:46+00:00",
-   "published": "2026-12-14T16:20:04+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "2:22 – A Ghost Story",
-   "title": "‘2:22 – A Ghost Story’ Sets Cast for Off-Broadway Premiere",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVXd1BIT3R6a2l1M2RHVVdlQ1Vab2daX2FpQ1duUDU3VEdLQ2lIYUxhYWo1Zk5COHhyNnBDRV9IYW00cDNjdld4V01jM1dwcE0zdFFablM4WmZzZVZBN3FDeno4dFh1b1RYaXAtVjFKSkttNmxFRjlucFE1TFlNM3NMRVhzNTItTmlzd2lpTHVRc00",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "d8baa1ed98",
    "priority": 3,
    "watched": [],
@@ -6111,7 +6130,7 @@
     {
      "name": "Playbill",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTmdzaUd1SmJzM0lSay10S19IdE81QkNVUi1rVlh1a3ZUQnpNTWNDYWhXRlhTUTViQ1lnWFkyTDRNRmlycEVRNGVjbnpWNk5UUHdaLUdjbkRkalBqVEZMTmV4c3g3QTB1aS1kUGVlRUkzQ29waUpYMnlGX2xZbUkzbzBSbzlTdVBZM3l5aWxPdXF2YmtXeVdCVE5RN0pzLWw5Q1hLNkN3QmdadXc",
-     "feed": "gn-offbway-casting"
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -10065,7 +10084,7 @@
    "show": null,
    "title": "Ayesha Curry to Star as Roxie Hart in Broadway’s Chicago",
    "quote": "",
-   "quoteSource": "Broadway Shows",
+   "quoteSource": "Broadway",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -10073,7 +10092,7 @@
    "celebs": [],
    "sources": [
     {
-     "name": "Broadway Shows",
+     "name": "Broadway",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDlrbktaUkNKaFpaT0UyZmhyWmk1dDd3TzhqMEY1QkNwV0txMUY5amdMZXJ1bEMxSG9uWTYtaWlkNi1RZk5lRVN0YlRCOFF6cGRDajY3MGZpa0R3RXdpbDBQbzlqWWtLeWIzVXhhZHVqWjdVVmNNVnNUallxc2RLdlc5dWstUHJJUEc2ZzJERHk5YUxqY0NwTQ",
      "feed": "gn-to-star"
     }
@@ -13445,35 +13464,6 @@
      "name": "The New York Times",
      "url": "https://www.nytimes.com/2026/11/29/theater/shakespeare-much-ado-about-nothing-rom-coms.html",
      "feed": "nyt-theater"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "cfaea4e49b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-28T21:00:22+00:00",
-   "published": "2026-11-28T21:00:22+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Wanted",
-   "title": "Broadway By Design: How WANTED Brings the Wild West to Broadway",
-   "quote": "In Broadway By Design, BroadwayWorld is exploring the creative process behind the season's most exciting productions, one show at a time. Today, we head to the Wild West with the creatives from Wanted—Scenic Designer Beowulf Boritt, Costume Designer Emilio Sosa, Lighting Designer Adam Honoré, Sound Designer Gareth Owe…",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-c65d9205587c55dbc41925c7ca3a783f.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Broadway-By-Design-How-WANTED-Brings-the-Wild-West-to-Broadway-20261128",
-     "feed": "broadwayworld"
     }
    ],
    "status": "review"
