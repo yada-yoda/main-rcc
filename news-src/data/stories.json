@@ -651,6 +651,11 @@
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlRBYjI5NWtrd1BvNnJuQ1ltM3lqQlhPODczSnlqMXRSV1RxTG4ybF90cGlkVDcxY3hkazJ2YU10Ujh4QUhjMnVEYVFIQ3cwVE12WExZZG5qZDBPc3d2bmJacXV0eFR2VGF4em9PeWFmZ1p2NjJ0NzJ0Vm9iM1hDWk5xc3FfbE40LTAyel9XY29YWkk1UUxBQVBOakFHeHhzbU1PYWk2YlotRHRnMVI3NTMyUGxwbEowaEJQTU81NmNibGx5TTRsNlVHaw",
      "feed": "gn-to-star"
+    },
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUtnakQ3OGthZG9jWTFLeTAxeGw4TzdjYURMRVo4bHd1d0ptNUVVY1U4YktSdnlYR2hTMHVTQjNuZWRrMGZCS2tzendUWGtHU3BsUnlubEZDd2FIOXcxT3RCX1JFWXJCZDd2T1M0eGZadmRJNnhTelBhSHV4Njg3UVZseTZNbTUzcTJRdm1jRXB0TmZIdnNKa3ZtTktYNjRDNE9SY091dmlkZ1lUM0NGSEdhbWpZNGpwSDl5b3pWLTVmVzEx",
+     "feed": "gn-offbway-casting"
     }
    ],
    "status": "published"
@@ -2899,6 +2904,35 @@
    "status": "review"
   },
   {
+   "id": "da460e5e8f",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-20T18:00:23+00:00",
+   "published": "2026-12-20T18:00:23+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "James Earl Jones Theatre",
+   "placedBy": "venue",
+   "type": null,
+   "show": null,
+   "title": "Twelve Days of Christmas: Bradley Jaden",
+   "quote": "The holidays are upon us and BroadwayWorld is continuing our favorite annual tradition of celebrating the holiday season with a Twelve Days of Christmas countdown. This year we are featuring some of our favorite members of the 2026 Broadway scene to share their most cherished holiday songs, films, and performances.",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-3f70b25424726e8a025c7bdc30ad3a8e.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Twelve-Days-of-Christmas-Bradley-Jaden-20261220",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "d275035ec2",
    "priority": 3,
    "watched": [],
@@ -3336,13 +3370,13 @@
      "feed": "gn-bway-casting"
     },
     {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMU96YkFQTVZrdkpXdlUyM2VMRDNYRTNla0NjckZCaDkwQUhDWVVMaGttcVROYjlaUEp4N0N1OWVJSUgtM1pZVDdvZm9tUEllQ3c4SEI2alYxaFUxaVZJbzJQSXAxOGdNYzcxYlBqTm00RU0tal9STEJUNE5IUkJtcV9XM2o2NXBfd043TGNTaDlxUndLQU1BMmdYY0Z1NE1LZTRwVDAtV1dCSnFHX0JWdElzQ01tYjFXZ3dDVkJvemctOTB6bXBacUNLaWliMG1fV3gtY1NETWNOQnBScXhfVUZCLTlfbjRwTXF3TkgtR0dCYVBDQ0gwX2R3dGk5dw",
+     "name": "The Hollywood Reporter",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUpRRXRfLW81ZXFzR1pFeVNNZTRhbl9TOXJLRElsOXh4QWMyVEZtUW94Z0F6MEQ3NW8tSmxnbnlDWDhLcHhyVDZYbm95ejVydmdMd1NDNHJudlBNSU1Dc0pJRERmeU5GR2ItOFVuaXplbFliTzc4Sms4Z01Jb09fSWJfblVmU0c2bjlDMFZwTjFCS053MjBSbGRpckNueDREOHNLNkFCRWp1dTdEWW9LSw",
      "feed": "gn-to-star"
     },
     {
-     "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUpRRXRfLW81ZXFzR1pFeVNNZTRhbl9TOXJLRElsOXh4QWMyVEZtUW94Z0F6MEQ3NW8tSmxnbnlDWDhLcHhyVDZYbm95ejVydmdMd1NDNHJudlBNSU1Dc0pJRERmeU5GR2ItOFVuaXplbFliTzc4Sms4Z01Jb09fSWJfblVmU0c2bjlDMFZwTjFCS053MjBSbGRpckNueDREOHNLNkFCRWp1dTdEWW9LSw",
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMU96YkFQTVZrdkpXdlUyM2VMRDNYRTNla0NjckZCaDkwQUhDWVVMaGttcVROYjlaUEp4N0N1OWVJSUgtM1pZVDdvZm9tUEllQ3c4SEI2alYxaFUxaVZJbzJQSXAxOGdNYzcxYlBqTm00RU0tal9STEJUNE5IUkJtcV9XM2o2NXBfd043TGNTaDlxUndLQU1BMmdYY0Z1NE1LZTRwVDAtV1dCSnFHX0JWdElzQ01tYjFXZ3dDVkJvemctOTB6bXBacUNLaWliMG1fV3gtY1NETWNOQnBScXhfVUZCLTlfbjRwTXF3TkgtR0dCYVBDQ0gwX2R3dGk5dw",
      "feed": "gn-to-star"
     },
     {
@@ -3411,7 +3445,7 @@
     {
      "name": "Playbill",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQckt1Y19OeWhhY3F4QWhkcG92eEk3Ni1mQm9Ec3Rva19oU0FYbXhqYU1UdWFwdUVCVzBDbmp3WFF1ZmlETEFsWkpnV2J5RzUwSmJfLVdkdWhGUEJuWFVhZmJfWXJkZFVoU0l5X2tzOWxxVHB4TUpYTlYyWVRrbEVaX0dRMEFuVkpXMnBOdEUydWM3ZE00emctS2d1ekZkYjh6ZmxrMW1B",
-     "feed": "gn-offbway-casting"
+     "feed": "gn-bway-casting"
     },
     {
      "name": "Playbill",
@@ -4338,11 +4372,6 @@
      "feed": "gn-bway-casting"
     },
     {
-     "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFhTUVJRSWxPUGNWbDlKUUVUY0tuVjBqUEVkQmFIbG5QMm1kRTU1NlBaS21wMzAxZGE5ZjBQcWVENjNDT18tRGhnVjNNbVo4YmRjS1dRNUQxXzMzVHVPcHBKRTFqekVsbTd6RnVkT0E4RWwyNmxxWGZIYmJ1LWtaUXM1aGx5THdoTzlHWlNUWmdqVXd1Z2xJcE5oSWRUUzFKX1hQTEtHM0tlMmVTMkFOT2MwUEFpQXQ0Snc",
-     "feed": "gn-to-star"
-    },
-    {
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGY2d2pNUmhtRlRPb2hVRUJKeGhyaUZSYXE5a3Bpc2hNaFJpWVhwWVlGdmRfUkI0Z0tWN2Q3dTlsNVRfVm9haEtzUi03S0ptc0R2UHd4YWczSDFvQVN5WVFtTEhiUzE0V2p4S0hSemEwanlsTWFYRnBxLUN2WlY2UGZtMXgzZHhtUnJtWUQ3ZnItejZtNHlTUnR0akdwM0s1dlg0LWhWWU93bGthVFh6aHhoV0QzbDE4WUdsd3NqNmZ6d0N2Vl9WeUZhYw",
      "feed": "gn-to-star"
@@ -4403,6 +4432,35 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "4f73852de9",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-16T13:00:23+00:00",
+   "published": "2026-12-16T18:55:15+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Downstate",
+   "title": "Broadway’s ‘Downstate’ announces early closing",
+   "quote": "At the time of closing, it will have played 29 previews and 65 regular performances.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/144037-11.jpg",
+   "imageCredit": "Broadway News",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/broadways-downstate-announces-early-closing/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "04f5226a41",
@@ -4588,9 +4646,9 @@
    "tier": "Broadway",
    "venue": null,
    "placedBy": "words",
-   "type": "closing",
-   "show": "Galileo,",
-   "title": "‘Galileo,’ starring Raúl Esparza, to close on Broadway",
+   "type": "casting",
+   "show": "Galileo",
+   "title": "Raúl Esparza to Star in Broadway Run of ‘Galileo’",
    "quote": "At the time of closing, it will have played 26 previews and 41 regular performances.",
    "quoteSource": "Broadway News",
    "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/144439-12.jpg",
@@ -4599,6 +4657,11 @@
    "imageHeight": 0,
    "celebs": [],
    "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG12bFdyRWhRVjJJdXBDZHp3SWVxNFVraUhLeVJtbGo1dV9lbmNxQkw4RzZTMWVCeUNydnlNOUwwT0NZZWlYcUh6clkyNTRlaTVUMlhoQVRKTU5CLUpLSDUtbmZvSTBYTWQteTVCOUFaZGl3V1ltbXdMdlBCUXZuTlk4SmJkVzM4MTFN",
+     "feed": "gn-to-star"
+    },
     {
      "name": "Broadway News",
      "url": "https://www.broadwaynews.com/galileo-starring-raul-esparza-to-close-on-broadway/",
@@ -4631,40 +4694,6 @@
     {
      "name": "Broadway News",
      "url": "https://www.broadwaynews.com/broadway-league-announces-recipients-of-the-2026-league-leadership-awards/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "4f73852de9",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-16T13:00:23+00:00",
-   "published": "2026-12-16T13:01:11+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "closing",
-   "show": "Downstate",
-   "title": "‘Downstate’ Set to Close on Broadway In January",
-   "quote": "At the time of closing, it will have played 29 previews and 65 regular performances.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/144037-11.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlZSRWFMMF9HVFExNTJ3MHZkM09KWlpFQUhnZG1Hbk5CTlF6eFo4NEJYU0tLODhGQ1QxZ2xhSEFidUItWWhfZ1EtUlJrU0xaWXF0UEo1TFJwbTdOSGFGYzlaUDQ5eS1sTmtNa2dnbDNtVXM3SW5YZTM1RERTWFdvYVlhRF9MWEUxeWlDVmpjV3AyM256aEMwXzdfWQ",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/broadways-downstate-announces-early-closing/",
      "feed": "broadway-news"
     }
    ],
@@ -5546,13 +5575,13 @@
    "watched": [],
    "firstSeen": "2026-12-15T15:53:09+00:00",
    "published": "2026-12-15T15:53:09+00:00",
-   "city": null,
-   "tier": null,
+   "city": "New York",
+   "tier": "Broadway",
    "venue": null,
-   "placedBy": "none",
+   "placedBy": "words",
    "type": "casting",
    "show": "The Gilded Age",
-   "title": "Exclusive: THE GILDED AGE Casting Director Reveals Which 5-Time Tony Nominee He Wants in Season 5",
+   "title": "Every Broadway Actor in Season 4 of THE GILDED AGE",
    "quote": "",
    "quoteSource": "BroadwayWorld",
    "image": null,
@@ -5563,11 +5592,16 @@
    "sources": [
     {
      "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRklTdG5KMVhKdnlyUlJXZ2ZCQk5KZjVfVlB4R1JRTzY1QmUtQ3pTMzdpSkhOSWpKcjFhcXJ0Y19PbFBwV1VJMEp6M1A2OXpkaVJRQjdCeDdDUmI3QXV4MENjZVp1bHRrUFg1RzR2QWNJZy1zMjVMRkxHUVVnVks4YWJITzJZZVZseEo2VHNsS3M1TDJOZi1CR1NiREV4dw",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObm5tLTVIWXJlbDNXZWpndkJkeWNJNXBJOUQ3SWlhX1IybllHRF9CTXBNemlLTkFBZUVvVGpsZXlWdldGRkdzV3QxR0xham1aNVR1cUxaWTdYRWxRZ3FDNTI5VzFHZTdJcTRPcmdCRVVEN01JUUR3cjdGU1RqTlB0NVl0RlJQNTdfLUlzcGNULXl2cEVVc18tZ0JNVkIwSEhOblcxTzFyUkViRi13bXNKUVlidU1UbF94X1dyN1Z4YzAtSGYxaTV6clE4aU1tQy1Ub04tTnJ4bDVTenc",
      "feed": "gn-bway-casting"
     }
    ],
-   "status": "review"
+   "status": "published"
   },
   {
    "id": "7d65d35133",
@@ -6207,7 +6241,7 @@
     {
      "name": "Playbill",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTmdzaUd1SmJzM0lSay10S19IdE81QkNVUi1rVlh1a3ZUQnpNTWNDYWhXRlhTUTViQ1lnWFkyTDRNRmlycEVRNGVjbnpWNk5UUHdaLUdjbkRkalBqVEZMTmV4c3g3QTB1aS1kUGVlRUkzQ29waUpYMnlGX2xZbUkzbzBSbzlTdVBZM3l5aWxPdXF2YmtXeVdCVE5RN0pzLWw5Q1hLNkN3QmdadXc",
-     "feed": "gn-bway-casting"
+     "feed": "gn-offbway-casting"
     }
    ],
    "status": "review"
@@ -13106,6 +13140,35 @@
    "status": "review"
   },
   {
+   "id": "ff2db50046",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-01T08:00:00+00:00",
+   "published": "2026-12-01T08:00:00+00:00",
+   "city": "Chicago",
+   "tier": "Chicago major",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Sunday",
+   "title": "Chicago Theater Report: Lauren Gunderson’s feelings and an emotional end for ‘Sunday’",
+   "quote": "",
+   "quoteSource": "Chicago Tribune",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Chicago Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU0RaUXJodWNLbjltMTBzMDNGa203eU1Eb0QzYXdBXzYzT3NBczZuS0NvVlcyNnF4RDZmQkJidS1fbjhiSk5nYTFaWTJ3dFUtUk4xaTJQTmR3NndGLU9OWGtVNmhTbUV4SEVfdlVOOHFlRHdfaWtYaE5aWEszVnFTOWdaVmFJMkh5cHc",
+     "feed": "gn-chicago-announces"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "5d759c2ad3",
    "priority": 3,
    "watched": [],
@@ -13362,35 +13425,6 @@
      "name": "Playbill",
      "url": "https://playbill.com/article/broadways-harry-potter-and-the-cursed-child-surpasses-hello-dolly-in-the-record-books",
      "feed": "playbill"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "19357fd9e5",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-29T18:30:06+00:00",
-   "published": "2026-11-29T18:30:06+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "The Outsiders",
-   "title": "Casts of THE OUTSIDERS and & JULIET Will Perform at Broadway Under the Stars",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNem9JWUJNOVd5WDctSjRFdmNmbzg4OFRKcl9EenFiQk9oZUI4R1FtSmI0cXJNT3FSR2IzUGVhV0RNMVhtelFPekhGTW9XbWV0RjhmcXp6ZXVsWnhUdUkyM3BUekM4YkhLOXczQkh3dGFrVmF2NDZtb1FEVFFIRUxwLXAydEJ4TDlMSWplS1g4VVRxc3RXQnRkZEFqSjNIN0tWOGhnS3JhcTVzdUJlVERsS0hwNWVTWF9ncUJXM05qdnVlRC1tYVNYbkhETi03YnlxMEVr",
-     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
