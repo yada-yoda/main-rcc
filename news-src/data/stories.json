@@ -2,6 +2,42 @@
  "version": "0.1.0",
  "stories": [
   {
+   "id": "bf61f607ed",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-21T21:25:00+00:00",
+   "published": "2026-12-21T21:25:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Titanique’s Original Broadway Cast to Reunite for Big-Screen Adaptation of Céline Dion Musical",
+   "quote": "",
+   "quoteSource": "People",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Céline Dion",
+     "knownFor": "French Canadian singer",
+     "score": 163,
+     "qid": "Q5105"
+    }
+   ],
+   "sources": [
+    {
+     "name": "People",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW41NDJZQjhEZlVwczJVUFdyQ3Nab0xWWTVZZ3diSnN1Ukt0QlFCYUxvS1ZFbEgtVE9wQzFnMHhfNWlGek5BU1IyV01ZR295OGJwMGFMZ3BWQWYtVlp2OTRIYmpHRVUwUk14bnpKVTc1RWlwckFmOUxzdlota3Y0eXFiQWdkUDJSMkVfX3VLWFpHNUtpbWRR",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "3e41f4e663",
    "priority": 2,
    "watched": [],
@@ -77,6 +113,42 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "be9bdb5f7e",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-09T20:13:02+00:00",
+   "published": "2026-12-21T18:04:39+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Harry Potter and the Cursed Child",
+   "title": "Rupert Grint to Return as Ron Weasley in Broadway’s ‘Harry Potter and the Cursed Child’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Rupert Grint",
+     "knownFor": "Harry Potter",
+     "score": 88,
+     "qid": "Q19190"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeU9tN2pGNzA0dk9JNEZDTUlNWkFNNHhkMTJ6SHF5OWJUak94WWRmSlRKaHpsbEcwWGlnZVJ3NE9JUHVVMVdHTHhoX2ZVQ2pSM281ZmxWRVN4czFTdlJObHFWcU1BSEFCQUNMZ0duczN0NkRqb2dVekk1MkpXemQ1dXppQ0RJQ20zdXp0dFVaQ0RnNG1NclJNVVZtT0YzemF6b2kxTXRUdTlwdjRYMnNvSjQtUmQ1elRuX2xWYg",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "262285e28f",
@@ -254,42 +326,6 @@
      "name": "The Stage",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWl8tZjZxM3NLQ0VGek5Xb3ptamN5QTZsT1lsNVNxRzlyMC15bE1VS0hkQXhtRHVfbXdhLTY4VEtlMXFULXRMMC1jbTZQZFV5emVfc0laSF9vei1sTm02VEpMdUJsYkZyYklGbHpEQnhpSEo4ckVTSWg4bG1zS3dISlo5MEpJeGdzeVpSeE5WTWRid0g1bXkwbmhZUjVWWDZZb0NWV1Q3TEFhbHRf",
      "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "be9bdb5f7e",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-12-09T20:13:02+00:00",
-   "published": "2026-12-19T10:07:51+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Harry Potter and the Cursed Child",
-   "title": "Rupert Grint to Return as Ron Weasley in Broadway’s ‘Harry Potter and the Cursed Child’",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Rupert Grint",
-     "knownFor": "Harry Potter",
-     "score": 88,
-     "qid": "Q19190"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeU9tN2pGNzA0dk9JNEZDTUlNWkFNNHhkMTJ6SHF5OWJUak94WWRmSlRKaHpsbEcwWGlnZVJ3NE9JUHVVMVdHTHhoX2ZVQ2pSM281ZmxWRVN4czFTdlJObHFWcU1BSEFCQUNMZ0duczN0NkRqb2dVekk1MkpXemQ1dXppQ0RJQ20zdXp0dFVaQ0RnNG1NclJNVVZtT0YzemF6b2kxTXRUdTlwdjRYMnNvSjQtUmQ1elRuX2xWYg",
-     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -654,11 +690,6 @@
    "sources": [
     {
      "name": "The Hollywood Reporter",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFlmT19pcjRVWkhnUkpadll4YUpZdGdCVEhGVE5DamVwN253aXhCMW8xSW90cThEWHhhVnNHTGw3Y0p2UWlheWZSMDEzNkM3RTNQblpLS2FtRjB0T0hxWFlydzJPdGFmU0Vodm94eUhSMDk1YTl1VWpPeHJleHFaVC1JbmdRcE12bng4MjE0b19WSEhKVmlfeWRPMDVjaHVCZDZHcGlZTEgwaUtUcTBTaDdha0IzbXc",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "The Hollywood Reporter",
      "url": "https://www.hollywoodreporter.com/lifestyle/arts/chase-infiniti-denee-benton-great-comet-benefit-concert-1236778497/",
      "feed": "thr-arts"
     }
@@ -895,7 +926,7 @@
    "show": null,
    "title": "Complete Cast Set for Channing Tatum's Magic Mike Live in New York City",
    "quote": "",
-   "quoteSource": "Broadway Shows",
+   "quoteSource": "Broadway",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -910,7 +941,7 @@
    ],
    "sources": [
     {
-     "name": "Broadway Shows",
+     "name": "Broadway",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3BBTTZxQnNHX2JIMURBM3l4MDFwTXgxV0ZFWDdpdFRQU3NiQzg0NW5SWm1VZEpUUzEyU0F4VkdDRXhQaHBwazRaQnp0dkZDVjNOcURiUGdnS0FaaHBUV0xRWm0xUTNwTGFTUnJuLW9UV0dXSDJsSmVDaE8xSFkzYmVacXQ2dlhVdUVUTGktNHZvVUx2bTNsUEJ0MS1qMTJtcU8xYnhnUFdlN2VC",
      "feed": "gn-offbway-casting"
     }
@@ -3223,6 +3254,122 @@
    "status": "review"
   },
   {
+   "id": "81290f0cc8",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-22T02:52:31+00:00",
+   "published": "2026-12-22T02:52:31+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "Shubert Theatre",
+   "placedBy": "venue",
+   "type": "extension",
+   "show": "Galileo",
+   "title": "GALILEO Extends Broadway Run With Support From Anonymous Donor",
+   "quote": "The new Broadway musical Galileo will extend its run at the Shubert Theatre by two weeks with support from an anonymous philanthropist from the scientific community. Originally scheduled to close on Sunday, January 10, 2027, the production will now play its final performance on Sunday, January 24, 2027.As part of the…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-94437ba9725c23a4a4a55ae29fd3632a.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/GALILEO-Extends-Broadway-Run-Through-Following-Donation-From-Anonymous-Philanthropist-20261221",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "0a5bafe2e8",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-21T21:58:41+00:00",
+   "published": "2026-12-21T21:58:41+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Cursed Child",
+   "title": "Daniel Radcliffe Shuts Down Harry Potter Return in ‘Cursed Child’: “I Don’t Want to Be Harry Again”",
+   "quote": "“[I'm] very, very happy for Tom and Rupert,\" the actor said about his former co-stars, who are reprising their roles in the Broadway production.",
+   "quoteSource": "The Hollywood Reporter",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/lifestyle/arts/daniel-radcliffe-return-harry-potter-cursed-child-1236781650/",
+     "feed": "thr-arts"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "4ad7406360",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-21T21:34:54+00:00",
+   "published": "2026-12-21T21:34:54+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Legally Blonde",
+   "title": "LEGALLY BLONDE National Tour Launches Nationwide Search for Bruiser Woods",
+   "quote": "The new non-Equity national tour of Legally Blonde – The Musical is launching a nationwide search for a dog to play Bruiser Woods, Elle Woods' four-legged companion. Produced by Big League Productions, the tour will launch in Logan, Utah, on January 25, 2027, starring Jayna Glynn as Elle Woods.The production is seekin…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-4fffcc75f3651715a60669ef80988044.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/LEGALLY-BLONDE-National-Tour-Launches-Nationwide-Search-for-Bruiser-Woods-20261221",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "d93504b244",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-21T21:01:47+00:00",
+   "published": "2026-12-21T21:01:47+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Deborah Cox, Layton Williams and the Titanique Broadway Cast Will Reunite for a Live-Capture Film Headed to Theaters in 2027",
+   "quote": "",
+   "quoteSource": "Blex Media",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Blex Media",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObjNweXV0NWJ0RGExZDhDRkx4bzBmRWtxWE4wQnMyMGd0NlRSbXNMbFVjWko0ZjlUVERVYmxDTHhIT0dZRXhwNXd1SndiakduQkRzT05lbWFoaFloUFU3Qnk1YVR1cEJVaWcyNFV3Y3lOVlgxbHVIN1BuN0Y5WjEzMWZKRVpxYU5mQlRkNDVDLUdIamxLdUVweUYxU3ZsMFF0UThTbzV6WVJZSVBnQ0JkRzN0eXNKTWU1OW5BMUE1R3F4X3NxWDdMczJEbkwzYW80Smw1X2ZSeURET1ZHMnJJ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "4ade4eef27",
    "priority": 3,
    "watched": [],
@@ -3310,6 +3457,35 @@
    "status": "review"
   },
   {
+   "id": "2082dbfc7d",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-21T16:49:26+00:00",
+   "published": "2026-12-21T18:52:54+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "extension",
+   "show": "Heated Rivalry",
+   "title": "‘Heated Rivalry’ Off-Broadway Musical Parody Announces New Cast for Extended Run",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cdmp3WndWZDJ0NzNvcEpVMFBlTVplNVJHYVhlRHQ4QzJYV2paNlMxbjlFS0pnQ3RyUmJ5OW94bjZPQkJNbXNvQmN0S2hOTTZYSkFIa2VhRWExa2pmTW9ibGVVdUw0bnlWbmwzNTgxTEhEYVRTMVVxS1lCMng",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "6dd436dd0c",
    "priority": 3,
    "watched": [],
@@ -3344,11 +3520,40 @@
    "status": "review"
   },
   {
+   "id": "07f292f9c6",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-21T18:16:31+00:00",
+   "published": "2026-12-21T18:16:31+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Titanique",
+   "title": "'Titanique' to be filmed in the West End; original Broadway cast to return",
+   "quote": "",
+   "quoteSource": "London Theatre",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "London Theatre",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSnoxZUFHSVZCWWtqaDB6SmFhUFBmdVQ1dVFwY0JWS0FoS0Jla2RnNlBObzFKYXV0MzNlTGgtUWNGcFVOR0tpQnpyaU44TER2V0pvX09KZVRKejU1UnZBcVNhUVZsS3pqeW1yTXNJeU5VdEVKX196OWFKR1dCVS1NM0xrYkVFelpwcl9CU2g2cHdsWnJTWWw1ekFuaGM4bjRRRy1zVVMwVDQ2YmZrWHBlLWZ2eDdiNEJveHk1VndB",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "999cd0f997",
    "priority": 3,
    "watched": [],
    "firstSeen": "2026-12-21T17:39:37+00:00",
-   "published": "2026-12-21T17:39:37+00:00",
+   "published": "2026-12-21T17:49:46+00:00",
    "city": "New York",
    "tier": "Broadway",
    "venue": null,
@@ -3463,35 +3668,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "2082dbfc7d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-21T16:49:26+00:00",
-   "published": "2026-12-21T16:49:26+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "extension",
-   "show": "Heated Rivalry",
-   "title": "‘Heated Rivalry’ Off-Broadway Musical Parody Announces New Cast for Extended Run",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cdmp3WndWZDJ0NzNvcEpVMFBlTVplNVJHYVhlRHQ4QzJYV2paNlMxbjlFS0pnQ3RyUmJ5OW94bjZPQkJNbXNvQmN0S2hOTTZYSkFIa2VhRWExa2pmTW9ibGVVdUw0bnlWbmwzNTgxTEhEYVRTMVVxS1lCMng",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "80b16767d4",
@@ -3958,6 +4134,35 @@
    "status": "review"
   },
   {
+   "id": "57d00d573b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-09-18T17:33:41+00:00",
+   "published": "2026-12-19T12:02:48+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Midnight",
+   "title": "Full Cast Revealed for Todrick Hall’s New Musical ‘Midnight’ Ahead of Off-Broadway Debut",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0FfOWRsNjVsdWVUZ050VkkzbWx4dUR0OVotelpfcHQ2MjJaYUNBWjhGaFJjS0NsSTBUWlhvMUFfZHRHRkR0dWxFZGpqTXVyQUdFWUdkVlBoZHQ5UkJycXNGaXhlNkR1cWpIdHBsUlpDam9EU3hvN2N3Z3pXbnRFMU5QcXVxUWpBRkl1VWI5MW9DMXJ2eTJCVGI5dHp6cHhQRUlrUjA0ZzFwdUIxdVowU2RNTklGbm5yZDFINnZn",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "7ea0ae0618",
    "priority": 3,
    "watched": [],
@@ -4271,7 +4476,7 @@
     {
      "name": "Playbill",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHI4WEpxcGpnMDlrV2RWdEtYck93VmxaZkFuaW5CLXBTSlZxTlEtQ1BNMzAxRTY0VU1VcUNPWno2eThfRnNMeWl2dXEzWFpOV0JsZ2FpX1RJSEplSWh3Y2ZFcnRNTTFEdXVKLWJpckVSSi0tRHE1STg4eGJnVzIxcDRFcU5WdGlHY25aVkJXVVBFckhGR2RqUjVoVFVRcklCdmVmTVlkdU4zMUk0",
-     "feed": "gn-bway-casting"
+     "feed": "gn-offbway-casting"
     }
    ],
    "status": "review"
@@ -4285,10 +4490,10 @@
    "city": "New York",
    "tier": "Off-Broadway",
    "venue": "The Public Theater",
-   "placedBy": "words",
+   "placedBy": "venue",
    "type": "casting",
    "show": "Welcome Table",
-   "title": "William Jackson Harper to star in 'Welcome Table' off Broadway",
+   "title": "William Jackson Harper, Moses Ingram and More to Star in WELCOME TABLE at The Public Theater",
    "quote": "Harper will star in the Off-Broadway show that dramatizes Baldwin’s real-life meeting with attorney general Robert F. Kennedy in 1963.",
    "quoteSource": "The Hollywood Reporter",
    "image": null,
@@ -4297,16 +4502,6 @@
    "imageHeight": 0,
    "celebs": [],
    "sources": [
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2I1Vmw0SWIycmRFUWxSNWRrRmVMeWRVRDVKLUhtRnRMdDN0MlNXbFJIMm5waUFMZFBBY0FTamFYc0JwclNMN2lVeTJkdTRGMEFvUWxRQ3U3U0JmWWlSSkJYUW84RG1kWFZYTktITk1hTy1iMjM4VzVWbHBMbFI2aVh6Z0hNMndSaXQ5WFdhUG5WMUxMWDF1cmpfLVd6WkppbVRYZHlMZnVQeFlVa2dGRV93ZWs",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTkZ5SXBBeFFWeHhleXA1ZTBPNGwtek1URGU3cEh0THlVaDdORzFpeHNINTQtWWFyeUpUeUtyUWVBOFNrS2syVncwQURWU2NoLXBSVHBrTVRTZDhWdVRTVFdkOGlKZl9pVEVmcFBidUFrVGtNMUgtZGp6bEJBbmxRZ0RBYnVuMTM0aTctWG5OWFpvY1p1c09kcXFONWhLczMtNzkxRXhCTzl5MFZuajZyRHBsVE1aMnl3YUhhbU5vcmxsSGMxdmJZOUptY0VTLTA3czZ1cVlwZFdybWZtTHVOYVBSdm1MWXhySkx1bEM5VTByQjl1MXdzckVJbGhPbnQ4cFBWYTh3",
-     "feed": "gn-bway-casting"
-    },
     {
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMU96YkFQTVZrdkpXdlUyM2VMRDNYRTNla0NjckZCaDkwQUhDWVVMaGttcVROYjlaUEp4N0N1OWVJSUgtM1pZVDdvZm9tUEllQ3c4SEI2alYxaFUxaVZJbzJQSXAxOGdNYzcxYlBqTm00RU0tal9STEJUNE5IUkJtcV9XM2o2NXBfd043TGNTaDlxUndLQU1BMmdYY0Z1NE1LZTRwVDAtV1dCSnFHX0JWdElzQ01tYjFXZ3dDVkJvemctOTB6bXBacUNLaWliMG1fV3gtY1NETWNOQnBScXhfVUZCLTlfbjRwTXF3TkgtR0dCYVBDQ0gwX2R3dGk5dw",
@@ -4561,35 +4756,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "57d00d573b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-09-18T17:33:41+00:00",
-   "published": "2026-12-18T03:11:29+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Midnight",
-   "title": "Full Cast Revealed for Todrick Hall’s New Musical ‘Midnight’ Ahead of Off-Broadway Debut",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0FfOWRsNjVsdWVUZ050VkkzbWx4dUR0OVotelpfcHQ2MjJaYUNBWjhGaFJjS0NsSTBUWlhvMUFfZHRHRkR0dWxFZGpqTXVyQUdFWUdkVlBoZHQ5UkJycXNGaXhlNkR1cWpIdHBsUlpDam9EU3hvN2N3Z3pXbnRFMU5QcXVxUWpBRkl1VWI5MW9DMXJ2eTJCVGI5dHp6cHhQRUlrUjA0ZzFwdUIxdVowU2RNTklGbm5yZDFINnZn",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "6ed885ed3b",
@@ -5185,7 +5351,7 @@
    "show": "Drag Race",
    "title": "‘Drag Race’ Icon Michelle Visage Makes Broadway Debut in ‘Schmigadoon’ Musical – First Photos Released!",
    "quote": "",
-   "quoteSource": "NewsBreak: Local News & Alerts",
+   "quoteSource": "Just Jared",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -5193,13 +5359,13 @@
    "celebs": [],
    "sources": [
     {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcHRwbkJ6SUhDMXhyRWZmeWhQeWJwQzczODZwZElQQnoya2tnS25vQ2VyZXNUa1hlMm82NW1RZWZ6RnZ2WGtjSmdrUGFNVnNjaTVUQkpoTXBBSG1hSjdZTmN0UXVnTVFtTV9Td1NSWUMtOUVfOV9WWDlEM3NVYVVMdXM2UkNCN3ZJTERHOEtSOU5zN2pxQ003dmJsUzY4UWg3d3NEdUItYXlYRW9zOGk4M0pVcTFKMmMzcHYzblN6SkdyVlFfUldfbl9FOFp5OHJEeVpQZHI0ZU1paDI3SEZvNExMbWpuMzVDZGM4RFJR",
+     "name": "Just Jared",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWVV4MF91bjQtdjRBY3JBWW9NUkNsMmdjRHk2OVhoOWRTY2xRWk1Dak5FUENISkdMMmM0dWhuV3ZvaHM5SGNLVzhFS1g0RDBIcTlGYnZWOEV0RkU1RWpGdXo3UVpHZjROX3EzUWJneVliU3JlRzFNbThMU3hzdDc2dEZHbG1nOHVVbjlxZ3UweF9fMmxEakxaSWY0azV3eE5aNFlvS1VnYnVXMGM0RXgwRHR6eGVBMy1KQXhZaUp2YkFGR1M4cjE2aXg3TkRMbUU",
      "feed": "gn-bway-debut"
     },
     {
-     "name": "Just Jared",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWVV4MF91bjQtdjRBY3JBWW9NUkNsMmdjRHk2OVhoOWRTY2xRWk1Dak5FUENISkdMMmM0dWhuV3ZvaHM5SGNLVzhFS1g0RDBIcTlGYnZWOEV0RkU1RWpGdXo3UVpHZjROX3EzUWJneVliU3JlRzFNbThMU3hzdDc2dEZHbG1nOHVVbjlxZ3UweF9fMmxEakxaSWY0azV3eE5aNFlvS1VnYnVXMGM0RXgwRHR6eGVBMy1KQXhZaUp2YkFGR1M4cjE2aXg3TkRMbUU",
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcHRwbkJ6SUhDMXhyRWZmeWhQeWJwQzczODZwZElQQnoya2tnS25vQ2VyZXNUa1hlMm82NW1RZWZ6RnZ2WGtjSmdrUGFNVnNjaTVUQkpoTXBBSG1hSjdZTmN0UXVnTVFtTV9Td1NSWUMtOUVfOV9WWDlEM3NVYVVMdXM2UkNCN3ZJTERHOEtSOU5zN2pxQ003dmJsUzY4UWg3d3NEdUItYXlYRW9zOGk4M0pVcTFKMmMzcHYzblN6SkdyVlFfUldfbl9FOFp5OHJEeVpQZHI0ZU1paDI3SEZvNExMbWpuMzVDZGM4RFJR",
      "feed": "gn-bway-debut"
     }
    ],
@@ -5271,13 +5437,13 @@
      "feed": "gn-to-star"
     },
     {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGY2d2pNUmhtRlRPb2hVRUJKeGhyaUZSYXE5a3Bpc2hNaFJpWVhwWVlGdmRfUkI0Z0tWN2Q3dTlsNVRfVm9haEtzUi03S0ptc0R2UHd4YWczSDFvQVN5WVFtTEhiUzE0V2p4S0hSemEwanlsTWFYRnBxLUN2WlY2UGZtMXgzZHhtUnJtWUQ3ZnItejZtNHlTUnR0akdwM0s1dlg0LWhWWU93bGthVFh6aHhoV0QzbDE4WUdsd3NqNmZ6d0N2Vl9WeUZhYw",
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmxhR3ZMeVZzdHBPMkVIeUE2aDdHbFFZRjdUb2wwYS1Fd29wOW1nOEk4V2c4bGt0RGZydXgySm5sWkZpcDFCQU96LTEtUkNsYko3M25jOGt5TF9ObDBOdWVBcW9NdUo2cnJGWVJGM3hVakxXdzg0d1ZBLVFWM3FrUDJ0ekFnTnpTZlhRZm5rVVJlR3I1cmJ2Q21XU0RDWkVpMWZFemdJUWJpMS1SQ1hn",
      "feed": "gn-to-star"
     },
     {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmxhR3ZMeVZzdHBPMkVIeUE2aDdHbFFZRjdUb2wwYS1Fd29wOW1nOEk4V2c4bGt0RGZydXgySm5sWkZpcDFCQU96LTEtUkNsYko3M25jOGt5TF9ObDBOdWVBcW9NdUo2cnJGWVJGM3hVakxXdzg0d1ZBLVFWM3FrUDJ0ekFnTnpTZlhRZm5rVVJlR3I1cmJ2Q21XU0RDWkVpMWZFemdJUWJpMS1SQ1hn",
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGY2d2pNUmhtRlRPb2hVRUJKeGhyaUZSYXE5a3Bpc2hNaFJpWVhwWVlGdmRfUkI0Z0tWN2Q3dTlsNVRfVm9haEtzUi03S0ptc0R2UHd4YWczSDFvQVN5WVFtTEhiUzE0V2p4S0hSemEwanlsTWFYRnBxLUN2WlY2UGZtMXgzZHhtUnJtWUQ3ZnItejZtNHlTUnR0akdwM0s1dlg0LWhWWU93bGthVFh6aHhoV0QzbDE4WUdsd3NqNmZ6d0N2Vl9WeUZhYw",
      "feed": "gn-to-star"
     },
     {
@@ -7876,35 +8042,6 @@
    "status": "review"
   },
   {
-   "id": "557bedaf1a",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-11T17:00:25+00:00",
-   "published": "2026-12-11T17:00:25+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Glee Stars on Broadway — Past and Present",
-   "quote": "",
-   "quoteSource": "Broadway Direct",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway Direct",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zeW1iUkpRVnFWdU92eGFfUFJzbUZ0QjFmcFdPQVNrbDJOT3lOWFl2RWhJbF9pTlotSGlfY0dSYkhCQTktTUlDVVdWcjNpR20yVTFjbXhIX2owbjdkZEdIZXNQVW92VHlUX2t0VV9PalpCRTlVb0E",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "2688a045d3",
    "priority": 3,
    "watched": [],
@@ -8161,6 +8298,35 @@
      "name": "Playbill",
      "url": "https://playbill.com/article/see-whos-starring-in-shucked-second-national-tour",
      "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "557bedaf1a",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-11T17:00:25+00:00",
+   "published": "2026-12-11T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Glee Stars on Broadway — Past and Present",
+   "quote": "",
+   "quoteSource": "Broadway Direct",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Broadway Direct",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zeW1iUkpRVnFWdU92eGFfUFJzbUZ0QjFmcFdPQVNrbDJOT3lOWFl2RWhJbF9pTlotSGlfY0dSYkhCQTktTUlDVVdWcjNpR20yVTFjbXhIX2owbjdkZEdIZXNQVW92VHlUX2t0VV9PalpCRTlVb0E",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -11047,6 +11213,35 @@
    "status": "published"
   },
   {
+   "id": "494b8c14c6",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-07T20:50:40+00:00",
+   "published": "2026-12-07T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Has Stunt Casting On Broadway Gone Too Far? Whitney Leavitt Fires Back",
+   "quote": "",
+   "quoteSource": "Yahoo",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3VQclNPZjF5UTA5WXlwR3Q2cl95eF83M0NBZ0FwQTE0bFNtaDRST05rYldDQlN4VjVTUno5THlZMXBxZFBQUTAyblRTbGZoVHZTU1ZzUFlwRFJxSmJtZm0ta21HZ0NfYlp2VXNvMUxlb1pQMzQ4RnI0X21KcWpfaC1yTFJlaVc3OUZoMmFWVnJpajFoQjRQNmM2clhaUzhkWS1R",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "add33dfe4d",
    "priority": 3,
    "watched": [],
@@ -11100,35 +11295,6 @@
      "name": "Charlotte Observer",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEthOUo5bVRhVHRoZERvZWkyTlozbll3S0cwYXo2VE9ScnNVb0lTYXkyR0hhS2dGUXZOWlNMcG5qaUprbUFvTmZTYVU0NGxKQm1rcExFbEFXa3I5MEhDUHNYSUxwMS1oNVdwNlo3QV9wQ1lsS0M3U2xQMGFFeDhLckIyVHFPZw",
      "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "494b8c14c6",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-07T20:50:40+00:00",
-   "published": "2026-12-07T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": null,
-   "title": "Has Stunt Casting On Broadway Gone Too Far? Whitney Leavitt Fires Back",
-   "quote": "",
-   "quoteSource": "Yahoo",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3VQclNPZjF5UTA5WXlwR3Q2cl95eF83M0NBZ0FwQTE0bFNtaDRST05rYldDQlN4VjVTUno5THlZMXBxZFBQUTAyblRTbGZoVHZTU1ZzUFlwRFJxSmJtZm0ta21HZ0NfYlp2VXNvMUxlb1pQMzQ4RnI0X21KcWpfaC1yTFJlaVc3OUZoMmFWVnJpajFoQjRQNmM2clhaUzhkWS1R",
-     "feed": "gn-bway-casting"
     }
    ],
    "status": "published"
@@ -11656,35 +11822,6 @@
    "status": "published"
   },
   {
-   "id": "20c38697a6",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-04T15:27:00+00:00",
-   "published": "2026-12-04T15:27:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Real Housewives Rumors Finds Its Real Off-Broadway Husbands",
-   "quote": "",
-   "quoteSource": "Playbill",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdlF2OGF4amxOM3JTY3g5bGtaTDd3eTg5SmllNUQ5bGdGSGEyTmlYaVBncExqaF9nV0l0MTR0WEVrbTc3blo5dTZTaEZDTFcxNHpLWTAyc0c0dEU4MWlROTlnRlo1RmJjRmdWOWxjRHlsUHJmdHNsdUpfZzJVcEZNNzBxS1lFLTFQMm12a3ctYUdGQQ",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "a6ea8360b1",
    "priority": 3,
    "watched": [],
@@ -11920,6 +12057,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "20c38697a6",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-04T15:27:00+00:00",
+   "published": "2026-12-04T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Real Housewives Rumors Finds Its Real Off-Broadway Husbands",
+   "quote": "",
+   "quoteSource": "Playbill",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdlF2OGF4amxOM3JTY3g5bGtaTDd3eTg5SmllNUQ5bGdGSGEyTmlYaVBncExqaF9nV0l0MTR0WEVrbTc3blo5dTZTaEZDTFcxNHpLWTAyc0c0dEU4MWlROTlnRlo1RmJjRmdWOWxjRHlsUHJmdHNsdUpfZzJVcEZNNzBxS1lFLTFQMm12a3ctYUdGQQ",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "d441ce22b4",
@@ -14068,35 +14234,6 @@
      "name": "Chicago Tribune",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU0RaUXJodWNLbjltMTBzMDNGa203eU1Eb0QzYXdBXzYzT3NBczZuS0NvVlcyNnF4RDZmQkJidS1fbjhiSk5nYTFaWTJ3dFUtUk4xaTJQTmR3NndGLU9OWGtVNmhTbUV4SEVfdlVOOHFlRHdfaWtYaE5aWEszVnFTOWdaVmFJMkh5cHc",
      "feed": "gn-chicago-announces"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "5d759c2ad3",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-30T23:41:10+00:00",
-   "published": "2026-11-30T23:41:10+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Broadway Itinerary — Week of 11/30",
-   "quote": "Broadway News has rounded up a few industry events for the week of November 30, so you never miss your cue.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/11/142842-13.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/broadway-itinerary-week-of-11-30-2/",
-     "feed": "broadway-news"
     }
    ],
    "status": "review"
