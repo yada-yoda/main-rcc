@@ -2,6 +2,42 @@
  "version": "0.1.0",
  "stories": [
   {
+   "id": "2df00d9c45",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-11-20T14:04:53+00:00",
+   "published": "2026-12-23T21:37:51+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Damn Yankees",
+   "title": "Neil Patrick Harris to Star in Broadway Revival of ‘Damn Yankees’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Neil Patrick Harris",
+     "knownFor": "8-Bit Christmas, Glee",
+     "score": 72,
+     "qid": "Q485310"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "bf61f607ed",
    "priority": 2,
    "watched": [],
@@ -108,42 +144,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "2df00d9c45",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-11-20T14:04:53+00:00",
-   "published": "2026-12-21T17:51:14+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Damn Yankees",
-   "title": "Neil Patrick Harris to Star in Broadway Revival of ‘Damn Yankees’",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Neil Patrick Harris",
-     "knownFor": "8-Bit Christmas, Glee",
-     "score": 72,
-     "qid": "Q485310"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "262285e28f",
@@ -2455,13 +2455,13 @@
    "published": "2026-12-05T08:00:00+00:00",
    "city": "New York",
    "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
+   "venue": "Music Box Theatre",
+   "placedBy": "venue",
    "type": "casting",
    "show": "Inter Alia",
-   "title": "Rosamund Pike makes Broadway debut in 'Inter Alia'",
+   "title": "Rosamund Pike Makes Broadway Debut In Suzie Miller’s ‘Inter Alia’ At Music Box Theatre",
    "quote": "",
-   "quoteSource": "Spectrum News",
+   "quoteSource": "That Eric Alper",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -2476,8 +2476,8 @@
    ],
    "sources": [
     {
-     "name": "Spectrum News",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOU1YckhQYTN2MnI2WHZmZ3pmWldxT0pQTkc4a2pLUFNMTUE3RjlJRzFtV2hlcGxkald6c015QTcwYXQyWWEwaUZ0QlZ2eEYwWktQNlVVOERPVkl4V1NnV2ZtOEJvRlEtckdHT2M3SGV4cERNRWU1NElRWDRuN2xHZWtmY2VCdnBtVXUzYzB1aFpLQklxcGE0TkFTd2wxN2J2YnM1RUZwd2FfdXRCZE9TbTNhOERDeEdYV3U4cA",
+     "name": "That Eric Alper",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVc5SkJvZ3dwZktTZGN1U1JUVzd5SWNodXFHdU9wSW5xMkFHTDV1ZFpMTk9PRU9yLWh2TEZEV1FweF9EVVV4TlJnYmM1d3F0U2w5ZFVUb3VpcXk4MWtVYnhyR0VHbml3WTFNcGVkM0xyZkh4ZF82OVJUaThvelhkcVlrNEU4VVNsOFloOXJCeGlVU0Rfd0tNWnQycjBqa1ZwVnlwV2M2Tm5UQzNPRldNek9IN3B1eEd1dGdOeDlsRF9HQTQ",
      "feed": "gn-bway-debut"
     },
     {
@@ -2991,11 +2991,69 @@
    "status": "review"
   },
   {
+   "id": "16b0ae7519",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-24T01:48:36+00:00",
+   "published": "2026-12-24T01:48:36+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Blue Man Group Finally Hits Broadway With a 1950s Holiday Haunt",
+   "quote": "",
+   "quoteSource": "Hoodline",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Hoodline",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWXByRmtVU092aDJENEF5REJoLWM4U19ia2dDVlJieHdvMS00RGt0SXVhZmxUWnVaMnY2VUczTmN6UEl2Njd1WVBncXVEbEFVWWxiUkFhU21CdjVSdEVhNVhYbUxhQ1V1bHJaRUk0RGx5TUxfeHNPTHduYUpBTlhRUm9iVHBIZjVlOFVuaTU1eUlIdUl1bTNsbQ",
+     "feed": "gn-bway-debut"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "e4472bec2e",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-23T20:06:00+00:00",
+   "published": "2026-12-23T20:06:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Terror Is The Order Of The Day",
+   "title": "Jennifer Lim Joins the Cast of TERROR IS THE ORDER OF THE DAY Off-Broadway",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa3ZiQUZ5S0VKdkVENzNoTWVXY2Y2dkZMMm9lYzVmMUlQN2djY3g2NGtwSGxudFBPNnNSaGZUVE4tSHhldXp4QjFEN1RhWDh1XzZoekQ2bXZ6WjkxRmVEdkxvZm1BQVdXRWJmVWhRRURhbV9hWXFMaVZLRFpLOWduQlp2dnRobmJTLXhKcXhGOEszd3JsaDJJZ2VTRDQtY2JKdm1SYlRod0FBMVFudnZiSWQwTTRySHROX1ZaWEZMMC1iLWdHcS1FR2ZXTlFXVVE",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "a7c42f76c3",
    "priority": 3,
    "watched": [],
    "firstSeen": "2026-12-23T18:39:28+00:00",
-   "published": "2026-12-23T18:39:28+00:00",
+   "published": "2026-12-23T19:35:08+00:00",
    "city": "New York",
    "tier": "Off-Broadway",
    "venue": null,
@@ -3014,6 +3072,35 @@
     {
      "name": "TicketNews",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41Ulg1cVlDOVZieC1kdVJYc1JXNFRtTDNXWXR6cWZuX2wyRXJfbmxGUGdNaDVaQ1dLdU9ycGlsd3FNV0RZWlh1bEFKeWVDV21Ba0pvWUszWFMyTXhUd191Zk9VNXlVWEhGa3U1R2ZqM08zemU1N2w0TzIxTUlEdw",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "7acfc10f34",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-23T17:54:57+00:00",
+   "published": "2026-12-23T17:54:57+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Champaign Couple’s Musical to be Performed at High School Theater Festival with Broadway Actor in Cast",
+   "quote": "",
+   "quoteSource": "Vermilion County First",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Vermilion County First",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNTlRVndkdVhWU2JwUUw4SU5sOUxERmViNXhTaUJjejRmY3hFZVg2ZG5kd2JWbFJNeDRzaXRTT0RPeGFHZWhDOHctLTFUek1WMVg2a1k4NFhtWmRaYmJFc2ZGazBvMW1fb2FuUWl6TzExV2oya2dJVkxOOE1zM3JXM25rMzZzSzZSZi1QZUw1eUNNVWFsNTZidnNGRVhuZ2VheW1ubUI3STQyczBfN29xTTlkMWlFejBGN1Q0RE1OckhtREgyN2hGLTFQVi1GR1BYYV81RDJtamFCalZQYkg4",
      "feed": "gn-bway-casting"
     }
    ],
@@ -3861,6 +3948,40 @@
    "status": "review"
   },
   {
+   "id": "6ed885ed3b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-24T20:52:30+00:00",
+   "published": "2026-12-22T12:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Inter Alia",
+   "title": "Full Cast Set for Broadway’s ‘Inter Alia’",
+   "quote": "Playwright Suzie Miller, director Justin Martin, star Rosamund Pike and Jamie Glover reflect on the hot-button play.",
+   "quoteSource": "Broadway News",
+   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/261119_InterAlia-253_F-1.jpg",
+   "imageCredit": "Broadway News",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xaVgxbnRVVEVNeFR6ZjZPYVZZckNGeTJDY1VYeVk0TzFadGN2ZkhRTnIxZWttUDdMakQtNThWRi1UOWhDLXhnZGs2WUlfbzNEU21Jc2p6WTB0YTFjYjBtYjlodmRZb01Dc1h3REVVdmZzem1ZVlgzQ2puNzNIdjQ",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "Broadway News",
+     "url": "https://www.broadwaynews.com/inside-the-careful-construction-of-broadways-inter-alia/",
+     "feed": "broadway-news"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "e8399573bb",
    "priority": 3,
    "watched": [],
@@ -4212,40 +4333,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "6ed885ed3b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-24T20:52:30+00:00",
-   "published": "2026-12-21T17:38:35+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Inter Alia",
-   "title": "Full Cast Set for Broadway’s ‘Inter Alia’",
-   "quote": "Playwright Suzie Miller, director Justin Martin, star Rosamund Pike and Jamie Glover reflect on the hot-button play.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/261119_InterAlia-253_F-1.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xaVgxbnRVVEVNeFR6ZjZPYVZZckNGeTJDY1VYeVk0TzFadGN2ZkhRTnIxZWttUDdMakQtNThWRi1UOWhDLXhnZGs2WUlfbzNEU21Jc2p6WTB0YTFjYjBtYjlodmRZb01Dc1h3REVVdmZzem1ZVlgzQ2puNzNIdjQ",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/inside-the-careful-construction-of-broadways-inter-alia/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "deaa544ecb",
@@ -4799,6 +4886,35 @@
    "status": "published"
   },
   {
+   "id": "01827afb37",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-20T08:00:00+00:00",
+   "published": "2026-12-20T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "All Strange Away Original Off-Broadway Cast 1984",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VbmxNRHhLX3owbFZ2ejhGRVNiZmFWQWI2TkxqNzA2MEM3Qms0RE02bDZFVFRZTFV2ckh5NnU4UFF6X2dlSEpvUUhGTGEwM0JyZVNGYUVOa3RBOUo1YXZScE9RamJMblMxOHBXNzlHU01wUQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "39b1ea201e",
    "priority": 3,
    "watched": [],
@@ -5233,12 +5349,7 @@
     {
      "name": "TicketNews",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6eGlBYVMtWjhCUzltSDhfeVlFUDNYN0ZuZUR1UkdqMHE5WkplQy13bXVtMFFMZGV4X2VSVE9hOFd3XzA1aEhDaVRUTWJTRjJ3ck5CeXRmYzROYVJhZ2FCNno3RDhQMS05TlZwc3FNdUQyUWVQbWc",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2I1Vmw0SWIycmRFUWxSNWRrRmVMeWRVRDVKLUhtRnRMdDN0MlNXbFJIMm5waUFMZFBBY0FTamFYc0JwclNMN2lVeTJkdTRGMEFvUWxRQ3U3U0JmWWlSSkJYUW84RG1kWFZYTktITk1hTy1iMjM4VzVWbHBMbFI2aVh6Z0hNMndSaXQ5WFdhUG5WMUxMWDF1cmpfLVd6WkppbVRYZHlMZnVQeFlVa2dGRV93ZWs",
-     "feed": "gn-to-star"
+     "feed": "gn-offbway-casting"
     },
     {
      "name": "The Hollywood Reporter",
@@ -6065,6 +6176,11 @@
     {
      "name": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcHRwbkJ6SUhDMXhyRWZmeWhQeWJwQzczODZwZElQQnoya2tnS25vQ2VyZXNUa1hlMm82NW1RZWZ6RnZ2WGtjSmdrUGFNVnNjaTVUQkpoTXBBSG1hSjdZTmN0UXVnTVFtTV9Td1NSWUMtOUVfOV9WWDlEM3NVYVVMdXM2UkNCN3ZJTERHOEtSOU5zN2pxQ003dmJsUzY4UWg3d3NEdUItYXlYRW9zOGk4M0pVcTFKMmMzcHYzblN6SkdyVlFfUldfbl9FOFp5OHJEeVpQZHI0ZU1paDI3SEZvNExMbWpuMzVDZGM4RFJR",
+     "feed": "gn-bway-debut"
+    },
+    {
+     "name": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XQlRkb1lhMmZBaUQ4aU4xM0NNcG9sWmtiZ0xHaVNVVGhXWlhZTFRSb3VRSEJFOTNPNkFNc2pkQ0hPMU80NFRMc3lFVDliY01HbVNJSXR3VHZTVHhORDlORmQ3YTJDQQ",
      "feed": "gn-bway-debut"
     },
     {
@@ -8204,35 +8320,6 @@
    "status": "review"
   },
   {
-   "id": "46737c0aa1",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-15T20:10:52+00:00",
-   "published": "2026-12-14T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "extension",
-   "show": "Are the Bennet Girls OK?",
-   "title": "'Are the Bennet Girls OK?' names Off-Broadway cast, extends run",
-   "quote": "",
-   "quoteSource": "New York Theatre Guide",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjBBeDFtQThTYlNxTTRZd3pyRGlqQTN5M3J6NzZHN3dHUTJQVHpLLUF0N1RPUGhFa0FUb1p4QU0ycTc2bjBVdXVSNWJjUXRUUkZISU1tWmptcmUxaFJqME9aLTIzVGpVZGZwMmRVWXdfNEd4UTBHbXF6Q2lhcGFUYUJzYlVHYnRZVXlTdk16X2gxQy1WTlU3MkQtR0VaWjI3LWN0a1A0WFBFZ1VMUHR2ZFp6TQ",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "d8baa1ed98",
    "priority": 3,
    "watched": [],
@@ -8260,6 +8347,35 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "46737c0aa1",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T20:10:52+00:00",
+   "published": "2026-12-14T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "extension",
+   "show": "Are the Bennet Girls OK?",
+   "title": "'Are the Bennet Girls OK?' names Off-Broadway cast, extends run",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjBBeDFtQThTYlNxTTRZd3pyRGlqQTN5M3J6NzZHN3dHUTJQVHpLLUF0N1RPUGhFa0FUb1p4QU0ycTc2bjBVdXVSNWJjUXRUUkZISU1tWmptcmUxaFJqME9aLTIzVGpVZGZwMmRVWXdfNEd4UTBHbXF6Q2lhcGFUYUJzYlVHYnRZVXlTdk16X2gxQy1WTlU3MkQtR0VaWjI3LWN0a1A0WFBFZ1VMUHR2ZFp6TQ",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "0ca9bcc28a",
@@ -11196,35 +11312,6 @@
    "status": "review"
   },
   {
-   "id": "118f39305b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-09T00:36:59+00:00",
-   "published": "2026-12-08T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Chicago",
-   "title": "Curry Family Expands Broadway Ties, Ayesha To Star In \"Chicago\"",
-   "quote": "",
-   "quoteSource": "Yahoo",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSTlidG0xREhubUVHNlViaWFYaTZ5NGd0MDZxWi02WmkzU0RYTWl5NUFLZmVrSFRFeHNWNkZMbG1ZLVBVdGM3WHlDNnNfU201bmJacGxvNm50ZEFnZ01nY1RrYkZGdkZyeklXOTl1TnpXQ0JvVlRGelM0YjhnNGVIYjRZV0pVa0JNU3dRQmF2UEE0ekdvWlRLSDVkdUNKcnd1LVdVazlMbw",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "d1dc093f89",
    "priority": 3,
    "watched": [],
@@ -11252,6 +11339,35 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "118f39305b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-09T00:36:59+00:00",
+   "published": "2026-12-08T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Chicago",
+   "title": "Curry Family Expands Broadway Ties, Ayesha To Star In \"Chicago\"",
+   "quote": "",
+   "quoteSource": "Yahoo",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSTlidG0xREhubUVHNlViaWFYaTZ5NGd0MDZxWi02WmkzU0RYTWl5NUFLZmVrSFRFeHNWNkZMbG1ZLVBVdGM3WHlDNnNfU201bmJacGxvNm50ZEFnZ01nY1RrYkZGdkZyeklXOTl1TnpXQ0JvVlRGelM0YjhnNGVIYjRZV0pVa0JNU3dRQmF2UEE0ekdvWlRLSDVkdUNKcnd1LVdVazlMbw",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "6924f8685e",
@@ -13584,35 +13700,6 @@
    "status": "review"
   },
   {
-   "id": "9247b5080a",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-03T00:24:20+00:00",
-   "published": "2026-12-03T00:24:20+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": null,
-   "title": "Adrienne Kennedy Dies: Celebrated Black Playwright Whose Belated Broadway Debut Made Headlines Was 95",
-   "quote": "Adrienne Kennedy, the Black playwright whose celebrated stage works since the 1960s dealt head-on with the issue of racism – and who made her much-belated Broadway debut in 2022 with the powerful The Ohio State Murders starring Audra McDonald – died Friday, November 27, at a hospital in Williamsburg, Virginia. She was…",
-   "quoteSource": "Deadline",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1288888202-e1796254251281.jpg",
-   "imageCredit": "Deadline",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://deadline.com/2026/12/adrienne-kennedy-dead-1237238994/",
-     "feed": "deadline-theater"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "2e2e532941",
    "priority": 3,
    "watched": [],
@@ -13637,64 +13724,6 @@
      "name": "Chicago Onstage",
      "url": "https://chicagoonstage.com/25th-anniversary-production-of-its-a-wonderful-life-live-in-chicago-at-abt-is-well-wonderful/",
      "feed": "chicago-onstage"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "8163a7f795",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-02T21:00:05+00:00",
-   "published": "2026-12-02T21:00:05+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "The Shoes",
-   "title": "Austin Scarlett to Star in THE SHOES at NY Theatre Festival",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZlZnQjlHX2Q5TGJEU2NRUFdSeXVfVnZaU2RlblhmbHB1YmVUdTJnR1FURTNBLU9fX29mUjhuMGczRUZINWdkem1KR2huUl9oVmdaMExIT1EtNGRnU0tGOTlRT1NFZkpqVjlwSVdHN2xrYkhUMWFJRlJHZ3JxX2t6TUNIa2lKVEd1cHhidzk0aEFvVmJaSDFXWFI5QUI3SFNXNlRtRnh0MmczTTlqRnVZS3plTHR2SUZvRnNF",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "164646a030",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-02T20:50:22+00:00",
-   "published": "2026-12-02T20:50:22+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "The Master'S Tools",
-   "title": "Jenn Kidwell and Julian Rozzell Jr. to Star in THE MASTER'S TOOLS at The Flea",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVVFlRER2a3BYS25RUm5QV1djbTN1dzZESlQ2emZlWUtHUHJTekVyQldQVEtPa2RUMmJmVkFUOVdpVXJpUWdmeTVSQ3djNzBsMVd2bmlsTlVoc1BEUTE3ZHJVWnpISEgtVE1hMUVlVUJxdGpZTldiWW1VanVKU1RVMmdyRDBjQ21oWVBaeTB3aE52QUZoTU8zMXluVTItUkZZelpwT3J5MjJLOGJtYnhFTVp2ZnRybzBzZkliTFRKVWpTNmVpQXdSN004VXV3aVVI",
-     "feed": "gn-to-star"
     }
    ],
    "status": "review"
