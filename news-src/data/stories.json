@@ -218,6 +218,57 @@
    "status": "review"
   },
   {
+   "id": "f42f884916",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-21T18:25:44+00:00",
+   "published": "2026-12-21T18:25:44+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "The Rocky Horror Show",
+   "title": "Margaret Cho Makes Broadway Debut in “The Rocky Horror Show”",
+   "quote": "",
+   "quoteSource": "News12 | Brooklyn",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Margaret Cho",
+     "knownFor": "The Listener",
+     "score": 32,
+     "qid": "Q257243"
+    }
+   ],
+   "sources": [
+    {
+     "name": "News12 | Brooklyn",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLV8tY2FnOXctYVA1N0d0NVF1YUlQMktHUk5WZ0FfWDhxWnJhMGtrVkQ4akh5VS05UUNqb2l1cTBhZ05yX2RERjlrbUczNy1FLVFGQlkyczcxLU1QOXU2ZWlDdUJkRG9oRUl2c3lWWHo0NGR1Z3ZTTVR6UUQ5X2NlWWkyYXhaSW5GTzhNSWY0VFpPTVlvXzBwbE1MajFLallSUEFGdGpaR3pHbnVKN09aWEk0U3BTbDhpNW1RaA",
+     "feed": "gn-bway-debut"
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTRMaGZvcGo4QlVZaTNTLXRPNmMxRHVHRGpjQkJfTXJCaTdHUFAteS1GZnN3WXhNWnZhR01kV2JySVF6X3NWaGdFQms5ZWRsdHJXdFkyLXZPM2hVTnRNYXlOR18ydDloWk9yanpyc1hZYlB1andhOXJFaUh1ajUxU09qSGptb1lZM1RYSkN3dEEwVTk1NDNKRm5KaXZoOWhTVWU5YXBOWTRIY3BMbXBCblc3ZDU",
+     "feed": "gn-bway-debut"
+    },
+    {
+     "name": "News12 | Westchester",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV21QelJjRk1xU1NWaXU3a3ByRk13ZXk5ZURaa01ZTU1Ed0tkRnZvNFNxSDBxQzVKdk8zVFJYNFBwYlQtNVJLeklYZnh2QVBrTjBaanVwX2ZSVy1mTzVya1JMc29USEZLTlItal9XaWVPVEoya1NJWk5JZlBXTXp5SVhNMHF2cmN6N2d2clhmV0RVTEFoTVlKNTlWa3VLaTAzaFRRMFpEM3FneGVvSU5TUWd4a2w4SVgxWkpoMlFEbUo",
+     "feed": "gn-bway-debut"
+    },
+    {
+     "name": "News12 | Long Island",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZTFJSUhlTC1YQlNkZGV2WnFUclRPMWp0T0JIbmlwRldDUDM1a2V2dElLc2ZnNGVfWU10elFyeTdwSWhLeWctSmp1MU9RU1hjUGlVMl9lVUN6Yk44cnFYVnR2bWVQcl9KeVJnM3g4U1RGS3oxbTBGeXIzTG9Tb0lIY1kybEUxekVMZXFibWlZWF92bU5qbmFXUVdFejFIUlE1RHBvRVkyWXQ0SnZQV2lnNTY3SWRzSXF5b25DMWJmOA",
+     "feed": "gn-bway-debut"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "be9bdb5f7e",
    "priority": 2,
    "watched": [],
@@ -374,7 +425,7 @@
    "type": null,
    "show": null,
    "title": "How to capture Dolly Parton in a Broadway musical",
-   "quote": "Director Barlett Sher, producer Adam Speers and actors Carrie St. Louis and Katie Rose Clarke share their approach to “Dolly: A True Original Musical.”",
+   "quote": "Director Bartlett Sher, producer Adam Speers and actors Carrie St. Louis and Katie Rose Clarke share their approach to “Dolly: A True Original Musical.”",
    "quoteSource": "Broadway News",
    "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/2.-DOLLY-Katie-Rose-Clarke-as-Dolly-Parton.by-Matthew-Murphy-Evan-Zimmerman-for-MurphyMade.jpg",
    "imageCredit": "Broadway News",
@@ -432,52 +483,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "f42f884916",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-12-21T18:25:44+00:00",
-   "published": "2026-12-21T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "The Rocky Horror Show",
-   "title": "Margaret Cho Makes Broadway Debut in “The Rocky Horror Show”",
-   "quote": "",
-   "quoteSource": "News12 | Brooklyn",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Margaret Cho",
-     "knownFor": "The Listener",
-     "score": 32,
-     "qid": "Q257243"
-    }
-   ],
-   "sources": [
-    {
-     "name": "News12 | Brooklyn",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLV8tY2FnOXctYVA1N0d0NVF1YUlQMktHUk5WZ0FfWDhxWnJhMGtrVkQ4akh5VS05UUNqb2l1cTBhZ05yX2RERjlrbUczNy1FLVFGQlkyczcxLU1QOXU2ZWlDdUJkRG9oRUl2c3lWWHo0NGR1Z3ZTTVR6UUQ5X2NlWWkyYXhaSW5GTzhNSWY0VFpPTVlvXzBwbE1MajFLallSUEFGdGpaR3pHbnVKN09aWEk0U3BTbDhpNW1RaA",
-     "feed": "gn-bway-debut"
-    },
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTRMaGZvcGo4QlVZaTNTLXRPNmMxRHVHRGpjQkJfTXJCaTdHUFAteS1GZnN3WXhNWnZhR01kV2JySVF6X3NWaGdFQms5ZWRsdHJXdFkyLXZPM2hVTnRNYXlOR18ydDloWk9yanpyc1hZYlB1andhOXJFaUh1ajUxU09qSGptb1lZM1RYSkN3dEEwVTk1NDNKRm5KaXZoOWhTVWU5YXBOWTRIY3BMbXBCblc3ZDU",
-     "feed": "gn-bway-debut"
-    },
-    {
-     "name": "News12 | Bronx",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbk1rNl9VaGthel9UOXBPd3MtY0dabWZaUXAtVHdmMDF5TlNxQ0NkNC1aRTN5NEpmQmpyc3dtVkNzNnNOV3U3TUFHNjFGa2JzeWNrNkJZQkdMdGI3bGt4MU5Ob0RpeWdFdTRtWFR6cGtkUHdrRzNDRUc5T2lqQ1hzNGNob0hfRzVGZkJvem1xdWduX0RzN29WbVhsWE14aWpDcmtFcjRYLUdKcnQzelBSdy1Fek54SVZQ",
-     "feed": "gn-bway-debut"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "2a9262bf0d",
@@ -2571,37 +2576,30 @@
    "status": "published"
   },
   {
-   "id": "20ce507315",
-   "priority": 2,
+   "id": "d559ded244",
+   "priority": 3,
    "watched": [],
-   "firstSeen": "2026-12-05T00:52:35+00:00",
-   "published": "2026-12-05T00:52:35+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
+   "firstSeen": "2026-12-25T20:00:23+00:00",
+   "published": "2026-12-25T20:00:23+00:00",
+   "city": null,
+   "tier": null,
    "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Lisa Rinna and the Real Housewives get their stage husbands in Neil Simon's Rumors off-Broadway",
-   "quote": "",
-   "quoteSource": "Flicker Magazine",
-   "image": null,
-   "imageCredit": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Have Yourself a Merry Little Christmas",
+   "title": "The Surprisingly Sad Origins of 'Have Yourself a Merry Little Christmas'",
+   "quote": "In 1944, MGM debuted a new family classic for the ages. Centering on the Smith family of St.",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-a7b1369f0da211dc4ab75a0a5eaf2bc0.jpg",
+   "imageCredit": "BroadwayWorld",
    "imageWidth": 0,
    "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Lisa Rinna",
-     "knownFor": "actor, writer",
-     "score": 25,
-     "qid": "Q239576"
-    }
-   ],
+   "celebs": [],
    "sources": [
     {
-     "name": "Flicker Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc2xmOHlkWE5TTDdPUFROX0dSTmxnNlJZRXpFY2tRMC0xRUwwa1NPc2pPSTVpMUF2SWhOMGlqMkM5OHJqTXZyX0hOSElGcE1HRFR4U1pNVTRPLXJCU3lUNzMxTjg4aHM3UDFfQzlvWG1iNm8yT3VaeVJ5RlZpV3ViazRDUHZ3TGJLODYtcllYS3pMM1JUc1lJWTQxYUxrUnRlRlE",
-     "feed": "gn-offbway-casting"
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/The-Surprisingly-Sad-Origins-of-Have-Yourself-a-Merry-Little-Christmas-20261225",
+     "feed": "broadwayworld"
     }
    ],
    "status": "review"
@@ -2810,35 +2808,6 @@
    "status": "published"
   },
   {
-   "id": "a7c42f76c3",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-23T18:39:28+00:00",
-   "published": "2026-12-24T08:49:06+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "The Dog Show",
-   "title": "L Morgan Lee, Andréa Burns and More Join Off-Broadway’s ‘The Dog Show’",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41Ulg1cVlDOVZieC1kdVJYc1JXNFRtTDNXWXR6cWZuX2wyRXJfbmxGUGdNaDVaQ1dLdU9ycGlsd3FNV0RZWlh1bEFKeWVDV21Ba0pvWUszWFMyTXhUd191Zk9VNXlVWEhGa3U1R2ZqM08zemU1N2w0TzIxTUlEdw",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "16b0ae7519",
    "priority": 3,
    "watched": [],
@@ -2872,7 +2841,7 @@
    "priority": 3,
    "watched": [],
    "firstSeen": "2026-09-18T17:33:41+00:00",
-   "published": "2026-12-23T21:48:00+00:00",
+   "published": "2026-12-23T23:49:00+00:00",
    "city": "New York",
    "tier": "Off-Broadway",
    "venue": null,
@@ -2892,6 +2861,35 @@
      "name": "TicketNews",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0FfOWRsNjVsdWVUZ050VkkzbWx4dUR0OVotelpfcHQ2MjJaYUNBWjhGaFJjS0NsSTBUWlhvMUFfZHRHRkR0dWxFZGpqTXVyQUdFWUdkVlBoZHQ5UkJycXNGaXhlNkR1cWpIdHBsUlpDam9EU3hvN2N3Z3pXbnRFMU5QcXVxUWpBRkl1VWI5MW9DMXJ2eTJCVGI5dHp6cHhQRUlrUjA0ZzFwdUIxdVowU2RNTklGbm5yZDFINnZn",
      "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "7f2d8fd80c",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-25T14:03:02+00:00",
+   "published": "2026-12-23T21:24:32+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Dolly",
+   "title": "‘Dolly’ Musical Announces Broadway Leads Ahead of December Debut",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSG0xcm00VVZ0ME1lSnhvSVY0RUxjanJzZFFrN2NxM29jalB4cnlSTkJrT3RGaEE3T1J2R054dlRVckhpTmp3dEZBdV8zdllTeFptcDMxOWNEZnNfemV5N0xEejYzd2VqdVNxM0tybDRqdTJCTGNpZnlNREE1TC1id0d3YVlnLVMxWUQ5OXJ6WjRuWVZkZ1dmY200RE1XYk0",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "published"
@@ -2953,6 +2951,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "a7c42f76c3",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-23T18:39:28+00:00",
+   "published": "2026-12-23T18:39:17+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "The Dog Show",
+   "title": "L Morgan Lee, Andréa Burns and More Join Off-Broadway’s ‘The Dog Show’",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41Ulg1cVlDOVZieC1kdVJYc1JXNFRtTDNXWXR6cWZuX2wyRXJfbmxGUGdNaDVaQ1dLdU9ycGlsd3FNV0RZWlh1bEFKeWVDV21Ba0pvWUszWFMyTXhUd191Zk9VNXlVWEhGa3U1R2ZqM08zemU1N2w0TzIxTUlEdw",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "7acfc10f34",
@@ -3839,9 +3866,9 @@
    "tier": "Broadway",
    "venue": null,
    "placedBy": "words",
-   "type": "casting",
+   "type": null,
    "show": "Inter Alia",
-   "title": "Full Cast Set for Broadway’s ‘Inter Alia’",
+   "title": "Inside the careful construction of Broadway’s ‘Inter Alia’",
    "quote": "Playwright Suzie Miller, director Justin Martin, star Rosamund Pike and Jamie Glover reflect on the hot-button play.",
    "quoteSource": "Broadway News",
    "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/261119_InterAlia-253_F-1.jpg",
@@ -3851,17 +3878,12 @@
    "celebs": [],
    "sources": [
     {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xaVgxbnRVVEVNeFR6ZjZPYVZZckNGeTJDY1VYeVk0TzFadGN2ZkhRTnIxZWttUDdMakQtNThWRi1UOWhDLXhnZGs2WUlfbzNEU21Jc2p6WTB0YTFjYjBtYjlodmRZb01Dc1h3REVVdmZzem1ZVlgzQ2puNzNIdjQ",
-     "feed": "gn-bway-casting"
-    },
-    {
      "name": "Broadway News",
      "url": "https://www.broadwaynews.com/inside-the-careful-construction-of-broadways-inter-alia/",
      "feed": "broadway-news"
     }
    ],
-   "status": "published"
+   "status": "review"
   },
   {
    "id": "e8399573bb",
@@ -4328,6 +4350,35 @@
    "status": "review"
   },
   {
+   "id": "2082dbfc7d",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-21T16:49:26+00:00",
+   "published": "2026-12-21T16:53:51+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "extension",
+   "show": "Heated Rivalry",
+   "title": "‘Heated Rivalry’ Off-Broadway Musical Parody Announces New Cast for Extended Run",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cdmp3WndWZDJ0NzNvcEpVMFBlTVplNVJHYVhlRHQ4QzJYV2paNlMxbjlFS0pnQ3RyUmJ5OW94bjZPQkJNbXNvQmN0S2hOTTZYSkFIa2VhRWExa2pmTW9ibGVVdUw0bnlWbmwzNTgxTEhEYVRTMVVxS1lCMng",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "80b16767d4",
    "priority": 3,
    "watched": [],
@@ -4613,35 +4664,6 @@
      "name": "Broadway Shows",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHI1bXoyVHhzeGFRYnBsdThBZXBpUUN0SEo5bnpPWEZfNmhhT0U4V3duV2lxUnpCRTJjblZmVVlNNnN0OUJyeVFEVVUtTTQ2TXZxUndtYXIyZE9LcW42TFpaOFNwTjlEdTlhb0NxRDRNQ3RmcUVEME9pbHRXMUg5YjJiSQ",
      "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "2082dbfc7d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-21T16:49:26+00:00",
-   "published": "2026-12-21T05:30:55+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "extension",
-   "show": "Heated Rivalry",
-   "title": "‘Heated Rivalry’ Off-Broadway Musical Parody Announces New Cast for Extended Run",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cdmp3WndWZDJ0NzNvcEpVMFBlTVplNVJHYVhlRHQ4QzJYV2paNlMxbjlFS0pnQ3RyUmJ5OW94bjZPQkJNbXNvQmN0S2hOTTZYSkFIa2VhRWExa2pmTW9ibGVVdUw0bnlWbmwzNTgxTEhEYVRTMVVxS1lCMng",
-     "feed": "gn-bway-casting"
     }
    ],
    "status": "published"
@@ -6199,35 +6221,6 @@
    "status": "review"
   },
   {
-   "id": "a0fe0de265",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-16T09:26:00+00:00",
-   "published": "2026-12-16T14:26:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Cast and Creative Team Set for Petra Off-Broadway",
-   "quote": "",
-   "quoteSource": "Playbill",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaV9SX2FTWjBENEtxNmNJa2hRemJGaDlINXRVZldsWGhlU3YzQVZYZHZ2bE5zcmZPUU5SRHVLVUlLSVhDelNuZk1fOHFSa3VoT1g2U0VGbmdFRXdFLVNDM3VkaWVwX3lfU3h4cm41UEpjNklzM21YRk9QZTkwVG55NHZ1ZEdtZERPYjJXVkptc2twLTRKTU5nc1Y0ZUNmZDA",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "99399bde20",
    "priority": 3,
    "watched": [],
@@ -6459,6 +6452,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "a0fe0de265",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-16T09:26:00+00:00",
+   "published": "2026-12-16T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Cast and Creative Team Set for Petra Off-Broadway",
+   "quote": "",
+   "quoteSource": "Playbill",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaV9SX2FTWjBENEtxNmNJa2hRemJGaDlINXRVZldsWGhlU3YzQVZYZHZ2bE5zcmZPUU5SRHVLVUlLSVhDelNuZk1fOHFSa3VoT1g2U0VGbmdFRXdFLVNDM3VkaWVwX3lfU3h4cm41UEpjNklzM21YRk9QZTkwVG55NHZ1ZEdtZERPYjJXVkptc2twLTRKTU5nc1Y0ZUNmZDA",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "a460a3442a",
@@ -8799,35 +8821,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "7f2d8fd80c",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-25T14:03:02+00:00",
-   "published": "2026-12-11T12:53:36+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": "Dolly",
-   "title": "‘Dolly’ Musical Announces Broadway Leads Ahead of December Debut",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSG0xcm00VVZ0ME1lSnhvSVY0RUxjanJzZFFrN2NxM29jalB4cnlSTkJrT3RGaEE3T1J2R054dlRVckhpTmp3dEZBdV8zdllTeFptcDMxOWNEZnNfemV5N0xEejYzd2VqdVNxM0tybDRqdTJCTGNpZnlNREE1TC1id0d3YVlnLVMxWUQ5OXJ6WjRuWVZkZ1dmY200RE1XYk0",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "98bf85f3e4",
@@ -12246,35 +12239,6 @@
     }
    ],
    "status": "published"
-  },
-  {
-   "id": "43d432e0a2",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-03T20:38:34+00:00",
-   "published": "2026-12-03T20:38:34+00:00",
-   "city": "Chicago",
-   "tier": "Chicago major",
-   "venue": "Studebaker Theater",
-   "placedBy": "venue",
-   "type": null,
-   "show": null,
-   "title": "The Importance of Being Earnest is delightful, but tame at the Studebaker",
-   "quote": "",
-   "quoteSource": "Chicago Onstage",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Chicago Onstage",
-     "url": "https://chicagoonstage.com/the-importance-of-being-earnest-is-delightful-but-tame-at-the-studebaker/",
-     "feed": "chicago-onstage"
-    }
-   ],
-   "status": "review"
   }
  ]
 }
