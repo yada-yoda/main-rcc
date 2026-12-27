@@ -110,6 +110,42 @@
    "status": "review"
   },
   {
+   "id": "ef732584ea",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-11-25T20:24:05+00:00",
+   "published": "2026-12-23T22:10:51+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "Music Box Theatre",
+   "placedBy": "venue",
+   "type": "casting",
+   "show": "Inter Alia",
+   "title": "Rosamund Pike Makes Broadway Debut In Suzie Miller’s ‘Inter Alia’ At Music Box Theatre",
+   "quote": "",
+   "quoteSource": "That Eric Alper",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Rosamund Pike",
+     "knownFor": "British actress",
+     "score": 76,
+     "qid": "Q230004"
+    }
+   ],
+   "sources": [
+    {
+     "name": "That Eric Alper",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVc5SkJvZ3dwZktTZGN1U1JUVzd5SWNodXFHdU9wSW5xMkFHTDV1ZFpMTk9PRU9yLWh2TEZEV1FweF9EVVV4TlJnYmM1d3F0U2w5ZFVUb3VpcXk4MWtVYnhyR0VHbml3WTFNcGVkM0xyZkh4ZF82OVJUaThvelhkcVlrNEU4VVNsOFloOXJCeGlVU0Rfd0tNWnQycjBqa1ZwVnlwV2M2Tm5UQzNPRldNek9IN3B1eEd1dGdOeDlsRF9HQTQ",
+     "feed": "gn-bway-debut"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "ac7ffd25d3",
    "priority": 2,
    "watched": [],
@@ -267,7 +303,7 @@
    "show": "The Rocky Horror Show",
    "title": "Margaret Cho Makes Broadway Debut in “The Rocky Horror Show”",
    "quote": "",
-   "quoteSource": "News12 | Brooklyn",
+   "quoteSource": "News12 | Westchester",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -282,23 +318,13 @@
    ],
    "sources": [
     {
-     "name": "News12 | Brooklyn",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLV8tY2FnOXctYVA1N0d0NVF1YUlQMktHUk5WZ0FfWDhxWnJhMGtrVkQ4akh5VS05UUNqb2l1cTBhZ05yX2RERjlrbUczNy1FLVFGQlkyczcxLU1QOXU2ZWlDdUJkRG9oRUl2c3lWWHo0NGR1Z3ZTTVR6UUQ5X2NlWWkyYXhaSW5GTzhNSWY0VFpPTVlvXzBwbE1MajFLallSUEFGdGpaR3pHbnVKN09aWEk0U3BTbDhpNW1RaA",
-     "feed": "gn-bway-debut"
-    },
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTRMaGZvcGo4QlVZaTNTLXRPNmMxRHVHRGpjQkJfTXJCaTdHUFAteS1GZnN3WXhNWnZhR01kV2JySVF6X3NWaGdFQms5ZWRsdHJXdFkyLXZPM2hVTnRNYXlOR18ydDloWk9yanpyc1hZYlB1andhOXJFaUh1ajUxU09qSGptb1lZM1RYSkN3dEEwVTk1NDNKRm5KaXZoOWhTVWU5YXBOWTRIY3BMbXBCblc3ZDU",
-     "feed": "gn-bway-debut"
-    },
-    {
      "name": "News12 | Westchester",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV21QelJjRk1xU1NWaXU3a3ByRk13ZXk5ZURaa01ZTU1Ed0tkRnZvNFNxSDBxQzVKdk8zVFJYNFBwYlQtNVJLeklYZnh2QVBrTjBaanVwX2ZSVy1mTzVya1JMc29USEZLTlItal9XaWVPVEoya1NJWk5JZlBXTXp5SVhNMHF2cmN6N2d2clhmV0RVTEFoTVlKNTlWa3VLaTAzaFRRMFpEM3FneGVvSU5TUWd4a2w4SVgxWkpoMlFEbUo",
      "feed": "gn-bway-debut"
     },
     {
-     "name": "News12 | Long Island",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZTFJSUhlTC1YQlNkZGV2WnFUclRPMWp0T0JIbmlwRldDUDM1a2V2dElLc2ZnNGVfWU10elFyeTdwSWhLeWctSmp1MU9RU1hjUGlVMl9lVUN6Yk44cnFYVnR2bWVQcl9KeVJnM3g4U1RGS3oxbTBGeXIzTG9Tb0lIY1kybEUxekVMZXFibWlZWF92bU5qbmFXUVdFejFIUlE1RHBvRVkyWXQ0SnZQV2lnNTY3SWRzSXF5b25DMWJmOA",
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTRMaGZvcGo4QlVZaTNTLXRPNmMxRHVHRGpjQkJfTXJCaTdHUFAteS1GZnN3WXhNWnZhR01kV2JySVF6X3NWaGdFQms5ZWRsdHJXdFkyLXZPM2hVTnRNYXlOR18ydDloWk9yanpyc1hZYlB1andhOXJFaUh1ajUxU09qSGptb1lZM1RYSkN3dEEwVTk1NDNKRm5KaXZoOWhTVWU5YXBOWTRIY3BMbXBCblc3ZDU",
      "feed": "gn-bway-debut"
     }
    ],
@@ -1571,47 +1597,6 @@
    "status": "review"
   },
   {
-   "id": "ad3ea1197c",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-12-15T19:28:20+00:00",
-   "published": "2026-12-15T19:30:07+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Purple Rain",
-   "title": "Broadway’s ‘Purple Rain’ casts The Revolution alongside Jordan Fisher",
-   "quote": "",
-   "quoteSource": "Broadway News",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Jordan Fisher",
-     "knownFor": "American singer and actor",
-     "score": 28,
-     "qid": "Q19955856"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnlhV3pwWmpjTFU0RzdFbmtIaXFralhCNlpWaDI2SVJhcmRGcGtaaE1BWlptY3J0RVBRU3doQzl6cVVSQkFyU3VKVmRpUGZVWGlNeF8wVWNUZURUWWJGaFZaWnBSWXRiNVlLeldSQXZ4VV84NkViNFVQcTNxZ21LM043N2hYNkZvTE9zNlZQdzE4X011dGhMaHctZ1g",
-     "feed": "gn-bway-casting"
-    },
-    {
-     "name": "The Source Magazine",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc0s3dVZzbmphbV94X3ZONzdmZlhfZ3ptanhuSVhLX3hJdWhNLWMtM05ndUlQaS1pdXBEOUVEZzlwaG9LOENYSGVIeTAxa2MxZW90ZUFxRWpmT3ZmVkJHSEtDY1JUQVRoQ09vSHotOC1IdzhIRkliS1V4NlVOMlFzeFFjY0M",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "2185b3ccff",
    "priority": 2,
    "watched": [],
@@ -1793,6 +1778,42 @@
      "name": "Playbill",
      "url": "https://playbill.com/article/the-great-days-of-bowen-yang-oh-mary",
      "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "ad3ea1197c",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-15T19:28:20+00:00",
+   "published": "2026-12-15T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Purple Rain",
+   "title": "‘Purple Rain’ on Broadway casts The Revolution opposite Jordan Fisher as the new Prince",
+   "quote": "",
+   "quoteSource": "Gold Derby",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Jordan Fisher",
+     "knownFor": "American singer and actor",
+     "score": 28,
+     "qid": "Q19955856"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Gold Derby",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3hGTVdOQVo1RTBOQ0E4RnBXMGNMT3poMU5VSGVRTnFTRW9YMHJ2d0ppM1g4Zmg2UDJXTzNvdHR3aGNoc2cybXI4WlpFcFh4MEhBWklCVjhaLWExOGNMcnNyYXU0eXZTcmJUTDRsZ3BFbE9vQVlVU0dZSXM1S2J2R2NFNWhmSVVWX0ZnNjhsQWgwTmhWV2JhLTREUkdzX1c0bDdqdS1iQnM2QQ",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -2566,50 +2587,91 @@
    "status": "review"
   },
   {
-   "id": "ef732584ea",
-   "priority": 2,
+   "id": "f99523cc98",
+   "priority": 3,
    "watched": [],
-   "firstSeen": "2026-11-25T20:24:05+00:00",
-   "published": "2026-12-05T08:00:00+00:00",
+   "firstSeen": "2026-12-27T17:15:00+00:00",
+   "published": "2026-12-27T17:15:00+00:00",
    "city": "New York",
    "tier": "Broadway",
-   "venue": "Music Box Theatre",
-   "placedBy": "venue",
-   "type": "casting",
-   "show": "Inter Alia",
-   "title": "Rosamund Pike Makes Broadway Debut In Suzie Miller’s ‘Inter Alia’ At Music Box Theatre",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Deadline’s Top 10 Broadway Breakout Performances Of 2026",
+   "quote": "Every year on Broadway sees the steady influx of Hollywood names and, increasingly, reality stars, but that most Broadway of all performers — the newcomer or the under-the-radar or the former understudy or the bit-part television extra — who transforms him- or herself into a bona fide singular sensation right before o…",
+   "quoteSource": "Deadline",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/2026-A-Look-Back-Broadyway.jpg",
+   "imageCredit": "Deadline",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://deadline.com/2026/12/broadway-breakout-performances-2026-1237253659/",
+     "feed": "deadline-theater"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "0c33549513",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-27T12:00:22+00:00",
+   "published": "2026-12-27T12:00:22+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": null,
+   "title": "Play BroadwayWorld's Sunday Crossword: December 27, 2026",
+   "quote": "This week's puzzle looks back over a busy December in the theatre world. Sixteen answers fill the 15x15 grid: six people, two shows, two venues and three theatre terms, with three more answers filling out the grid.If you read our coverage this week, you will find plenty of familiar ground.",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/logo-300-preview.png",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Play-BroadwayWorlds-Sunday-Crossword-December-27-2026-20261227",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "40f18c3abd",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-27T09:35:00+00:00",
+   "published": "2026-12-27T09:35:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Musicals in the pipeline: the new shows that could reach Broadway",
    "quote": "",
-   "quoteSource": "That Eric Alper",
+   "quoteSource": "News",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
    "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Rosamund Pike",
-     "knownFor": "British actress",
-     "score": 76,
-     "qid": "Q230004"
-    }
-   ],
+   "celebs": [],
    "sources": [
     {
-     "name": "That Eric Alper",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVc5SkJvZ3dwZktTZGN1U1JUVzd5SWNodXFHdU9wSW5xMkFHTDV1ZFpMTk9PRU9yLWh2TEZEV1FweF9EVVV4TlJnYmM1d3F0U2w5ZFVUb3VpcXk4MWtVYnhyR0VHbml3WTFNcGVkM0xyZkh4ZF82OVJUaThvelhkcVlrNEU4VVNsOFloOXJCeGlVU0Rfd0tNWnQycjBqa1ZwVnlwV2M2Tm5UQzNPRldNek9IN3B1eEd1dGdOeDlsRF9HQTQ",
-     "feed": "gn-bway-debut"
-    },
-    {
-     "name": "Spectrum News NY1",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2xxZTFydl9LTDEyQ2I5Tk1tLUJGdC1uaW96bzZUVnhjYjI5djB3UDlaV2U4UUFnU3VYQ2dpTW52UGlZZTFJcFRYRUdiY1NxUGwtN0dZUUFHclFyZTZHREV0VzFBS1BCWHdhYmZXcTgtTHlEWFkzelJXM3V4NTU1ZlN5RXpWdDdKX3p5eDB3TnJRNzlrX3p5ZThxdlo1QTgxbTNVejlXWmdtTnJzamdJ",
-     "feed": "gn-bway-debut"
-    },
-    {
-     "name": "Spectrum News",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeWIyR1VWUFI4VzFpTl9pZloxQWVzMVg0Y3cyNWxrNl9SZk03VXN5OGMtalNIallLNVhCTGh4Qkw3MjBIMHVYOHVVY2pWLXBZZkZFaWd3WXU0Tzk5NUtOcGZBdU5KX1pXdDNtbnlId1NwakEyd1ZqeHAyX2ZiVmRYeVBOWTJEdERKeUF5OTNJc3VIWk5wS2FwZVJZQnc3MVpVWjh6ZXNVc01nWVBnSFVrR1BIdmdYSHB5",
-     "feed": "gn-bway-debut"
+     "name": "News",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oaFBRU0xYRlBab202WWFrbXBwN1A0emNpLTlCelFFZTlKQ0xRcFhjRFE1c1U5WG9lcTYycDFFSXlydTNRQ3FwdExYbl9ZWGprdkhJWnByd3hjeDJWS2pCSHp2dHNxeDM2WWs3NkZXXzB1UXpSakhv",
+     "feed": "gn-bway-casting"
     }
    ],
-   "status": "published"
+   "status": "review"
   },
   {
    "id": "e4da5f9c14",
@@ -2873,6 +2935,35 @@
    "status": "published"
   },
   {
+   "id": "1ae769c23b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-10-20T03:37:10+00:00",
+   "published": "2026-12-24T06:45:55+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Spring Awakening",
+   "title": "‘Spring Awakening’ Revival Reveals Complete Off-Broadway Cast",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3R2WnRZd2hRdmF3UW9OY3dTZ1cwNlF6Ykx0UjRXOFo4cXBhOEpXQlRkR0hkY2F3QmN2a3Bsd2tzMXY1a1c5Y05IMFVYWHJybFE1MnZ5NElVN1hzTmRMalZYUmpwOWxHZ0Rwa2t2R1oyaHFqdDdMOEpnc2lES1cwOHptV2NSREFMX0tTX0k0R1dVX3E2MU0tdUZLWQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "16b0ae7519",
    "priority": 3,
    "watched": [],
@@ -3045,35 +3136,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "1ae769c23b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-10-20T03:37:10+00:00",
-   "published": "2026-12-23T17:18:34+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": "Spring Awakening",
-   "title": "‘Spring Awakening’ Revival Reveals Complete Off-Broadway Cast",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3R2WnRZd2hRdmF3UW9OY3dTZ1cwNlF6Ykx0UjRXOFo4cXBhOEpXQlRkR0hkY2F3QmN2a3Bsd2tzMXY1a1c5Y05IMFVYWHJybFE1MnZ5NElVN1hzTmRMalZYUmpwOWxHZ0Rwa2t2R1oyaHFqdDdMOEpnc2lES1cwOHptV2NSREFMX0tTX0k0R1dVX3E2MU0tdUZLWQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "a501ef7932",
@@ -7432,7 +7494,7 @@
    "tier": "Broadway",
    "venue": null,
    "placedBy": "words",
-   "type": "new production",
+   "type": null,
    "show": "Buena Vista Social Club",
    "title": "‘Buena Vista Social Club’ Hits Rare Broadway Milestone: Profitability",
    "quote": "The musical, which opened in 2025, has just one more month left in its Broadway run, but it will live on in touring productions.",
@@ -7447,14 +7509,9 @@
      "name": "The New York Times",
      "url": "https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html",
      "feed": "nyt-theater"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://deadline.com/2026/12/buena-vista-social-club-broadway-recoups-1237250578/",
-     "feed": "deadline-theater"
     }
    ],
-   "status": "published"
+   "status": "review"
   },
   {
    "id": "58c3c68ac9",
@@ -7742,35 +7799,6 @@
      "name": "Broadway News",
      "url": "https://www.broadwaynews.com/broadway-itinerary-week-of-12-14-2/",
      "feed": "broadway-news"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "77cec18500",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-14T18:45:49+00:00",
-   "published": "2026-12-14T18:45:49+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Paint My Eyes",
-   "title": "Ephraim Birney & More to Star in World Premiere of PAINT MY EYES in February",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdTlzVzZKUFJLRmwxVHB1eUYtRUMtVUVPUGhuMWhHY21Dd3VfSDR1NjBWY24zNDUyd2VwZW9IaTduaEtHbFhEUG16a1ZUU0R6cnBEXzR5OHdiaElGamNkcVY3WVNoZ1hUalF0elh6Z25fRTNxNFlscHNEdFhKbjhSaTBtcnZVUkc4UVFWYnZyRHY2TVc3Q0JKZjA1QmQ1RVlvT0hnbEk3MjJReS01QUEzamRnZWhYandxeGE1NjJnRlNUQ2dXalZuOTgwVmhxZDA",
-     "feed": "gn-to-star"
     }
    ],
    "status": "review"
@@ -8269,6 +8297,35 @@
      "name": "Playbill",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTmdzaUd1SmJzM0lSay10S19IdE81QkNVUi1rVlh1a3ZUQnpNTWNDYWhXRlhTUTViQ1lnWFkyTDRNRmlycEVRNGVjbnpWNk5UUHdaLUdjbkRkalBqVEZMTmV4c3g3QTB1aS1kUGVlRUkzQ29waUpYMnlGX2xZbUkzbzBSbzlTdVBZM3l5aWxPdXF2YmtXeVdCVE5RN0pzLWw5Q1hLNkN3QmdadXc",
      "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "77cec18500",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-14T18:45:49+00:00",
+   "published": "2026-12-14T08:00:00+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": "Paint My Eyes",
+   "title": "Ephraim Birney & More to Star in World Premiere of PAINT MY EYES in February",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdTlzVzZKUFJLRmwxVHB1eUYtRUMtVUVPUGhuMWhHY21Dd3VfSDR1NjBWY24zNDUyd2VwZW9IaTduaEtHbFhEUG16a1ZUU0R6cnBEXzR5OHdiaElGamNkcVY3WVNoZ1hUalF0elh6Z25fRTNxNFlscHNEdFhKbjhSaTBtcnZVUkc4UVFWYnZyRHY2TVc3Q0JKZjA1QmQ1RVlvT0hnbEk3MjJReS01QUEzamRnZWhYandxeGE1NjJnRlNUQ2dXalZuOTgwVmhxZDA",
+     "feed": "gn-to-star"
     }
    ],
    "status": "review"
@@ -11793,6 +11850,35 @@
    "status": "review"
   },
   {
+   "id": "494b8c14c6",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-07T20:50:40+00:00",
+   "published": "2026-12-07T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": null,
+   "title": "Has Stunt Casting On Broadway Gone Too Far? Whitney Leavitt Fires Back",
+   "quote": "",
+   "quoteSource": "Yahoo",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3VQclNPZjF5UTA5WXlwR3Q2cl95eF83M0NBZ0FwQTE0bFNtaDRST05rYldDQlN4VjVTUno5THlZMXBxZFBQUTAyblRTbGZoVHZTU1ZzUFlwRFJxSmJtZm0ta21HZ0NfYlp2VXNvMUxlb1pQMzQ4RnI0X21KcWpfaC1yTFJlaVc3OUZoMmFWVnJpajFoQjRQNmM2clhaUzhkWS1R",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "9c5a8ef8a6",
    "priority": 3,
    "watched": [],
@@ -11895,35 +11981,6 @@
    "status": "published"
   },
   {
-   "id": "494b8c14c6",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-07T20:50:40+00:00",
-   "published": "2026-12-07T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": null,
-   "title": "Has Stunt Casting On Broadway Gone Too Far? Whitney Leavitt Fires Back",
-   "quote": "",
-   "quoteSource": "Yahoo",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3VQclNPZjF5UTA5WXlwR3Q2cl95eF83M0NBZ0FwQTE0bFNtaDRST05rYldDQlN4VjVTUno5THlZMXBxZFBQUTAyblRTbGZoVHZTU1ZzUFlwRFJxSmJtZm0ta21HZ0NfYlp2VXNvMUxlb1pQMzQ4RnI0X21KcWpfaC1yTFJlaVc3OUZoMmFWVnJpajFoQjRQNmM2clhaUzhkWS1R",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "0fb04ec801",
    "priority": 3,
    "watched": [],
@@ -11982,122 +12039,6 @@
    "status": "review"
   },
   {
-   "id": "b3886b82bc",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-06T16:57:15+00:00",
-   "published": "2026-12-06T16:57:16+00:00",
-   "city": "Chicago",
-   "tier": "Chicago major",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": null,
-   "title": "Amanda Kloots Thinks Returning to Broadway Would Be Healing; Wants to Star in Chicago",
-   "quote": "",
-   "quoteSource": "IMDb",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43V2swSUUzQzdSXy1tRE9pWUZMSWVRMk1HVHZ1TW9ZR3M5dDJjTzdXaHJvV09abWtnSWtKSWdEY1ZtZi00cENzNFJIcHJRZw",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "421e2b7048",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-06T15:30:05+00:00",
-   "published": "2026-12-06T15:30:05+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "casting",
-   "show": "Mamma Mia",
-   "title": "Amanda Seyfried Sings ‘Mamma Mia’ And Pitches A Third Film On SNL",
-   "quote": "Amanda Seyfried brought ABBA to Studio 8H during her Saturday Night Live hosting debut on Saturday, December 5. In her opening monologue, the actress said she hoped to make a third Mamma Mia!",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-24b155caad272520169fa9b971b7d05c.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Amanda-Seyfried-Sings-Mamma-Mia-And-Pitches-A-Third-Film-On-SNL-20261206",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "5c56a7c3bc",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-06T12:00:24+00:00",
-   "published": "2026-12-06T12:00:24+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Play BroadwayWorld's Sunday Crossword: December 6, 2026",
-   "quote": "This week's BroadwayWorld Crossword is up, and it rewards anyone who read the news closely. There are 15 answers in a 15x14 grid, and every clue comes from the week's theatre headlines.Eight of the answers are people.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/logo-300-preview.png",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Play-BroadwayWorlds-Sunday-Crossword-December-6-2026-20261206",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "65eb5eff0d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-04T19:02:00+00:00",
-   "published": "2026-12-06T11:48:25+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Southwest Defied Gravity With Wicked Cast",
-   "title": "SOUTHWEST DEFIED GRAVITY WITH WICKED CAST, BRINGING BROADWAY TO 35,000 FEET FOR LIVE AT 35®",
-   "quote": "",
-   "quoteSource": "Breaking Travel News",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Breaking Travel News",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlnTF84a084NF92bl84V3ZtQVBWY1NfVTJscU9iY3NzYVdGckRoeTVmTDFRUjFTZ1ljMTRpUlg3TVllZHRVMDdiMkNRNzFBc2ZEc2FXOGpFUjg2R3Vockc3X3NJdFNMcTBnU1hjU2poMTVZNE9iQlZtVHd1LWNtcGtBR3dUSEJ4emdLeWg5dXJfdzdiUy05RXFZdllzMFRqS1EyWlRMNVdTdHNhTDBlZEp1bW5HV05WMUNXUXY4VW5vUQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "334f8adc0f",
    "priority": 3,
    "watched": [],
@@ -12125,35 +12066,6 @@
     }
    ],
    "status": "published"
-  },
-  {
-   "id": "0bc9d31136",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-06T07:52:35+00:00",
-   "published": "2026-12-06T07:52:35+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Broadway Holocaust play cast members back Israel boycotts",
-   "quote": "",
-   "quoteSource": "Israel Hayom",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Israel Hayom",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTmdsMy01ZXFGaF9hSTJhVm5QaDlUeVFDRnlXRGQ3dUpILVdDdjhiUUtCTDBueGhZbFlydHRjSjZ5MWFaS0VUb25NV3ZWTGxlRmdTTmltZENidU4wdHlTWTZJT3JveFBfcHl1RzNWLVpKVFUyNGxnU0ZTd0g3WFcxZWU0bTMtOEE",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
   }
  ]
 }
