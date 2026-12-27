@@ -2,6 +2,42 @@
  "version": "0.1.0",
  "stories": [
   {
+   "id": "9746464e02",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-26T23:55:39+00:00",
+   "published": "2026-12-26T23:55:39+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Ed Sullivan Theater Could Return To Broadway Or Become Live Music Venue",
+   "quote": "The historic Ed Sullivan Theater could soon return to its Broadway roots. According to the New York Post, CBS parent company Paramount Skydance is reportedly weighing several options for the future of the iconic Manhattan venue following the conclusion of The Late Show with Stephen Colbert in May 2026.Among the possib…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-e26371bb51c1f20a0c6c6c9a7edb9603.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Ed Sullivan",
+     "knownFor": "American television host (1901-1974)",
+     "score": 46,
+     "qid": "Q83807"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/Ed-Sullivan-Theater-Could-Return-To-Broadway-Or-Become-Live-Music-Venue-20261226",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "47f1b11cc5",
    "priority": 2,
    "watched": [],
@@ -2576,6 +2612,35 @@
    "status": "published"
   },
   {
+   "id": "e4da5f9c14",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-26T21:25:26+00:00",
+   "published": "2026-12-26T21:25:26+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "new production",
+   "show": "Hamilton",
+   "title": "HAMILTON China And Hong Kong Performances Canceled After Required Approvals Not Secured",
+   "quote": "The international world tour of Hamilton has encountered an unexpected setback, as the production has been informed by its local partners in China that the government approvals required to move forward with its planned performances have not been secured.As a result, the previously confirmed engagements in Shanghai, Be…",
+   "quoteSource": "BroadwayWorld",
+   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-cee990985d6bc83ae05f3f76804e1aa4.jpg",
+   "imageCredit": "BroadwayWorld",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/article/HAMILTON-China-And-Hong-Kong-Performances-Canceled-After-Required-Approvals-Not-Secured-20261226",
+     "feed": "broadwayworld"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "d559ded244",
    "priority": 3,
    "watched": [],
@@ -2808,93 +2873,6 @@
    "status": "published"
   },
   {
-   "id": "7616a02da5",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-10-23T14:16:47+00:00",
-   "published": "2026-12-24T08:52:04+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": "Galileo",
-   "title": "‘Galileo’ Announces Full Broadway Cast Ahead of November Opening",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3dQWFRHT0EzS0kyeGZKTE1Ic3hlZXZrYXNsUko5S2tjdXdOVXNnaHFfWV9pVlJNa2dNbUFqYjVEWnJQR2l0ajFtdjRidFdFRWR5V1RrWjhWbS1iVDJPVDF5cWR4UU5IUkxWN3RoVERDbDVIWDM0a3FCUjVkal9QUkdYN3NaX1dTMTVtZFk0WmdUWkZsdVFXTC1iTk9aM3c",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "7f2d8fd80c",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-11-25T14:03:02+00:00",
-   "published": "2026-12-24T04:36:55+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": "Dolly",
-   "title": "‘Dolly’ Musical Announces Broadway Leads Ahead of December Debut",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSG0xcm00VVZ0ME1lSnhvSVY0RUxjanJzZFFrN2NxM29jalB4cnlSTkJrT3RGaEE3T1J2R054dlRVckhpTmp3dEZBdV8zdllTeFptcDMxOWNEZnNfemV5N0xEejYzd2VqdVNxM0tybDRqdTJCTGNpZnlNREE1TC1id0d3YVlnLVMxWUQ5OXJ6WjRuWVZkZ1dmY200RE1XYk0",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "1ae769c23b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-10-20T03:37:10+00:00",
-   "published": "2026-12-24T04:12:56+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": "Spring Awakening",
-   "title": "‘Spring Awakening’ Revival Reveals Complete Off-Broadway Cast",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3R2WnRZd2hRdmF3UW9OY3dTZ1cwNlF6Ykx0UjRXOFo4cXBhOEpXQlRkR0hkY2F3QmN2a3Bsd2tzMXY1a1c5Y05IMFVYWHJybFE1MnZ5NElVN1hzTmRMalZYUmpwOWxHZ0Rwa2t2R1oyaHFqdDdMOEpnc2lES1cwOHptV2NSREFMX0tTX0k0R1dVX3E2MU0tdUZLWQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "16b0ae7519",
    "priority": 3,
    "watched": [],
@@ -2982,6 +2960,64 @@
    "status": "published"
   },
   {
+   "id": "7f2d8fd80c",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-11-25T14:03:02+00:00",
+   "published": "2026-12-23T18:51:17+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Dolly",
+   "title": "‘Dolly’ Musical Announces Broadway Leads Ahead of December Debut",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSG0xcm00VVZ0ME1lSnhvSVY0RUxjanJzZFFrN2NxM29jalB4cnlSTkJrT3RGaEE3T1J2R054dlRVckhpTmp3dEZBdV8zdllTeFptcDMxOWNEZnNfemV5N0xEejYzd2VqdVNxM0tybDRqdTJCTGNpZnlNREE1TC1id0d3YVlnLVMxWUQ5OXJ6WjRuWVZkZ1dmY200RE1XYk0",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "7616a02da5",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-10-23T14:16:47+00:00",
+   "published": "2026-12-23T18:29:39+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Galileo",
+   "title": "‘Galileo’ Announces Full Broadway Cast Ahead of November Opening",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3dQWFRHT0EzS0kyeGZKTE1Ic3hlZXZrYXNsUko5S2tjdXdOVXNnaHFfWV9pVlJNa2dNbUFqYjVEWnJQR2l0ajFtdjRidFdFRWR5V1RrWjhWbS1iVDJPVDF5cWR4UU5IUkxWN3RoVERDbDVIWDM0a3FCUjVkal9QUkdYN3NaX1dTMTVtZFk0WmdUWkZsdVFXTC1iTk9aM3c",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "7acfc10f34",
    "priority": 3,
    "watched": [],
@@ -3009,6 +3045,35 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "1ae769c23b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-10-20T03:37:10+00:00",
+   "published": "2026-12-23T17:18:34+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Spring Awakening",
+   "title": "‘Spring Awakening’ Revival Reveals Complete Off-Broadway Cast",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3R2WnRZd2hRdmF3UW9OY3dTZ1cwNlF6Ykx0UjRXOFo4cXBhOEpXQlRkR0hkY2F3QmN2a3Bsd2tzMXY1a1c5Y05IMFVYWHJybFE1MnZ5NElVN1hzTmRMalZYUmpwOWxHZ0Rwa2t2R1oyaHFqdDdMOEpnc2lES1cwOHptV2NSREFMX0tTX0k0R1dVX3E2MU0tdUZLWQ",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "a501ef7932",
@@ -6923,35 +6988,6 @@
    "status": "published"
   },
   {
-   "id": "0e16acf6a4",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-15T17:37:21+00:00",
-   "published": "2026-12-15T17:37:21+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Petra",
-   "title": "'Petra' sets Off-Broadway cast and creative team",
-   "quote": "",
-   "quoteSource": "New York Theatre Guide",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFRneFdPSXowWTdQNlJZUWJMckRvckpkZXBGTERKSTZVb2sxRHN2ZDFSN2JWVUpvMlA0X1p6NjJpT1o2MFRYOEo2VTd5S1VzRzJGM1FNc1lXWWo1WmpEdUVsbjlBbFlKelQwUWJJYUdYYjNYeGxBbTZIVzEwM1JiV1FVR3lmVm1mU0M1Zk5sNmU0dTBuMlFyY3RJWjE2cDM3Tnc",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "e83e6e9003",
    "priority": 3,
    "watched": [],
@@ -7477,6 +7513,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "0e16acf6a4",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-15T17:37:21+00:00",
+   "published": "2026-12-15T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Petra",
+   "title": "'Petra' sets Off-Broadway cast and creative team",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFRneFdPSXowWTdQNlJZUWJMckRvckpkZXBGTERKSTZVb2sxRHN2ZDFSN2JWVUpvMlA0X1p6NjJpT1o2MFRYOEo2VTd5S1VzRzJGM1FNc1lXWWo1WmpEdUVsbjlBbFlKelQwUWJJYUdYYjNYeGxBbTZIVzEwM1JiV1FVR3lmVm1mU0M1Zk5sNmU0dTBuMlFyY3RJWjE2cDM3Tnc",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "8762ba77fd",
@@ -12086,35 +12151,6 @@
      "name": "Israel Hayom",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTmdsMy01ZXFGaF9hSTJhVm5QaDlUeVFDRnlXRGQ3dUpILVdDdjhiUUtCTDBueGhZbFlydHRjSjZ5MWFaS0VUb25NV3ZWTGxlRmdTTmltZENidU4wdHlTWTZJT3JveFBfcHl1RzNWLVpKVFUyNGxnU0ZTd0g3WFcxZWU0bTMtOEE",
      "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "45823ccb9e",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-04T21:30:47+00:00",
-   "published": "2026-12-04T21:30:47+00:00",
-   "city": "Chicago",
-   "tier": "Chicago major",
-   "venue": "Goodman Theatre",
-   "placedBy": "venue",
-   "type": null,
-   "show": null,
-   "title": "Two ways of looking at Ebenezer Scrooge",
-   "quote": "Michael Moreland Milligan (center) and the ensemble of A Christmas Carol , adapted and directed by Trent Stork at Paramount Theatre in Aurora \" data-large-file=\"https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/PT_CAROL_111726-81_credit-Boris-Martin-scaled-e1796418741255.jpg?fit=780%2C486&ssl=1\" /> A Chri…",
-   "quoteSource": "Chicago Reader",
-   "image": "https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/PT_CAROL_111726-81_credit-Boris-Martin-scaled-e1796418741255.jpg?fit=1024%2C638&ssl=1",
-   "imageCredit": "Chicago Reader",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Chicago Reader",
-     "url": "https://chicagoreader.com/performing-arts/theater/theater-review/christmas-carol-goodman-theatre-paramount-theatre-2026/",
-     "feed": "chicago-reader"
     }
    ],
    "status": "review"
