@@ -5318,74 +5318,6 @@
    "status": "review"
   },
   {
-   "id": "766e316d65",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-18T10:43:00+00:00",
-   "published": "2026-12-18T15:43:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "William Jackson Harper, Moses Ingram, More Cast in Welcome Table Off-Broadway",
-   "quote": "",
-   "quoteSource": "Playbill",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Playbill",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHI4WEpxcGpnMDlrV2RWdEtYck93VmxaZkFuaW5CLXBTSlZxTlEtQ1BNMzAxRTY0VU1VcUNPWno2eThfRnNMeWl2dXEzWFpOV0JsZ2FpX1RJSEplSWh3Y2ZFcnRNTTFEdXVKLWJpckVSSi0tRHE1STg4eGJnVzIxcDRFcU5WdGlHY25aVkJXVVBFckhGR2RqUjVoVFVRcklCdmVmTVlkdU4zMUk0",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "3587a4c426",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-18T15:00:00+00:00",
-   "published": "2026-12-18T15:00:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Welcome Table",
-   "title": "William Jackson Harper, Moses Ingram to Star in Off-Broadway’s ‘Welcome Table’",
-   "quote": "Harper will star in the Off-Broadway show that dramatizes Baldwin’s real-life meeting with attorney general Robert F. Kennedy in 1963.",
-   "quoteSource": "The Hollywood Reporter",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6eGlBYVMtWjhCUzltSDhfeVlFUDNYN0ZuZUR1UkdqMHE5WkplQy13bXVtMFFMZGV4X2VSVE9hOFd3XzA1aEhDaVRUTWJTRjJ3ck5CeXRmYzROYVJhZ2FCNno3RDhQMS05TlZwc3FNdUQyUWVQbWc",
-     "feed": "gn-offbway-casting"
-    },
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2I1Vmw0SWIycmRFUWxSNWRrRmVMeWRVRDVKLUhtRnRMdDN0MlNXbFJIMm5waUFMZFBBY0FTamFYc0JwclNMN2lVeTJkdTRGMEFvUWxRQ3U3U0JmWWlSSkJYUW84RG1kWFZYTktITk1hTy1iMjM4VzVWbHBMbFI2aVh6Z0hNMndSaXQ5WFdhUG5WMUxMWDF1cmpfLVd6WkppbVRYZHlMZnVQeFlVa2dGRV93ZWs",
-     "feed": "gn-to-star"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://www.hollywoodreporter.com/lifestyle/arts/william-jackson-harper-james-baldwin-welcome-table-1236779621/",
-     "feed": "thr-arts"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "cf7e6f8f04",
    "priority": 3,
    "watched": [],
@@ -5589,6 +5521,74 @@
      "name": "Playbill",
      "url": "https://playbill.com/article/kyle-sircus-steven-showalter-join-brooklyn-academy-of-music-leadership-team",
      "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "3587a4c426",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-18T15:00:00+00:00",
+   "published": "2026-12-18T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Welcome Table",
+   "title": "William Jackson Harper, Moses Ingram to Star in Off-Broadway’s ‘Welcome Table’",
+   "quote": "Harper will star in the Off-Broadway show that dramatizes Baldwin’s real-life meeting with attorney general Robert F. Kennedy in 1963.",
+   "quoteSource": "The Hollywood Reporter",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6eGlBYVMtWjhCUzltSDhfeVlFUDNYN0ZuZUR1UkdqMHE5WkplQy13bXVtMFFMZGV4X2VSVE9hOFd3XzA1aEhDaVRUTWJTRjJ3ck5CeXRmYzROYVJhZ2FCNno3RDhQMS05TlZwc3FNdUQyUWVQbWc",
+     "feed": "gn-offbway-casting"
+    },
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2I1Vmw0SWIycmRFUWxSNWRrRmVMeWRVRDVKLUhtRnRMdDN0MlNXbFJIMm5waUFMZFBBY0FTamFYc0JwclNMN2lVeTJkdTRGMEFvUWxRQ3U3U0JmWWlSSkJYUW84RG1kWFZYTktITk1hTy1iMjM4VzVWbHBMbFI2aVh6Z0hNMndSaXQ5WFdhUG5WMUxMWDF1cmpfLVd6WkppbVRYZHlMZnVQeFlVa2dGRV93ZWs",
+     "feed": "gn-to-star"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/lifestyle/arts/william-jackson-harper-james-baldwin-welcome-table-1236779621/",
+     "feed": "thr-arts"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "766e316d65",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-18T10:43:00+00:00",
+   "published": "2026-12-18T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "William Jackson Harper, Moses Ingram, More Cast in Welcome Table Off-Broadway",
+   "quote": "",
+   "quoteSource": "Playbill",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHI4WEpxcGpnMDlrV2RWdEtYck93VmxaZkFuaW5CLXBTSlZxTlEtQ1BNMzAxRTY0VU1VcUNPWno2eThfRnNMeWl2dXEzWFpOV0JsZ2FpX1RJSEplSWh3Y2ZFcnRNTTFEdXVKLWJpckVSSi0tRHE1STg4eGJnVzIxcDRFcU5WdGlHY25aVkJXVVBFckhGR2RqUjVoVFVRcklCdmVmTVlkdU4zMUk0",
+     "feed": "gn-offbway-casting"
     }
    ],
    "status": "review"
@@ -9201,35 +9201,6 @@
    "status": "review"
   },
   {
-   "id": "404e522140",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-10T17:03:58+00:00",
-   "published": "2026-12-10T17:03:58+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Iii",
-   "title": "McKinley Belcher III to Star in EGG; OR ANYTHING DIPPED IN EGG GONE SOFTEN Off-Broadway",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUHQtXzEtd0tkeTFIMEFKZjRIZm5JdnVIUUdhb0Z4RXBvbzhKYUczajJJOW53OXMzV2xGSlFyTHlhR2pXcnVMTGNQU2FNWjB3a3VtRkptWldyU0pqUVY1anYzZGdzN3kzRXNLMjdzZkE4R0wwYm5GZi1hNDZLYlFrVlU2WWVzclppalRvd25FNzFWaTFMaG1jM2lXb3pna0NVdDVtd1lYeU80dUY5Vkh3QmtaME51WGpMTnEteFZzZnllZzNZWTR3bmFLTlIwZjNRNVp0ZWJXTWVWOEloejNJ",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "0d1cdacfd7",
    "priority": 3,
    "watched": [],
@@ -9491,20 +9462,20 @@
    "status": "published"
   },
   {
-   "id": "c8228675e7",
+   "id": "404e522140",
    "priority": 3,
    "watched": [],
-   "firstSeen": "2026-12-10T15:00:41+00:00",
+   "firstSeen": "2026-12-10T17:03:58+00:00",
    "published": "2026-12-10T08:00:00+00:00",
    "city": "New York",
-   "tier": "Broadway",
+   "tier": "Off-Broadway",
    "venue": null,
    "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Reality stars can bring big business to Broadway. But not everyone is applauding.",
+   "type": "casting",
+   "show": "Iii",
+   "title": "McKinley Belcher III to Star in EGG; OR ANYTHING DIPPED IN EGG GONE SOFTEN Off-Broadway",
    "quote": "",
-   "quoteSource": "NBC News",
+   "quoteSource": "BroadwayWorld",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -9512,12 +9483,12 @@
    "celebs": [],
    "sources": [
     {
-     "name": "NBC News",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ0FiOVpIdlkxaGdtZXBmeGFXckF2dEVVeW1QbUtuR3ZOa2taakw2WW4xYWxZY05yQzlwN0txejVxZ3VlRXFoN2g0djhYUHpTZFVaS29hbzZNYlMxd1hrdlRUNUNrWGxYdGtfN3RXY0JxSU1GdG5wNUdvQnNLN2I5MUVFSDk3eXMwMG0wQUVkaVkxWm5jREl3b1NVRnQ0RFY5QTk2OFRLRDBWeWh3dVd1VklfMjB3RXJmR2pGRnRSWFJaQ3dmTVJfcUhGUVU4dw",
-     "feed": "gn-bway-casting"
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUHQtXzEtd0tkeTFIMEFKZjRIZm5JdnVIUUdhb0Z4RXBvbzhKYUczajJJOW53OXMzV2xGSlFyTHlhR2pXcnVMTGNQU2FNWjB3a3VtRkptWldyU0pqUVY1anYzZGdzN3kzRXNLMjdzZkE4R0wwYm5GZi1hNDZLYlFrVlU2WWVzclppalRvd25FNzFWaTFMaG1jM2lXb3pna0NVdDVtd1lYeU80dUY5Vkh3QmtaME51WGpMTnEteFZzZnllZzNZWTR3bmFLTlIwZjNRNVp0ZWJXTWVWOEloejNJ",
+     "feed": "gn-to-star"
     }
    ],
-   "status": "review"
+   "status": "published"
   },
   {
    "id": "a1a3711bb4",
@@ -9547,6 +9518,35 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "c8228675e7",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-10T15:00:41+00:00",
+   "published": "2026-12-10T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Reality stars can bring big business to Broadway. But not everyone is applauding.",
+   "quote": "",
+   "quoteSource": "NBC News",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ0FiOVpIdlkxaGdtZXBmeGFXckF2dEVVeW1QbUtuR3ZOa2taakw2WW4xYWxZY05yQzlwN0txejVxZ3VlRXFoN2g0djhYUHpTZFVaS29hbzZNYlMxd1hrdlRUNUNrWGxYdGtfN3RXY0JxSU1GdG5wNUdvQnNLN2I5MUVFSDk3eXMwMG0wQUVkaVkxWm5jREl3b1NVRnQ0RFY5QTk2OFRLRDBWeWh3dVd1VklfMjB3RXJmR2pGRnRSWFJaQ3dmTVJfcUhGUVU4dw",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "9921c743a5",
@@ -11850,6 +11850,35 @@
    "status": "review"
   },
   {
+   "id": "0fb04ec801",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-07T05:00:23+00:00",
+   "published": "2026-12-07T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Dolly",
+   "title": "Meet the Cast of DOLLY: A TRUE ORIGINAL MUSICAL, Now Playing on Broadway",
+   "quote": "",
+   "quoteSource": "BroadwayWorld",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaU9xMHQ3YVZtQVFERGV1RWVZRmZJencwSl9QbDZWYVRqc2M4M2RIU2FTRmFtWW9hcFM0V1AzN0UtRHhHbDZoR0pfTlBDZnVNa3hBT3cxdll2RGl1SUsycFVpV2xTMExrcFJPWVd1U1lHOEdrbXNiUVg3Q01LcVVVWmhYbEVDMVJhSTZ1b1RGSzQxWWFjR1pWMXNROUxVUzNnV3d1Z29kLU5OdzZvRmhGMEVkVFZ2SGVF",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "494b8c14c6",
    "priority": 3,
    "watched": [],
@@ -11979,64 +12008,6 @@
     }
    ],
    "status": "published"
-  },
-  {
-   "id": "0fb04ec801",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-07T05:00:23+00:00",
-   "published": "2026-12-07T05:00:23+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Dolly",
-   "title": "Meet the Cast of DOLLY: A TRUE ORIGINAL MUSICAL, Now Playing on Broadway",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaU9xMHQ3YVZtQVFERGV1RWVZRmZJencwSl9QbDZWYVRqc2M4M2RIU2FTRmFtWW9hcFM0V1AzN0UtRHhHbDZoR0pfTlBDZnVNa3hBT3cxdll2RGl1SUsycFVpV2xTMExrcFJPWVd1U1lHOEdrbXNiUVg3Q01LcVVVWmhYbEVDMVJhSTZ1b1RGSzQxWWFjR1pWMXNROUxVUzNnV3d1Z29kLU5OdzZvRmhGMEVkVFZ2SGVF",
-     "feed": "gn-offbway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "0790dd9839",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-07T02:33:00+00:00",
-   "published": "2026-12-07T02:33:00+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "new production",
-   "show": "The Untitled Unauthorized Hunter S. Thompson Musical",
-   "title": "Joe Iconis’ ‘The Untitled Unauthorized Hunter S. Thompson Musical’ will hold NYC presentations",
-   "quote": "The new musical features music and lyrics by Tony Award nominee Joe Iconis and direction by Tony winner Christopher Ashley.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/GettyImages-2210395912-1.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/joe-iconis-the-untitled-unauthorized-hunter-s-thompson-musical-will-hold-nyc-presentations/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "review"
   },
   {
    "id": "334f8adc0f",
