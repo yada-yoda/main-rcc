@@ -2370,6 +2370,35 @@
    "status": "review"
   },
   {
+   "id": "ab10051ddd",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-29T21:02:59+00:00",
+   "published": "2026-12-29T21:02:59+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": "Hamilton",
+   "title": "Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take",
+   "quote": "Broadway had a solid Christmas last week, with grosses for the 38 productions jumping a combined 12% over the previous week to land at $56,348,571. That’s about 4% better than last year’s Christmas week.",
+   "quoteSource": "Deadline",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Marcus-John-Lauren-Mariasoosay-Lencia-Kebede-Matthew-Murphy-and-Evan-Zimmerman-copy.jpg",
+   "imageCredit": "Deadline",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/",
+     "feed": "deadline-theater"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "7755f8b4b3",
    "priority": 3,
    "watched": [],
@@ -2457,6 +2486,40 @@
    "status": "review"
   },
   {
+   "id": "ddf749bf71",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-29T16:45:00+00:00",
+   "published": "2026-12-29T16:45:00+00:00",
+   "city": null,
+   "tier": null,
+   "venue": null,
+   "placedBy": "none",
+   "type": "casting",
+   "show": null,
+   "title": "Fires, Casting Drama, and Muscles, Oh My! The Biggest Headlines, Stories, and Trends of 2026",
+   "quote": "We're looking back at the most memorable news we chased down this year.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Copy-of-Breakout-Performance-900-x-643-px-5.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV2o3Mi1lcWtnZmlvQU85RHpCZ0lBYVZOeGVIa2FKSk5FMFdUY2lpRm54YmJ5QVpJRnVQSGFnUThyQVJrdTJmT1VaZTdUTmsxRlloRzhmQTBKVUotUC15cG5pLXZubHI2Zno0Ul9qTXdOZUZkaWc2NmFCbWRWNFFfekEyZWo3eW5GYjYwWU9RWlVYdGMyZmRIOU42LTdpN1ltaEFwbnVSSkVTLUNWVzE2OVB3YnlTZw",
+     "feed": "gn-bway-casting"
+    },
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/fires-casting-drama-and-muscles-oh-my-the-biggest-headlines-stories-and-trends-of-2026",
+     "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "57d00d573b",
    "priority": 3,
    "watched": [],
@@ -2484,6 +2547,64 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "1ae769c23b",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-10-20T03:37:10+00:00",
+   "published": "2026-12-29T16:10:52+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "new production",
+   "show": "Spring Awakening",
+   "title": "‘Spring Awakening’ Revival Reveals Complete Off-Broadway Cast",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3R2WnRZd2hRdmF3UW9OY3dTZ1cwNlF6Ykx0UjRXOFo4cXBhOEpXQlRkR0hkY2F3QmN2a3Bsd2tzMXY1a1c5Y05IMFVYWHJybFE1MnZ5NElVN1hzTmRMalZYUmpwOWxHZ0Rwa2t2R1oyaHFqdDdMOEpnc2lES1cwOHptV2NSREFMX0tTX0k0R1dVX3E2MU0tdUZLWQ",
+     "feed": "gn-offbway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "f93d4f50dd",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-29T15:58:00+00:00",
+   "published": "2026-12-29T15:58:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Christmas Brings Largest Weekly Box Office Since 2018, and More From Last Week's Broadway Grosses",
+   "quote": "Family fare dominated, with huge numbers for Harry Potter , Wicked , The Lion King , and more.",
+   "quoteSource": "Playbill",
+   "image": "https://assets.playbill.com/editorial/_verticalListLarge/Broadway-Grosses-Yellow-2026-HR.jpg",
+   "imageCredit": "Playbill",
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Playbill",
+     "url": "https://playbill.com/article/christmas-brings-the-largest-weekly-box-office-since-2018-and-more-from-last-weeks-broadway-grosses",
+     "feed": "playbill"
+    }
+   ],
+   "status": "review"
   },
   {
    "id": "633f4df031",
@@ -3356,35 +3477,6 @@
    "status": "published"
   },
   {
-   "id": "1ae769c23b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-10-20T03:37:10+00:00",
-   "published": "2026-12-24T06:45:55+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": "Spring Awakening",
-   "title": "‘Spring Awakening’ Revival Reveals Complete Off-Broadway Cast",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3R2WnRZd2hRdmF3UW9OY3dTZ1cwNlF6Ykx0UjRXOFo4cXBhOEpXQlRkR0hkY2F3QmN2a3Bsd2tzMXY1a1c5Y05IMFVYWHJybFE1MnZ5NElVN1hzTmRMalZYUmpwOWxHZ0Rwa2t2R1oyaHFqdDdMOEpnc2lES1cwOHptV2NSREFMX0tTX0k0R1dVX3E2MU0tdUZLWQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "16b0ae7519",
    "priority": 3,
    "watched": [],
@@ -3418,7 +3510,7 @@
    "priority": 3,
    "watched": [],
    "firstSeen": "2026-12-23T20:06:00+00:00",
-   "published": "2026-12-23T20:06:00+00:00",
+   "published": "2026-12-24T00:12:39+00:00",
    "city": "New York",
    "tier": "Off-Broadway",
    "venue": null,
@@ -3427,7 +3519,7 @@
    "show": "Terror Is The Order Of The Day",
    "title": "Jennifer Lim Joins the Cast of TERROR IS THE ORDER OF THE DAY Off-Broadway",
    "quote": "",
-   "quoteSource": "BroadwayWorld",
+   "quoteSource": "NewsBreak: Local News & Alerts",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -3435,8 +3527,8 @@
    "celebs": [],
    "sources": [
     {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa3ZiQUZ5S0VKdkVENzNoTWVXY2Y2dkZMMm9lYzVmMUlQN2djY3g2NGtwSGxudFBPNnNSaGZUVE4tSHhldXp4QjFEN1RhWDh1XzZoekQ2bXZ6WjkxRmVEdkxvZm1BQVdXRWJmVWhRRURhbV9hWXFMaVZLRFpLOWduQlp2dnRobmJTLXhKcXhGOEszd3JsaDJJZ2VTRDQtY2JKdm1SYlRod0FBMVFudnZiSWQwTTRySHROX1ZaWEZMMC1iLWdHcS1FR2ZXTlFXVVE",
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYnpOZ1NHaW1renBOQ1RMVFV0cG9TMEsyN2FkLXhwS255Wk5BYTNLV0ZYRFBVVkdFbF9qc3pFaXZUVTBxYjJfUHo4UGJSei00cUFXbGZiYS1mUy1aWE5uay05TmZYd05UNHo0aXUzMjlkUG9PRWZpVDBsbGNRM1NxRDAxRGJzblRGMktELUx0UTM3SGpZODVTYUVmVDJ4Um1icExGcTY0Rzdtc2w4MzhmYTNKSGZzWUZMWVFSQ2xHMEVkbXVYTndOZDlESTltT2ZyVXVrcQ",
      "feed": "gn-offbway-casting"
     }
    ],
@@ -5043,35 +5135,6 @@
    "status": "review"
   },
   {
-   "id": "12612b0ad7",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-21T12:00:00+00:00",
-   "published": "2026-12-21T12:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Influencers and reality TV stars are now starring on Broadway. Not everyone is happy about it.",
-   "quote": "",
-   "quoteSource": "Yahoo",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZ18ycVRRMHhjY3h4MHA3RWJENW9xVmUwU09WcDN1ZEhFNEp2MUk5S3UwTUdHOExOUDk2NXFlSVpnbFJrd1BneEs2NjBJbDEzTVNPOTJRODA3YjU3YmI0R3dseHJ1Y1dHT3A4VHo5bWc1RGdmRXNRN2Zkd3p0QV9oVjNsUFlRMDU5SGpiaU1mZDRXLVU1UE5MTXhzY0dJQllNR2Z0c050cVUyQUdNa08zZFZYTWVUdkpWYTZBeWlhV2cxaWY1LUxKbGZOMllrS0Y0enNRT08xR3ppMzZqczBWcHA1SUpCMDlBZjI1Tml5eUR3WVk",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "ec999df784",
    "priority": 3,
    "watched": [],
@@ -5154,6 +5217,35 @@
      "name": "Playbill",
      "url": "https://playbill.com/article/broadways-christmas-week-2026-performance-schedule-changes",
      "feed": "playbill"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "12612b0ad7",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-21T12:00:00+00:00",
+   "published": "2026-12-21T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Influencers and reality TV stars are now starring on Broadway. Not everyone is happy about it.",
+   "quote": "",
+   "quoteSource": "Yahoo",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZ18ycVRRMHhjY3h4MHA3RWJENW9xVmUwU09WcDN1ZEhFNEp2MUk5S3UwTUdHOExOUDk2NXFlSVpnbFJrd1BneEs2NjBJbDEzTVNPOTJRODA3YjU3YmI0R3dseHJ1Y1dHT3A4VHo5bWc1RGdmRXNRN2Zkd3p0QV9oVjNsUFlRMDU5SGpiaU1mZDRXLVU1UE5MTXhzY0dJQllNR2Z0c050cVUyQUdNa08zZFZYTWVUdkpWYTZBeWlhV2cxaWY1LUxKbGZOMllrS0Y0enNRT08xR3ppMzZqczBWcHA1SUpCMDlBZjI1Tml5eUR3WVk",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -6914,6 +7006,35 @@
    "status": "review"
   },
   {
+   "id": "50e2745d4e",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-16T08:00:00+00:00",
+   "published": "2026-12-16T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Gloria Sets Broadway Cast with Isa Briones and More",
+   "quote": "",
+   "quoteSource": "Broadway Shows",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Broadway Shows",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3loVEt0Unlyb05obWxyc0U3bDdXelhKbVJMcGJENVpmSHVaNXBDQTh4VjlfV002M1lrRUkwQmFWNWtLV0I0a21lWlVGTi1vNmRPaV90Qnd2WlJfeUdqTi1YUmYyQ3ZhdUpMNjVvTGE5bmh5SUZKRFRlXzZtcUpRNk9HVnROVXdyTHBBanJ4MlFUN1U",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "161d5dc8aa",
    "priority": 3,
    "watched": [],
@@ -6925,7 +7046,7 @@
    "placedBy": "words",
    "type": "casting",
    "show": "Gloria",
-   "title": "‘Gloria’ sets Broadway cast with Isa Briones and more",
+   "title": "Isa Briones, Chris Perfetti, Susannah Flood & Tré Scott Set For Broadway’s ‘Gloria’",
    "quote": "Gloria, Branden Jacobs-Jenkins’ Pulitzer Prize-finalist play making its Broadway premiere this spring, will star Isa Briones (HBO’s The Pitt, Broadway’s Just in Time), Susannah Flood (Broadway’s Liberation), Chris Perfetti (Abbott Elementary) and Tré Scott (A.C.T.’s Sweat). Gloria will begin previews for a limited 13-…",
    "quoteSource": "Deadline",
    "image": "https://deadline.com/wp-content/uploads/2026/12/gloria-1-e1797452569633.jpg",
@@ -6935,13 +7056,13 @@
    "celebs": [],
    "sources": [
     {
-     "name": "Broadway News",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbldLZHNQSDR4c2hwRHVSRE11T1VkWDJZX2tMSzUtNzBNNmJ3RlRhRFlEYWtVbVBKS0NYUzViMEdmakxyVTEyOVpWSURqaUJCQkI0UEtoZEdpMmR1dUF5bFp0UmZWMWZXV2k5VGVnYUdFNnBLRjMxV25DaERFbi1rUVUwejZ6RU9S",
+     "name": "Deadline",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0RUZlFYUFpOWUptZXVOY05taE5hLXdKbGhMYzR5WnByS09JaUZHVlZBQ0l4TU5aQ0JXcmdnaDNPMlYyZkRmTmxMN01sUGMwVVZjZnBaRnFiQ2NhT0xSWGxMbW5wYm5fZ0ZuRDBDSThWbklfcEVrZ3RuVG5TOHNDQTJham9xNGk1Z1JXSGRPTnVtZ3VwTlRIZkVCbXZGWlk",
      "feed": "gn-bway-casting"
     },
     {
-     "name": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0RUZlFYUFpOWUptZXVOY05taE5hLXdKbGhMYzR5WnByS09JaUZHVlZBQ0l4TU5aQ0JXcmdnaDNPMlYyZkRmTmxMN01sUGMwVVZjZnBaRnFiQ2NhT0xSWGxMbW5wYm5fZ0ZuRDBDSThWbklfcEVrZ3RuVG5TOHNDQTJham9xNGk1Z1JXSGRPTnVtZ3VwTlRIZkVCbXZGWlk",
+     "name": "Broadway News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbldLZHNQSDR4c2hwRHVSRE11T1VkWDJZX2tMSzUtNzBNNmJ3RlRhRFlEYWtVbVBKS0NYUzViMEdmakxyVTEyOVpWSURqaUJCQkI0UEtoZEdpMmR1dUF5bFp0UmZWMWZXV2k5VGVnYUdFNnBLRjMxV25DaERFbi1rUVUwejZ6RU9S",
      "feed": "gn-bway-casting"
     },
     {
@@ -6968,11 +7089,6 @@
      "name": "The Hollywood Reporter",
      "url": "https://www.hollywoodreporter.com/lifestyle/arts/isa-briones-chris-perfetti-susannah-flood-gloria-broadway-1236778800/",
      "feed": "thr-arts"
-    },
-    {
-     "name": "Broadway Shows",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3loVEt0Unlyb05obWxyc0U3bDdXelhKbVJMcGJENVpmSHVaNXBDQTh4VjlfV002M1lrRUkwQmFWNWtLV0I0a21lWlVGTi1vNmRPaV90Qnd2WlJfeUdqTi1YUmYyQ3ZhdUpMNjVvTGE5bmh5SUZKRFRlXzZtcUpRNk9HVnROVXdyTHBBanJ4MlFUN1U",
-     "feed": "gn-bway-casting"
     }
    ],
    "status": "published"
@@ -9825,35 +9941,6 @@
    "status": "published"
   },
   {
-   "id": "404e522140",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-10T17:03:58+00:00",
-   "published": "2026-12-10T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Iii",
-   "title": "McKinley Belcher III to Star in EGG; OR ANYTHING DIPPED IN EGG GONE SOFTEN Off-Broadway",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUHQtXzEtd0tkeTFIMEFKZjRIZm5JdnVIUUdhb0Z4RXBvbzhKYUczajJJOW53OXMzV2xGSlFyTHlhR2pXcnVMTGNQU2FNWjB3a3VtRkptWldyU0pqUVY1anYzZGdzN3kzRXNLMjdzZkE4R0wwYm5GZi1hNDZLYlFrVlU2WWVzclppalRvd25FNzFWaTFMaG1jM2lXb3pna0NVdDVtd1lYeU80dUY5Vkh3QmtaME51WGpMTnEteFZzZnllZzNZWTR3bmFLTlIwZjNRNVp0ZWJXTWVWOEloejNJ",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "a1a3711bb4",
    "priority": 3,
    "watched": [],
@@ -9883,20 +9970,20 @@
    "status": "published"
   },
   {
-   "id": "c8228675e7",
+   "id": "404e522140",
    "priority": 3,
    "watched": [],
-   "firstSeen": "2026-12-10T15:00:41+00:00",
+   "firstSeen": "2026-12-10T17:03:58+00:00",
    "published": "2026-12-10T08:00:00+00:00",
    "city": "New York",
-   "tier": "Broadway",
+   "tier": "Off-Broadway",
    "venue": null,
    "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Reality stars can bring big business to Broadway. But not everyone is applauding.",
+   "type": "casting",
+   "show": "Iii",
+   "title": "McKinley Belcher III to Star in EGG; OR ANYTHING DIPPED IN EGG GONE SOFTEN Off-Broadway",
    "quote": "",
-   "quoteSource": "NBC News",
+   "quoteSource": "BroadwayWorld",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -9904,12 +9991,12 @@
    "celebs": [],
    "sources": [
     {
-     "name": "NBC News",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ0FiOVpIdlkxaGdtZXBmeGFXckF2dEVVeW1QbUtuR3ZOa2taakw2WW4xYWxZY05yQzlwN0txejVxZ3VlRXFoN2g0djhYUHpTZFVaS29hbzZNYlMxd1hrdlRUNUNrWGxYdGtfN3RXY0JxSU1GdG5wNUdvQnNLN2I5MUVFSDk3eXMwMG0wQUVkaVkxWm5jREl3b1NVRnQ0RFY5QTk2OFRLRDBWeWh3dVd1VklfMjB3RXJmR2pGRnRSWFJaQ3dmTVJfcUhGUVU4dw",
-     "feed": "gn-bway-casting"
+     "name": "BroadwayWorld",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUHQtXzEtd0tkeTFIMEFKZjRIZm5JdnVIUUdhb0Z4RXBvbzhKYUczajJJOW53OXMzV2xGSlFyTHlhR2pXcnVMTGNQU2FNWjB3a3VtRkptWldyU0pqUVY1anYzZGdzN3kzRXNLMjdzZkE4R0wwYm5GZi1hNDZLYlFrVlU2WWVzclppalRvd25FNzFWaTFMaG1jM2lXb3pna0NVdDVtd1lYeU80dUY5Vkh3QmtaME51WGpMTnEteFZzZnllZzNZWTR3bmFLTlIwZjNRNVp0ZWJXTWVWOEloejNJ",
+     "feed": "gn-to-star"
     }
    ],
-   "status": "review"
+   "status": "published"
   },
   {
    "id": "9921c743a5",
@@ -9936,6 +10023,35 @@
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTm4tYklvallkUTdReUVvS29NRFRVQlBsWm4wdi1ZWjUyVURwUjM4VHM4cndkNXR0MUtVN2p3X1Jia0tjX1QyRVZzRndCMV9TUUxvRjRQODdsS29rZ0tCTllvajFTSjNZX2wwQzZlT3lXZ3U4S2xHbXRhcl9VVEpiVEFFTnUtNHdpWjJWMXhvbE9xVEhSUnRDT2lEUFlOd091NGxYaGFMcVlQQ3VVWjVHY0pPa0NITm8",
      "feed": "gn-to-star"
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "id": "c8228675e7",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-10T15:00:41+00:00",
+   "published": "2026-12-10T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Reality stars can bring big business to Broadway. But not everyone is applauding.",
+   "quote": "",
+   "quoteSource": "NBC News",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ0FiOVpIdlkxaGdtZXBmeGFXckF2dEVVeW1QbUtuR3ZOa2taakw2WW4xYWxZY05yQzlwN0txejVxZ3VlRXFoN2g0djhYUHpTZFVaS29hbzZNYlMxd1hrdlRUNUNrWGxYdGtfN3RXY0JxSU1GdG5wNUdvQnNLN2I5MUVFSDk3eXMwMG0wQUVkaVkxWm5jREl3b1NVRnQ0RFY5QTk2OFRLRDBWeWh3dVd1VklfMjB3RXJmR2pGRnRSWFJaQ3dmTVJfcUhGUVU4dw",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -10782,122 +10898,6 @@
    "status": "review"
   },
   {
-   "id": "ab3c5ee47d",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-09T01:24:00+00:00",
-   "published": "2026-12-09T01:24:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Anti-Israel politics collide with a Broadway play about the Holocaust",
-   "quote": "",
-   "quoteSource": "The Times of Israel",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcWdGTVZDNlJIOEpvRjFuOElRNTdZcVNxdko0a2JUa2ZFQlJBQlRqX0p6bXFiZUtkblhOSzJHbFJRWW1BZXhsaFVMSTBidmtjc3NXN2tsVXZHdXdzN2hadzk1a2d3SkNDOVhFMkZRdTBHMmdGel9JMU1BM1VjN0pCcXcxZzdNYThZR19idjhqeXpZNjRqSUUxVVFXbXNQMW_SAaQBQVVfeXFMTVVpRkdJRlpfVllBR19ZcmF5MmxyWmNUdjF2OFJQLU9BSHpLcEllc1l4VFlxUEdCeXVlNTZPd0xRbEtOeU16Nlg5LU1kSExvSXFBSjVwYTBsQ1lGLXRHMnoyd2ZMX2VQdEZGNDdJeW81c2lHSUNwd21YTi1zR1VkZ2hvX19lRV80dmVyV0JrMExTamZ6dFIwdEJDYjJoam9zTnoxVWw",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "93247bc7a2",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-08T23:05:54+00:00",
-   "published": "2026-12-08T23:05:54+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "The Lost Boys",
-   "title": "860, THE LOST BOYS, OH, MARY! and More Lead Broadway Cares' $6.5 Million Fall Fundraising Effort",
-   "quote": "Theater audiences and the companies of 52 Broadway, Off-Broadway and national touring shows united for a beloved theatrical tradition that makes a difference, raising $6,572,688 through Broadway Cares/Equity Fights AIDS' #RedBuckets Fall Fundraising Competition.Billy Crystal's 860 earned the top overall fundraiser spo…",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/300-39af31248b07b608272af3f14af561c2.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/860-THE-LOST-BOYS-OH-MARY-and-More-Lead-Broadway-Cares-65-Million-Fall-Fundraising-Effort-20261208",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "9013e40c35",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-08T20:44:37+00:00",
-   "published": "2026-12-08T21:00:40+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "s God",
-   "title": "Jesse Aaronson, Cara Ricketts, and Derek Wilson to Star in Bill Cain's God's Spies Off-Broadway",
-   "quote": "",
-   "quoteSource": "TheaterMania",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TheaterMania",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdkYxMHlZWS1aZU1ycFVXT2ZuUzhjMjh6Y1dwMVpGQ1ZGYzhsa1dIQWJseFMwVFJJbkhMU0EzWm9YcmR0RVQyMW1TLTllSzBXanZmNGpreDFoaFl4RjFGN2w0aTFuSHNwQlZkWHI5RXBSZVBLX1otcWJ1bVNMZHh1dTdzQmpqRlQ0WjE2V1RKRU9OcVI0cUVhVVdnR1NuUDRzaWh0UFJOMzg3NzBMc0pxSVNuY0t2MHBsM3FWUklJNlFYVlVfSURzbXVUZWtoaU0",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "1b73f43166",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-08T20:52:26+00:00",
-   "published": "2026-12-08T20:52:26+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": null,
-   "title": "Grosses analysis: Two Broadway staples and a star-driven revival top weekly box office",
-   "quote": "For the week ending Dec. 6, the 36 running productions grossed $42,477,193.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/David-Guzman--Marcus-John--Simon-Longnight--Wallace-Smith---Matthew-Murphy-and-Evan-Zimmerman-1-.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/grosses-analysis-two-broadway-staples-and-a-star-driven-revival-top-weekly-box-office/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "f884eff15b",
    "priority": 3,
    "watched": [],
@@ -11041,35 +11041,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "846fd0e3f6",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-07T18:24:43+00:00",
-   "published": "2026-12-08T05:27:09+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Dream come true",
-   "title": "‘Dream come true': Actress from NC to star in popular Broadway show",
-   "quote": "",
-   "quoteSource": "NewsBreak: Local News & Alerts",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYTdMOHlEMmNBTkF1NmF2MFNXdlNkNjhNZExCc1ZiRGFuUEZRSzVwN3lwMWxDaDFJaXFwQWhtSE1lcW5HdG5UcFBoM2FzMGlma0VJRGJXbV94TzBsMHFBM3pHUkphWXV1UWR5YlBKcFNHVWM3aWVCbkYwdVIzREhPLTB1OGZQRVpLTkRMWlFLSzJ1OV9DYUkwOEhzM3hIMlRoUV9yUklEbVRXU0VZU056NGh5V3c4WWlWTkphdlczZjJmTjRCWThoZUsyUQ",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
   }
  ]
 }
