@@ -42,7 +42,7 @@
    "priority": 2,
    "watched": [],
    "firstSeen": "2026-11-18T20:57:33+00:00",
-   "published": "2026-12-29T16:45:06+00:00",
+   "published": "2026-12-30T01:26:30+00:00",
    "city": "New York",
    "tier": "Off-Broadway",
    "venue": null,
@@ -470,6 +470,42 @@
    "status": "review"
   },
   {
+   "id": "bf61f607ed",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-21T21:25:00+00:00",
+   "published": "2026-12-21T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": null,
+   "show": null,
+   "title": "Titanique’s Original Broadway Cast to Reunite for Big-Screen Adaptation of Céline Dion Musical",
+   "quote": "",
+   "quoteSource": "People",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Céline Dion",
+     "knownFor": "French Canadian singer",
+     "score": 163,
+     "qid": "Q5105"
+    }
+   ],
+   "sources": [
+    {
+     "name": "People",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW41NDJZQjhEZlVwczJVUFdyQ3Nab0xWWTVZZ3diSnN1Ukt0QlFCYUxvS1ZFbEgtVE9wQzFnMHhfNWlGek5BU1IyV01ZR295OGJwMGFMZ3BWQWYtVlp2OTRIYmpHRVUwUk14bnpKVTc1RWlwckFmOUxzdlota3Y0eXFiQWdkUDJSMkVfX3VLWFpHNUtpbWRR",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "review"
+  },
+  {
    "id": "f42f884916",
    "priority": 2,
    "watched": [],
@@ -509,42 +545,6 @@
     }
    ],
    "status": "published"
-  },
-  {
-   "id": "bf61f607ed",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-12-21T21:25:00+00:00",
-   "published": "2026-12-21T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Titanique’s Original Broadway Cast to Reunite for Big-Screen Adaptation of Céline Dion Musical",
-   "quote": "",
-   "quoteSource": "People",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Céline Dion",
-     "knownFor": "French Canadian singer",
-     "score": 163,
-     "qid": "Q5105"
-    }
-   ],
-   "sources": [
-    {
-     "name": "People",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW41NDJZQjhEZlVwczJVUFdyQ3Nab0xWWTVZZ3diSnN1Ukt0QlFCYUxvS1ZFbEgtVE9wQzFnMHhfNWlGek5BU1IyV01ZR295OGJwMGFMZ3BWQWYtVlp2OTRIYmpHRVUwUk14bnpKVTc1RWlwckFmOUxzdlota3Y0eXFiQWdkUDJSMkVfX3VLWFpHNUtpbWRR",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
   },
   {
    "id": "2a9262bf0d",
@@ -1057,42 +1057,6 @@
    "status": "review"
   },
   {
-   "id": "27a281f217",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-12-16T17:28:35+00:00",
-   "published": "2026-12-16T17:28:35+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Let",
-   "title": "Lea DeLaria, Santino Fontana, more to star in 'Let 'Em Eat Cake' off Broadway",
-   "quote": "",
-   "quoteSource": "New York Theatre Guide",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Lea DeLaria",
-     "knownFor": "American actor, comedian and singer",
-     "score": 25,
-     "qid": "Q3228613"
-    }
-   ],
-   "sources": [
-    {
-     "name": "New York Theatre Guide",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUtnakQ3OGthZG9jWTFLeTAxeGw4TzdjYURMRVo4bHd1d0ptNUVVY1U4YktSdnlYR2hTMHVTQjNuZWRrMGZCS2tzendUWGtHU3BsUnlubEZDd2FIOXcxT3RCX1JFWXJCZDd2T1M0eGZadmRJNnhTelBhSHV4Njg3UVZseTZNbTUzcTJRdm1jRXB0TmZIdnNKa3ZtTktYNjRDNE9SY091dmlkZ1lUM0NGSEdhbWpZNGpwSDl5b3pWLTVmVzEx",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "d257f9f353",
    "priority": 2,
    "watched": [],
@@ -1415,6 +1379,42 @@
     }
    ],
    "status": "review"
+  },
+  {
+   "id": "27a281f217",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-12-16T17:28:35+00:00",
+   "published": "2026-12-16T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Let",
+   "title": "Lea DeLaria, Santino Fontana, more to star in 'Let 'Em Eat Cake' off Broadway",
+   "quote": "",
+   "quoteSource": "New York Theatre Guide",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Lea DeLaria",
+     "knownFor": "American actor, comedian and singer",
+     "score": 25,
+     "qid": "Q3228613"
+    }
+   ],
+   "sources": [
+    {
+     "name": "New York Theatre Guide",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUtnakQ3OGthZG9jWTFLeTAxeGw4TzdjYURMRVo4bHd1d0ptNUVVY1U4YktSdnlYR2hTMHVTQjNuZWRrMGZCS2tzendUWGtHU3BsUnlubEZDd2FIOXcxT3RCX1JFWXJCZDd2T1M0eGZadmRJNnhTelBhSHV4Njg3UVZseTZNbTUzcTJRdm1jRXB0TmZIdnNKa3ZtTktYNjRDNE9SY091dmlkZ1lUM0NGSEdhbWpZNGpwSDl5b3pWLTVmVzEx",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
   },
   {
    "id": "2dceb7477d",
@@ -2149,73 +2149,30 @@
    "status": "review"
   },
   {
-   "id": "1ba4ae1d11",
-   "priority": 2,
+   "id": "1f9d93bf35",
+   "priority": 3,
    "watched": [],
-   "firstSeen": "2026-12-10T21:49:09+00:00",
-   "published": "2026-12-10T21:49:09+00:00",
+   "firstSeen": "2026-12-31T19:34:58+00:00",
+   "published": "2026-12-31T19:34:58+00:00",
    "city": "New York",
    "tier": "Broadway",
    "venue": null,
    "placedBy": "words",
-   "type": "new production",
-   "show": "10 Things I Hate About You",
-   "title": "Lena Dunham moves from book writer to producer on Broadway’s ‘10 Things I Hate About You’",
-   "quote": "A retelling of the 1999 teen romantic comedy, “10 Things I Hate About You” is set to begin Broadway performances on August 17, 2027 at a theater to be announced.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/144755-9.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Lena Dunham",
-     "knownFor": "Delusional Downtown Divas",
-     "score": 54,
-     "qid": "Q288359"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/lena-dunham-moves-from-book-writer-to-producer-on-broadways-10-things-i-hate-about-you/",
-     "feed": "broadway-news"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "576a571cb8",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-12-10T21:37:15+00:00",
-   "published": "2026-12-10T21:37:15+00:00",
-   "city": "Chicago",
-   "tier": "Chicago storefront",
-   "venue": "Theater Wit",
-   "placedBy": "venue",
    "type": null,
-   "show": null,
-   "title": "Leslie Odom, Jr. to Perform at Roundabout's 2027 Gala Honoring Ruben Santiago-Hudson",
-   "quote": "Roundabout Theatre Company will honor Tony Award winner Ruben Santiago-Hudson at its 2027 Gala on Monday, March 8, 2027, at the Ziegfeld Ballroom in New York City. Tony and Grammy Award winner Leslie Odom, Jr.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-190331827b99b7f68a2e429787e199b2.jpg",
-   "imageCredit": "BroadwayWorld",
+   "show": "Titanique",
+   "title": "‘Titanique’ Is Headed to Movie Theaters With Its Original Broadway Cast",
+   "quote": "",
+   "quoteSource": "Gayety",
+   "image": null,
+   "imageCredit": null,
    "imageWidth": 0,
    "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Leslie Odom",
-     "knownFor": "American actor and singer",
-     "score": 28,
-     "qid": "Q18089198"
-    }
-   ],
+   "celebs": [],
    "sources": [
     {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Leslie-Odom-Jr-to-Perform-at-Roundabouts-2027-Gala-Honoring-Ruben-Santiago-Hudson-20261210",
-     "feed": "broadwayworld"
+     "name": "Gayety",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtcFRWWlAtdUMxZ0J2aFdNUW1XcDZETUZzUXBFc2xPMXpVeVhiYjZ2TWJ4cnpFa2RIMGczclZJLWhxblhsR0VrUV91TnNvTFFEU2ltb3BIR0FfYjVhT0Y1bWhLeDJ2QQ",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "review"
@@ -2482,6 +2439,35 @@
    "status": "review"
   },
   {
+   "id": "939699fbf2",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-10-05T13:52:46+00:00",
+   "published": "2026-12-30T02:45:04+00:00",
+   "city": "New York",
+   "tier": "Off-Broadway",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "2:22 – A Ghost Story",
+   "title": "‘2:22 – A Ghost Story’ Sets Cast for Off-Broadway Premiere",
+   "quote": "",
+   "quoteSource": "TicketNews",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVXd1BIT3R6a2l1M2RHVVdlQ1Vab2daX2FpQ1duUDU3VEdLQ2lIYUxhYWo1Zk5COHhyNnBDRV9IYW00cDNjdld4V01jM1dwcE0zdFFablM4WmZzZVZBN3FDeno4dFh1b1RYaXAtVjFKSkttNmxFRjlucFE1TFlNM3NMRVhzNTItTmlzd2lpTHVRc00",
+     "feed": "gn-bway-casting"
+    }
+   ],
+   "status": "published"
+  },
+  {
    "id": "57d00d573b",
    "priority": 3,
    "watched": [],
@@ -2654,35 +2640,6 @@
     }
    ],
    "status": "review"
-  },
-  {
-   "id": "939699fbf2",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-10-05T13:52:46+00:00",
-   "published": "2026-12-29T16:28:25+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "2:22 – A Ghost Story",
-   "title": "‘2:22 – A Ghost Story’ Sets Cast for Off-Broadway Premiere",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVXd1BIT3R6a2l1M2RHVVdlQ1Vab2daX2FpQ1duUDU3VEdLQ2lIYUxhYWo1Zk5COHhyNnBDRV9IYW00cDNjdld4V01jM1dwcE0zdFFablM4WmZzZVZBN3FDeno4dFh1b1RYaXAtVjFKSkttNmxFRjlucFE1TFlNM3NMRVhzNTItTmlzd2lpTHVRc00",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
   },
   {
    "id": "f93d4f50dd",
@@ -9647,93 +9604,6 @@
    "status": "review"
   },
   {
-   "id": "4381e07bca",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-10T23:00:42+00:00",
-   "published": "2026-12-10T23:00:42+00:00",
-   "city": "New York",
-   "tier": "Off-Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": "new production",
-   "show": null,
-   "title": "for colored girls who have considered suicide/when the rainbow is enuf Revival Original Off-Broadway Play Cast 2019",
-   "quote": "",
-   "quoteSource": "BroadwayWorld",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb1N0OVJJZUtZbE1PdHRrbGd2bW9IUTMyR296ZXhzWjgxblNPLUZ0bkZFS1ZXZW83cHN0ODI3TFpGUEZLcWprQ2cxZl95R1pTOWprRVp3N1VKanBwRWI4dFR5WVlSYk05Z25MY1d1c2RnQzhYZ1pTM1p4eGpUYk40YXlrNTNSMUJ4d1E5X2xPbDVIaVVianoyODc1QWYzSjJJQXRlU0hXSThiNlktZVpuajNmbVZLNDBQVWc",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "published"
-  },
-  {
-   "id": "8ca1fe0c4a",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-10T21:42:47+00:00",
-   "published": "2026-12-10T21:42:47+00:00",
-   "city": null,
-   "tier": null,
-   "venue": null,
-   "placedBy": "none",
-   "type": "new production",
-   "show": "So Far",
-   "title": "Exclusive: Listen to Songs from Tevi Eber's SO FAR, SO GOOD EP",
-   "quote": "A four-song EP featuring music from SO FAR, SO GOOD., a new musical with book, music and lyrics by Tevi Eber, is available now on Spotify, Apple Music and all major streaming platforms. Released by Pit & Stem Records, the EP features performances by Laura Darrell, Tevi Eber, Alyssa Fox and Talia Suskauer.",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-a5829da07e79d7191fd326d5f10a2265.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Exclusive-Listen-to-Songs-from-Tevi-Ebers-SO-FAR-SO-GOOD-EP-20261210",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "d697b03c41",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-10T20:43:08+00:00",
-   "published": "2026-12-10T20:43:08+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Set Sail with the Stars on The Broadway Cruise 4",
-   "quote": "Sail with the stars and experience the magic of Broadway like never before on Norwegian Jewel for The Broadway Cruise 4, sailing from Miami to Cozumel, Mexico, and Great Stirrup Cay, Bahamas, April 15-20, 2027. This extraordinary voyage sails for five fabulous nights, featuring main stage shows and intimate performanc…",
-   "quoteSource": "BroadwayWorld",
-   "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/200200-cda6fd2b1b4b1fbce54991220c0b98c6.jpg",
-   "imageCredit": "BroadwayWorld",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "BroadwayWorld",
-     "url": "https://www.broadwayworld.com/article/Set-Sail-with-the-Stars-on-The-Broadway-Cruise-4-20261210",
-     "feed": "broadwayworld"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "d2089fb87d",
    "priority": 3,
    "watched": [],
@@ -9792,35 +9662,6 @@
    "status": "review"
   },
   {
-   "id": "a1a3711bb4",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-10T17:55:00+00:00",
-   "published": "2026-12-10T08:00:00+00:00",
-   "city": "Chicago",
-   "tier": "Chicago major",
-   "venue": null,
-   "placedBy": "words",
-   "type": "casting",
-   "show": "Oh Mary!",
-   "title": "Comedian Hannah Solow to star in ‘Oh Mary!’ national tour starting in Chicago in January - Chicago Sun-Times",
-   "quote": "",
-   "quoteSource": "Chicago Sun-Times",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Chicago Sun-Times",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZE9GNFZ2RzF3b0NKYXJDZ1NsZEF0VzJzZ2c1em9jOXZmMnV6c19vOWVmcmhoMjRnSVNubjNVZnZBdFJaYVhmczdROE1tVV9DWEM4WVFYZGFVdkdBelhBWFdkSm81NVZhTXNQOTllWGxIRlJWTi1yR3QxdmZ6STZrYzdQekc5V0JEdmFONDZPYXF3dnNWTmZVTy00YUtxVTAxNGZuS3FZYndoNlU",
-     "feed": "gn-to-star"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "404e522140",
    "priority": 3,
    "watched": [],
@@ -9844,6 +9685,35 @@
     {
      "name": "BroadwayWorld",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUHQtXzEtd0tkeTFIMEFKZjRIZm5JdnVIUUdhb0Z4RXBvbzhKYUczajJJOW53OXMzV2xGSlFyTHlhR2pXcnVMTGNQU2FNWjB3a3VtRkptWldyU0pqUVY1anYzZGdzN3kzRXNLMjdzZkE4R0wwYm5GZi1hNDZLYlFrVlU2WWVzclppalRvd25FNzFWaTFMaG1jM2lXb3pna0NVdDVtd1lYeU80dUY5Vkh3QmtaME51WGpMTnEteFZzZnllZzNZWTR3bmFLTlIwZjNRNVp0ZWJXTWVWOEloejNJ",
+     "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "a1a3711bb4",
+   "priority": 3,
+   "watched": [],
+   "firstSeen": "2026-12-10T17:55:00+00:00",
+   "published": "2026-12-10T08:00:00+00:00",
+   "city": "Chicago",
+   "tier": "Chicago major",
+   "venue": null,
+   "placedBy": "words",
+   "type": "casting",
+   "show": "Oh Mary!",
+   "title": "Comedian Hannah Solow to star in ‘Oh Mary!’ national tour starting in Chicago in January - Chicago Sun-Times",
+   "quote": "",
+   "quoteSource": "Chicago Sun-Times",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [],
+   "sources": [
+    {
+     "name": "Chicago Sun-Times",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZE9GNFZ2RzF3b0NKYXJDZ1NsZEF0VzJzZ2c1em9jOXZmMnV6c19vOWVmcmhoMjRnSVNubjNVZnZBdFJaYVhmczdROE1tVV9DWEM4WVFYZGFVdkdBelhBWFdkSm81NVZhTXNQOTllWGxIRlJWTi1yR3QxdmZ6STZrYzdQekc5V0JEdmFONDZPYXF3dnNWTmZVTy00YUtxVTAxNGZuS3FZYndoNlU",
      "feed": "gn-to-star"
     }
    ],
