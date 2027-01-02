@@ -254,42 +254,6 @@
    "status": "review"
   },
   {
-   "id": "ef732584ea",
-   "priority": 2,
-   "watched": [],
-   "firstSeen": "2026-11-25T20:24:05+00:00",
-   "published": "2026-12-23T22:10:51+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": "Music Box Theatre",
-   "placedBy": "venue",
-   "type": "casting",
-   "show": "Inter Alia",
-   "title": "Rosamund Pike Makes Broadway Debut In Suzie Miller’s ‘Inter Alia’ At Music Box Theatre",
-   "quote": "",
-   "quoteSource": "That Eric Alper",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [
-    {
-     "name": "Rosamund Pike",
-     "knownFor": "British actress",
-     "score": 76,
-     "qid": "Q230004"
-    }
-   ],
-   "sources": [
-    {
-     "name": "That Eric Alper",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVc5SkJvZ3dwZktTZGN1U1JUVzd5SWNodXFHdU9wSW5xMkFHTDV1ZFpMTk9PRU9yLWh2TEZEV1FweF9EVVV4TlJnYmM1d3F0U2w5ZFVUb3VpcXk4MWtVYnhyR0VHbml3WTFNcGVkM0xyZkh4ZF82OVJUaThvelhkcVlrNEU4VVNsOFloOXJCeGlVU0Rfd0tNWnQycjBqa1ZwVnlwV2M2Tm5UQzNPRldNek9IN3B1eEd1dGdOeDlsRF9HQTQ",
-     "feed": "gn-bway-debut"
-    }
-   ],
-   "status": "published"
-  },
-  {
    "id": "2df00d9c45",
    "priority": 2,
    "watched": [],
@@ -321,6 +285,42 @@
      "name": "TicketNews",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBKMG10TmlsVFREU1N6U2xhN044bEVXNlp5R3JncnJHcUVjY3pBVW90eDhoeDZMc29sODkwU1dvWEJUQkUwbEh5ZTVsZG14NC1xYWdRLVg3UHdJY3VBY09DMVh1VXRDampFVUJUTlRnbnZEdHMteW54RGx5R01LZndPR1ZWYUsyOG4xdmJCemIzYndjQlJrTWZRUlVHUFdP",
      "feed": "gn-to-star"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "ef732584ea",
+   "priority": 2,
+   "watched": [],
+   "firstSeen": "2026-11-25T20:24:05+00:00",
+   "published": "2026-12-23T08:00:00+00:00",
+   "city": "New York",
+   "tier": "Broadway",
+   "venue": "Music Box Theatre",
+   "placedBy": "venue",
+   "type": "casting",
+   "show": "Inter Alia",
+   "title": "Rosamund Pike Makes Broadway Debut In Suzie Miller’s ‘Inter Alia’ At Music Box Theatre",
+   "quote": "",
+   "quoteSource": "That Eric Alper",
+   "image": null,
+   "imageCredit": null,
+   "imageWidth": 0,
+   "imageHeight": 0,
+   "celebs": [
+    {
+     "name": "Rosamund Pike",
+     "knownFor": "British actress",
+     "score": 76,
+     "qid": "Q230004"
+    }
+   ],
+   "sources": [
+    {
+     "name": "That Eric Alper",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVc5SkJvZ3dwZktTZGN1U1JUVzd5SWNodXFHdU9wSW5xMkFHTDV1ZFpMTk9PRU9yLWh2TEZEV1FweF9EVVV4TlJnYmM1d3F0U2w5ZFVUb3VpcXk4MWtVYnhyR0VHbml3WTFNcGVkM0xyZkh4ZF82OVJUaThvelhkcVlrNEU4VVNsOFloOXJCeGlVU0Rfd0tNWnQycjBqa1ZwVnlwV2M2Tm5UQzNPRldNek9IN3B1eEd1dGdOeDlsRF9HQTQ",
+     "feed": "gn-bway-debut"
     }
    ],
    "status": "published"
@@ -591,7 +591,7 @@
    "show": "The Rocky Horror Show",
    "title": "Margaret Cho Makes Broadway Debut in “The Rocky Horror Show”",
    "quote": "",
-   "quoteSource": "News12 | Bronx",
+   "quoteSource": "News12 | Long Island",
    "image": null,
    "imageCredit": null,
    "imageWidth": 0,
@@ -606,8 +606,8 @@
    ],
    "sources": [
     {
-     "name": "News12 | Bronx",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbk1rNl9VaGthel9UOXBPd3MtY0dabWZaUXAtVHdmMDF5TlNxQ0NkNC1aRTN5NEpmQmpyc3dtVkNzNnNOV3U3TUFHNjFGa2JzeWNrNkJZQkdMdGI3bGt4MU5Ob0RpeWdFdTRtWFR6cGtkUHdrRzNDRUc5T2lqQ1hzNGNob0hfRzVGZkJvem1xdWduX0RzN29WbVhsWE14aWpDcmtFcjRYLUdKcnQzelBSdy1Fek54SVZQ",
+     "name": "News12 | Long Island",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZTFJSUhlTC1YQlNkZGV2WnFUclRPMWp0T0JIbmlwRldDUDM1a2V2dElLc2ZnNGVfWU10elFyeTdwSWhLeWctSmp1MU9RU1hjUGlVMl9lVUN6Yk44cnFYVnR2bWVQcl9KeVJnM3g4U1RGS3oxbTBGeXIzTG9Tb0lIY1kybEUxekVMZXFibWlZWF92bU5qbmFXUVdFejFIUlE1RHBvRVkyWXQ0SnZQV2lnNTY3SWRzSXF5b25DMWJmOA",
      "feed": "gn-bway-debut"
     },
     {
@@ -7196,35 +7196,6 @@
    "status": "review"
   },
   {
-   "id": "50e2745d4e",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-16T08:00:00+00:00",
-   "published": "2026-12-16T08:00:00+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": null,
-   "title": "Gloria Sets Broadway Cast with Isa Briones and More",
-   "quote": "",
-   "quoteSource": "Broadway Shows",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway Shows",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3loVEt0Unlyb05obWxyc0U3bDdXelhKbVJMcGJENVpmSHVaNXBDQTh4VjlfV002M1lrRUkwQmFWNWtLV0I0a21lWlVGTi1vNmRPaV90Qnd2WlJfeUdqTi1YUmYyQ3ZhdUpMNjVvTGE5bmh5SUZKRFRlXzZtcUpRNk9HVnROVXdyTHBBanJ4MlFUN1U",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "161d5dc8aa",
    "priority": 3,
    "watched": [],
@@ -7236,7 +7207,7 @@
    "placedBy": "words",
    "type": "casting",
    "show": "Gloria",
-   "title": "Isa Briones, Chris Perfetti, Susannah Flood & Tré Scott Set For Broadway’s ‘Gloria’",
+   "title": "‘Gloria’ sets Broadway cast with Isa Briones and more",
    "quote": "The Branden Jacobs-Jenkins play centers on a ruthless assistants at a New York magazine.",
    "quoteSource": "The Hollywood Reporter",
    "image": null,
@@ -7246,13 +7217,13 @@
    "celebs": [],
    "sources": [
     {
-     "name": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0RUZlFYUFpOWUptZXVOY05taE5hLXdKbGhMYzR5WnByS09JaUZHVlZBQ0l4TU5aQ0JXcmdnaDNPMlYyZkRmTmxMN01sUGMwVVZjZnBaRnFiQ2NhT0xSWGxMbW5wYm5fZ0ZuRDBDSThWbklfcEVrZ3RuVG5TOHNDQTJham9xNGk1Z1JXSGRPTnVtZ3VwTlRIZkVCbXZGWlk",
+     "name": "Broadway News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbldLZHNQSDR4c2hwRHVSRE11T1VkWDJZX2tMSzUtNzBNNmJ3RlRhRFlEYWtVbVBKS0NYUzViMEdmakxyVTEyOVpWSURqaUJCQkI0UEtoZEdpMmR1dUF5bFp0UmZWMWZXV2k5VGVnYUdFNnBLRjMxV25DaERFbi1rUVUwejZ6RU9S",
      "feed": "gn-bway-casting"
     },
     {
-     "name": "Broadway News",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbldLZHNQSDR4c2hwRHVSRE11T1VkWDJZX2tMSzUtNzBNNmJ3RlRhRFlEYWtVbVBKS0NYUzViMEdmakxyVTEyOVpWSURqaUJCQkI0UEtoZEdpMmR1dUF5bFp0UmZWMWZXV2k5VGVnYUdFNnBLRjMxV25DaERFbi1rUVUwejZ6RU9S",
+     "name": "Deadline",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0RUZlFYUFpOWUptZXVOY05taE5hLXdKbGhMYzR5WnByS09JaUZHVlZBQ0l4TU5aQ0JXcmdnaDNPMlYyZkRmTmxMN01sUGMwVVZjZnBaRnFiQ2NhT0xSWGxMbW5wYm5fZ0ZuRDBDSThWbklfcEVrZ3RuVG5TOHNDQTJham9xNGk1Z1JXSGRPTnVtZ3VwTlRIZkVCbXZGWlk",
      "feed": "gn-bway-casting"
     },
     {
@@ -7274,6 +7245,11 @@
      "name": "The Hollywood Reporter",
      "url": "https://www.hollywoodreporter.com/lifestyle/arts/isa-briones-chris-perfetti-susannah-flood-gloria-broadway-1236778800/",
      "feed": "thr-arts"
+    },
+    {
+     "name": "Broadway Shows",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3loVEt0Unlyb05obWxyc0U3bDdXelhKbVJMcGJENVpmSHVaNXBDQTh4VjlfV002M1lrRUkwQmFWNWtLV0I0a21lWlVGTi1vNmRPaV90Qnd2WlJfeUdqTi1YUmYyQ3ZhdUpMNjVvTGE5bmh5SUZKRFRlXzZtcUpRNk9HVnROVXdyTHBBanJ4MlFUN1U",
+     "feed": "gn-bway-casting"
     }
    ],
    "status": "published"
@@ -9058,6 +9034,11 @@
      "name": "Broadway Shows",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0h2Y0NQVFF3SjZJd24zbFN1c2VwNnRaVUlJWHUwb2FfMl9SUjlrdUhaNWJOSUdTdzYwVFU0clVXS1Z1RXQ4cjZiaEhFNndLZW41eHZhWjd1UFNnQkZ3QklGLUp0ZzhxU0sxRHRsZ1RxdWpqbTZneTJNUGtrTE1qNXZTSUZaX0tOTXhna21OOG8zU0hRNTRIZm1hS2w",
      "feed": "gn-offbway-casting"
+    },
+    {
+     "name": "Broadway In Boston",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQjdBVWJ4Q0o0SEdYWVFjdm1CT3ZXSE1PbW1YOHVpWjZWbzdwdDFmMVZsSVg3Q3A1UWVOb3VTRWFLVzI2d2pmMTdGS3F6YUZEa3RMTW1nWDg2UVpBS1czU1MtZWlyRjMzeFg4aHJGU1pZUDhRSENna2lhZlMyVy1VQ01pYU1hLTI0VEx6cC1tYWQ5UDRxNGh3",
+     "feed": "gn-offbway-casting"
     }
    ],
    "status": "published"
@@ -9324,35 +9305,6 @@
    "status": "review"
   },
   {
-   "id": "a1d7914193",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-05T00:22:53+00:00",
-   "published": "2026-12-12T01:44:25+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Rent",
-   "title": "Original ‘Rent’ Cast Members to Reunite for 30th Anniversary Broadway Concert",
-   "quote": "",
-   "quoteSource": "TicketNews",
-   "image": null,
-   "imageCredit": null,
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUtSMXJWSWtKOUlQdmlCUlBDSHUxMjhUcUdNdnpFV0lpU2w4TVJCMzFKTGtvdEV2MEZCTW9uZ3VnbkhYVmpFRWJ2V2hUN2VyNlg2aXdWUXRZWElES3ZlY3AtNzZJQzAzNXVnSmM0QXpSdEpYeHgwTHFzM1FMY0Y4Xzg1U0hkWmNRUEdNVHdQaTNfRlExVlROeUt6eVc1SkJiM0FhRV9rWi1mbnRyQUR4QQ",
-     "feed": "gn-bway-casting"
-    }
-   ],
-   "status": "review"
-  },
-  {
    "id": "fa73f7efaf",
    "priority": 3,
    "watched": [],
@@ -9377,35 +9329,6 @@
      "name": "Chicago Onstage",
      "url": "https://chicagoonstage.com/dickens-in-chicago-this-is-our-christmas-carol/",
      "feed": "chicago-onstage"
-    }
-   ],
-   "status": "review"
-  },
-  {
-   "id": "b09e77931b",
-   "priority": 3,
-   "watched": [],
-   "firstSeen": "2026-12-11T15:00:11+00:00",
-   "published": "2026-12-11T21:10:59+00:00",
-   "city": "New York",
-   "tier": "Broadway",
-   "venue": null,
-   "placedBy": "words",
-   "type": null,
-   "show": "Operation Mincemeat",
-   "title": "Natasha Hodgson to return to Broadway’s ‘Operation Mincemeat’ as Ewen Montagu",
-   "quote": "Hodgson resumes the role while Julia Knitel takes a leave of absence.",
-   "quoteSource": "Broadway News",
-   "image": "https://storage.ghost.io/c/79/db/79db42b7-f4e9-42b6-8d81-14cee7d2a3d1/content/images/2026/12/133683-14.jpg",
-   "imageCredit": "Broadway News",
-   "imageWidth": 0,
-   "imageHeight": 0,
-   "celebs": [],
-   "sources": [
-    {
-     "name": "Broadway News",
-     "url": "https://www.broadwaynews.com/natasha-hodgson-to-return-to-broadways-operation-mincemeat-as-ewen-montagu/",
-     "feed": "broadway-news"
     }
    ],
    "status": "review"
